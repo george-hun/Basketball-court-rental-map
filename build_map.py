@@ -254,6 +254,121 @@ def parse_time_slots(hours, base_name, sun_am_names):
     }
 
 
+def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
+    no_recruit_notice = (
+        status == "no_notice"
+        or "장기 모집 공고 없음" in period
+        or "모집 공고 없음" in period
+    )
+    if no_recruit_notice:
+        return {
+            "postDate": "",
+            "applyRange": "",
+            "applyMethod": "",
+            "bucket": "none",
+            "sortKey": 9999,
+            "nextHint": "",
+        }
+
+    post_m = re.search(r"(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?\s*게시", note_txt)
+    if not post_m:
+        post_m = re.search(r"게시\s*\(?\s*(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?", note_txt)
+    post_date = ""
+    post_month = None
+    post_day = None
+    if post_m:
+        y = post_m.group(1)
+        if len(y) == 2:
+            y = "20" + y
+        m = int(post_m.group(2))
+        d = post_m.group(3)
+        post_date = f"{y}.{m}.{int(d)}" if d else f"{y}.{m}월"
+        post_month = m
+        post_day = int(d) if d else 15
+
+    app_range = ""
+    app_month = None
+    app_day = None
+    first_lines = " ".join(apply_txt.split("\n")[:2])
+
+    m1 = re.search(
+        r"(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?\s*[~～-]\s*(?:(\d{2,4})\s*[.\-년]\s*)?(?:(\d{1,2})\s*[.\-월]\s*)?(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?",
+        first_lines,
+    )
+    if m1:
+        y1, mo1, d1, y2, mo2, d2 = m1.groups()
+        mo1_i, d1_i, d2_i = int(mo1), int(d1), int(d2)
+        mo2_i = int(mo2) if mo2 else mo1_i
+        if 1 <= mo1_i <= 12 and 1 <= d1_i <= 31 and 1 <= mo2_i <= 12 and 1 <= d2_i <= 31:
+            if y1:
+                y1 = "20" + y1 if len(y1) == 2 else y1
+                prefix = f"{y1[2:]}."
+            else:
+                prefix = ""
+            app_range = f"{prefix}{mo1_i}.{d1_i}~{mo2_i}.{d2_i}"
+            app_month = mo1_i
+            app_day = d1_i
+    else:
+        m2 = re.search(
+            r"(?:매년\s*)?(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?\s*(?:까지|마감)",
+            first_lines,
+        )
+        if m2:
+            y1, mo1, d1 = m2.groups()
+            mo1_i, d1_i = int(mo1), int(d1)
+            if 1 <= mo1_i <= 12 and 1 <= d1_i <= 31:
+                prefix = f"{y1[-2:]}." if y1 else ("매년 " if "매년" in m2.group(0) else "")
+                app_range = f"{prefix}~{mo1_i}.{d1_i}"
+                app_month = mo1_i
+                app_day = d1_i
+        elif re.search(r"상시|수시", first_lines):
+            app_range = "상시/수시"
+
+    has_email = bool(re.search(r"이메일|메일|온라인|전자|@", apply_txt))
+    has_visit = bool(re.search(r"방문|직접\s*제출|행정실\s*제출", apply_txt))
+    if has_email and has_visit:
+        apply_method = "방문·이메일"
+    elif has_email:
+        apply_method = "이메일 접수"
+    elif has_visit:
+        apply_method = "방문 접수만"
+    else:
+        apply_method = ""
+
+    next_m = re.search(r"(2027(?:학년도|년)?[^.\n]*?(?:확인\s*필요|예정|마감))", note_txt)
+    next_hint = next_m.group(1).strip() if next_m else ""
+
+    ref_m = app_month or post_month
+    ref_d = app_day or post_day or 15
+    if app_range == "상시/수시":
+        bucket = "other"
+        sort_key = 9000
+    elif ref_m == 12:
+        bucket = "12"
+        sort_key = 100 + ref_d
+    elif ref_m == 1:
+        bucket = "1_early" if ref_d <= 15 else "1_late"
+        sort_key = 200 + ref_d
+    elif ref_m == 2:
+        bucket = "2"
+        sort_key = 300 + ref_d
+    elif ref_m is not None:
+        bucket = "other"
+        sort_key = 400 + ref_m * 31 + ref_d
+    else:
+        bucket = "none"
+        sort_key = 9999
+
+    return {
+        "postDate": post_date,
+        "applyRange": app_range,
+        "applyMethod": apply_method,
+        "bucket": bucket,
+        "sortKey": sort_key,
+        "nextHint": next_hint,
+    }
+
+
 def parse_school_row(idx, r, coords_cache, open_info, sun_am_names, sheet_colors):
     r = (r + [""] * 12)[:12]
     name_raw, gu_raw, hours, period, url, fee, elig, prio, apply_info, contact, parking, note = [
@@ -346,6 +461,7 @@ def parse_school_row(idx, r, coords_cache, open_info, sun_am_names, sheet_colors
             exclude_reason = "시트 제외(빨강)"
 
     slots = parse_time_slots(hours, base_name, sun_am_names)
+    schedule = parse_schedule_dates(hours, period, apply_info, note, status)
 
     # Parking parsing
     p_low = parking
@@ -391,6 +507,7 @@ def parse_school_row(idx, r, coords_cache, open_info, sun_am_names, sheet_colors
         "bballBanned": bball_banned,
         "is2027": is_2027_notice,
         "slots": slots,
+        "schedule": schedule,
         "parkCat": park_cat,
     }
 

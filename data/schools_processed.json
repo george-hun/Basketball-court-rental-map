@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30 00:55",
+    "updatedAt": "2026-12-30 01:09",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "gid": "685776717",
     "total": 227
@@ -11,6 +11,8 @@
       "name": "서울공업고등학교",
       "baseName": "서울공업고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "대방동",
       "level": "고",
@@ -33,11 +35,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.19~1.22",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -46,6 +57,8 @@
       "name": "서울강남초등학교",
       "baseName": "서울강남초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "상도1동",
       "level": "초",
@@ -68,11 +81,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.19",
+        "applyRange": "26.1.19~1.23",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -81,6 +103,8 @@
       "name": "대방중학교 (접수마감)",
       "baseName": "대방중학교",
       "tag": "접수마감",
+      "excludeReason": "접수마감",
+      "sheetColor": "#ff0000",
       "gu": "동작구",
       "dong": "신대방동",
       "level": "중",
@@ -99,15 +123,24 @@
       "phone": "02-828-2905",
       "parking": "규정상 주차장 사용료 1대 1회 1,000원\n(대관 시 주차 가능 여부는 문의)",
       "note": "⚠ 2027학년도 접수 중: 12/30(수) 16시 마감\n(2026.12.21 게시)\n사용 시간 세부시행 기준은 문의 필요",
-      "status": "closed",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": true,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": true,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.12.21",
+        "applyRange": "26.12.21~12.30",
+        "applyMethod": "방문·이메일",
+        "bucket": "12",
+        "sortKey": 121,
+        "nextHint": "2027학년도 접수 중: 12/30(수) 16시 마감"
       },
       "parkCat": "ok"
     },
@@ -116,6 +149,8 @@
       "name": "동작중학교",
       "baseName": "동작중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "동작동",
       "level": "중",
@@ -138,11 +173,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.20",
+        "applyRange": "26.1.20~1.26",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 220,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -151,6 +195,8 @@
       "name": "남성중학교 (배드민턴 전용)",
       "baseName": "남성중학교",
       "tag": "배드민턴 전용",
+      "excludeReason": "배드민턴 전용",
+      "sheetColor": "#ff0000",
       "gu": "동작구",
       "dong": "사당동",
       "level": "중",
@@ -169,15 +215,24 @@
       "phone": "02-520-7588",
       "parking": "확인 안 됨 (문의)",
       "note": "배드민턴 전용 공고 (2026.8 게시)\n최근 3년 모두 8월 초 게시",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.8월",
+        "applyRange": "26.8.7~8.12",
+        "applyMethod": "방문·이메일",
+        "bucket": "other",
+        "sortKey": 655,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -186,6 +241,8 @@
       "name": "영등포중학교",
       "baseName": "영등포중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "동작구",
       "dong": "대방동",
       "level": "중",
@@ -208,11 +265,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -221,6 +287,8 @@
       "name": "서울동작초등학교",
       "baseName": "서울동작초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "사당동",
       "level": "초",
@@ -243,11 +311,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.5",
+        "applyRange": "26.1.6~1.12",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 206,
+        "nextHint": "2027학년도 공고 1월 초 확인 필요"
       },
       "parkCat": "no"
     },
@@ -256,6 +333,8 @@
       "name": "서울상도초등학교",
       "baseName": "서울상도초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "상도동",
       "level": "초",
@@ -278,11 +357,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.1.26~2.2",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "no"
     },
@@ -291,6 +379,8 @@
       "name": "서울문창초등학교",
       "baseName": "서울문창초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "신대방동",
       "level": "초",
@@ -313,11 +403,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.27",
+        "applyRange": "26.2.27~3.12",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 327,
+        "nextHint": "2027학년도 공고는 2월경 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -326,6 +425,8 @@
       "name": "영등포고등학교",
       "baseName": "영등포고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "대방동",
       "level": "고",
@@ -348,11 +449,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.23",
+        "applyRange": "26.1.23~1.30",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 223,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -361,6 +471,8 @@
       "name": "당곡고등학교",
       "baseName": "당곡고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "관악구",
       "dong": "봉천동",
       "level": "고",
@@ -383,11 +495,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.27",
+        "applyRange": "26.1.28~2.3",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 228,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -396,6 +517,8 @@
       "name": "삼성고등학교 (동욱이형)",
       "baseName": "삼성고등학교",
       "tag": "동욱이형",
+      "excludeReason": "동욱이형",
+      "sheetColor": "#ff0000",
       "gu": "관악구",
       "dong": "신림동",
       "level": "고",
@@ -414,15 +537,24 @@
       "phone": "02-6493-7502",
       "parking": "대중교통 이용 권장\n(자율학습실 연중 운영)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.12 게시)\n2027학년도 공고는 1월 중 확인 필요",
-      "status": "has_notice",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.14~1.20",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 214,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -431,6 +563,8 @@
       "name": "서울난향초등학교",
       "baseName": "서울난향초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "관악구",
       "dong": "신림동",
       "level": "초",
@@ -453,11 +587,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.6.4",
+        "applyRange": "26.6.5~6.12",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 591,
+        "nextHint": "2027년 2월 전후 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -466,6 +609,8 @@
       "name": "서울조원초등학교",
       "baseName": "서울조원초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "관악구",
       "dong": "신림동",
       "level": "초",
@@ -488,11 +633,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -501,6 +655,8 @@
       "name": "서울관악초등학교",
       "baseName": "서울관악초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "관악구",
       "dong": "봉천동",
       "level": "초",
@@ -523,11 +679,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.14",
+        "applyRange": "26.1.14~1.16",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 214,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "no"
     },
@@ -536,6 +701,8 @@
       "name": "서울율현초등학교",
       "baseName": "서울율현초등학교",
       "tag": "",
+      "excludeReason": "농구 불가",
+      "sheetColor": "#ff0000",
       "gu": "강남구",
       "dong": "자곡동",
       "level": "초",
@@ -554,15 +721,24 @@
       "phone": "02-3413-8802",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.2 게시)\n2027학년도 공고는 1월 초 확인 필요",
-      "status": "has_notice",
+      "status": "excluded",
       "bballExplicit": false,
-      "bballBanned": false,
+      "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.2",
+        "applyRange": "26.1.5~1.30",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -571,6 +747,8 @@
       "name": "봉은중학교",
       "baseName": "봉은중학교",
       "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
       "gu": "강남구",
       "dong": "삼성동",
       "level": "중",
@@ -589,15 +767,24 @@
       "phone": "02-547-5623",
       "parking": "후면 주차장 15면, 일요일 10:00~15:00\n(체육관 이용자 포함 여부 확인 필요)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.2.13 게시)\n2027학년도 공고는 2월 확인 필요",
-      "status": "has_notice",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.13",
+        "applyRange": "26.2.19~2.25",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 319,
+        "nextHint": "2027학년도 공고는 2월 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -606,6 +793,8 @@
       "name": "서울대왕초등학교",
       "baseName": "서울대왕초등학교",
       "tag": "",
+      "excludeReason": "농구 불가",
+      "sheetColor": "#ff0000",
       "gu": "강남구",
       "dong": "세곡동",
       "level": "초",
@@ -624,15 +813,24 @@
       "phone": "02-3412-0125",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.30 게시)\n2027학년도 공고는 1월 말 확인 필요",
-      "status": "has_notice",
+      "status": "excluded",
       "bballExplicit": false,
-      "bballBanned": false,
+      "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.30",
+        "applyRange": "26.2.2~2.10",
+        "applyMethod": "",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 1월 말 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -641,6 +839,8 @@
       "name": "서울삼전초등학교",
       "baseName": "서울삼전초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "송파구",
       "dong": "삼전동",
       "level": "초",
@@ -663,11 +863,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.5",
+        "applyRange": "26.1.5~1.14",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -676,6 +885,8 @@
       "name": "송례중학교",
       "baseName": "송례중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "송파구",
       "dong": "장지동",
       "level": "중",
@@ -698,11 +909,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.13",
+        "applyRange": "26.1.14~1.16",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 214,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -711,6 +931,8 @@
       "name": "서울잠동초등학교 (농구·배구 불가)",
       "baseName": "서울잠동초등학교",
       "tag": "농구·배구 불가",
+      "excludeReason": "농구·배구 불가",
+      "sheetColor": "#ff0000",
       "gu": "송파구",
       "dong": "신천동",
       "level": "초",
@@ -729,15 +951,24 @@
       "phone": "02-422-8124",
       "parking": "확인 안 됨 (규정상 주차장 사용료 1대 1시간 1,000원, 가능 여부 문의)",
       "note": "농구·배구 불가 (시설 노후)\n작년(2026학년도) 공고 참고하여 작성 (2026.1.21 게시)\n2027학년도 공고는 1월 중 확인 필요",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.21",
+        "applyRange": "26.1.21~1.31",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 221,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -746,6 +977,8 @@
       "name": "서울토성초등학교 (배드민턴 전용)",
       "baseName": "서울토성초등학교",
       "tag": "배드민턴 전용",
+      "excludeReason": "배드민턴 전용",
+      "sheetColor": "#ff0000",
       "gu": "송파구",
       "dong": "풍납동",
       "level": "초",
@@ -764,15 +997,24 @@
       "phone": "02-475-5039",
       "parking": "확인 안 됨 (문의)",
       "note": "체육관은 배드민턴만 가능\n작년(2026학년도) 공고 참고하여 작성 (2026.2.4 게시, 2.23 추가 신청 안내)\n2027학년도 공고는 2월 초 확인 필요",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.4",
+        "applyRange": "26.2.4~2.9",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 304,
+        "nextHint": "2027학년도 공고는 2월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -781,6 +1023,8 @@
       "name": "방산중학교",
       "baseName": "방산중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "방이동",
       "level": "중",
@@ -803,11 +1047,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -816,6 +1069,8 @@
       "name": "서울방이초등학교",
       "baseName": "서울방이초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "방이동",
       "level": "초",
@@ -838,11 +1093,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -851,6 +1115,8 @@
       "name": "서울송전초등학교",
       "baseName": "서울송전초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "잠실동",
       "level": "초",
@@ -873,11 +1139,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -886,6 +1161,8 @@
       "name": "서울오금초등학교",
       "baseName": "서울오금초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "오금동",
       "level": "초",
@@ -908,11 +1185,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -921,6 +1207,8 @@
       "name": "서울잠현초등학교",
       "baseName": "서울잠현초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "신천동",
       "level": "초",
@@ -943,11 +1231,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -956,6 +1253,8 @@
       "name": "서울가동초등학교",
       "baseName": "서울가동초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "가락동",
       "level": "초",
@@ -978,11 +1277,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -991,6 +1299,8 @@
       "name": "가락중학교",
       "baseName": "가락중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "송파동",
       "level": "중",
@@ -1013,11 +1323,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1026,6 +1345,8 @@
       "name": "문현중학교",
       "baseName": "문현중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "송파구",
       "dong": "장지동",
       "level": "중",
@@ -1048,11 +1369,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1061,6 +1391,8 @@
       "name": "구의중학교",
       "baseName": "구의중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "광진구",
       "dong": "화양동",
       "level": "중",
@@ -1083,11 +1415,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.7.16",
+        "applyRange": "26.7.16~7.31",
+        "applyMethod": "방문·이메일",
+        "bucket": "other",
+        "sortKey": 633,
+        "nextHint": "2027년) 공고는 1월 중 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -1096,6 +1437,8 @@
       "name": "서울구의초등학교",
       "baseName": "서울구의초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "광진구",
       "dong": "화양동",
       "level": "초",
@@ -1118,11 +1461,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.1.16~1.20",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 216,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "no"
     },
@@ -1131,6 +1483,8 @@
       "name": "서울이태원초등학교",
       "baseName": "서울이태원초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "용산구",
       "dong": "이태원동",
       "level": "초",
@@ -1153,11 +1507,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.3.6",
+        "applyRange": "26.3.9~3.13",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 502,
+        "nextHint": "2027학년도 공고는 2~3월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1166,6 +1529,8 @@
       "name": "중경고등학교",
       "baseName": "중경고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "용산구",
       "dong": "이촌동",
       "level": "고",
@@ -1188,11 +1553,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.19",
+        "applyRange": "26.1.19~2.2",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1201,6 +1575,8 @@
       "name": "양진중학교",
       "baseName": "양진중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "광진구",
       "dong": "광장동",
       "level": "중",
@@ -1223,11 +1599,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1236,6 +1621,8 @@
       "name": "서울광남초등학교",
       "baseName": "서울광남초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "광진구",
       "dong": "광장동",
       "level": "초",
@@ -1258,11 +1645,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1271,6 +1667,8 @@
       "name": "서울동의초등학교",
       "baseName": "서울동의초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "광진구",
       "dong": "구의동",
       "level": "초",
@@ -1293,11 +1691,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1306,6 +1713,8 @@
       "name": "한강중학교",
       "baseName": "한강중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "용산구",
       "dong": "서빙고동",
       "level": "중",
@@ -1328,11 +1737,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1341,6 +1759,8 @@
       "name": "독산고등학교",
       "baseName": "독산고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "금천구",
       "dong": "독산동",
       "level": "고",
@@ -1363,11 +1783,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.21",
+        "applyRange": "26.1.21~1.30",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 221,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1376,6 +1805,8 @@
       "name": "서울독산초등학교",
       "baseName": "서울독산초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "금천구",
       "dong": "독산동",
       "level": "초",
@@ -1398,11 +1829,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.8.20",
+        "applyRange": "26.8.20~8.26",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 668,
+        "nextHint": "2027년 8월경 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1411,6 +1851,8 @@
       "name": "가산중학교 (배드민턴·배구만)",
       "baseName": "가산중학교",
       "tag": "배드민턴·배구만",
+      "excludeReason": "배드민턴·배구만",
+      "sheetColor": "#ff0000",
       "gu": "금천구",
       "dong": "독산동",
       "level": "중",
@@ -1429,15 +1871,24 @@
       "phone": "02-804-1778",
       "parking": "가능: 학교장 허가 후 주차장",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.29 게시)\n체육관 종목 배드민턴·배구 한정 (농구 불가)",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.29",
+        "applyRange": "26.2.2~2.5",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -1446,6 +1897,8 @@
       "name": "문성중학교 (체육관 대관 없음)",
       "baseName": "문성중학교",
       "tag": "체육관 대관 없음",
+      "excludeReason": "체육관 대관 없음",
+      "sheetColor": "#ff0000",
       "gu": "금천구",
       "dong": "독산동",
       "level": "중",
@@ -1464,15 +1917,24 @@
       "phone": "02-868-4052",
       "parking": "해당 없음",
       "note": "작년(2026학년도) 공고 참고 (2026.1.7 게시)\n체육관은 대관 대상이 아님",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.7",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "1_early",
+        "sortKey": 207,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -1481,6 +1943,8 @@
       "name": "세일중학교 (배드민턴 전용)",
       "baseName": "세일중학교",
       "tag": "배드민턴 전용",
+      "excludeReason": "배드민턴 전용",
+      "sheetColor": "#ff0000",
       "gu": "금천구",
       "dong": "독산동",
       "level": "중",
@@ -1499,15 +1963,24 @@
       "phone": "02-856-1049",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.14 게시)\n체육관은 배드민턴만 (농구 불가)\n2027학년도 공고는 1월 중 확인 필요",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.14",
+        "applyRange": "26.1.19~1.22",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1516,6 +1989,8 @@
       "name": "서울백산초등학교",
       "baseName": "서울백산초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "금천구",
       "dong": "시흥동",
       "level": "초",
@@ -1538,11 +2013,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1551,6 +2035,8 @@
       "name": "서울금천초등학교",
       "baseName": "서울금천초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "금천구",
       "dong": "시흥동",
       "level": "초",
@@ -1573,11 +2059,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1586,6 +2081,8 @@
       "name": "서울문백초등학교",
       "baseName": "서울문백초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "금천구",
       "dong": "시흥동",
       "level": "초",
@@ -1608,11 +2105,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1621,6 +2127,8 @@
       "name": "서울안천초등학교",
       "baseName": "서울안천초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "금천구",
       "dong": "독산동",
       "level": "초",
@@ -1643,11 +2151,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1656,6 +2173,8 @@
       "name": "서울행현초등학교",
       "baseName": "서울행현초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성동구",
       "dong": "행당동",
       "level": "초",
@@ -1678,11 +2197,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.7.27",
+        "applyRange": "26.7.29~7.31",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 646,
+        "nextHint": "2027년 4월경 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1691,6 +2219,8 @@
       "name": "서울옥정초등학교",
       "baseName": "서울옥정초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "성동구",
       "dong": "옥수동",
       "level": "초",
@@ -1713,11 +2243,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1726,6 +2265,8 @@
       "name": "서울옥수초등학교",
       "baseName": "서울옥수초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "성동구",
       "dong": "금호동4가",
       "level": "초",
@@ -1748,11 +2289,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1761,6 +2311,8 @@
       "name": "서울경수초등학교",
       "baseName": "서울경수초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성동구",
       "dong": "성수동2가",
       "level": "초",
@@ -1783,11 +2335,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 1월 중순 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1796,6 +2357,8 @@
       "name": "선유중학교",
       "baseName": "선유중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "양평동3가",
       "level": "중",
@@ -1818,11 +2381,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.19~1.23",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1831,6 +2403,8 @@
       "name": "신길중학교",
       "baseName": "신길중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "신길동",
       "level": "중",
@@ -1853,11 +2427,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.2",
+        "applyRange": "25.12.8~12.12",
+        "applyMethod": "방문·이메일",
+        "bucket": "12",
+        "sortKey": 108,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -1866,6 +2449,8 @@
       "name": "영남중학교",
       "baseName": "영남중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "대림동",
       "level": "중",
@@ -1888,11 +2473,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.22",
+        "applyRange": "26.1.23~1.28",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 223,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -1901,6 +2495,8 @@
       "name": "서울영등포초등학교",
       "baseName": "서울영등포초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "문래동1가",
       "level": "초",
@@ -1923,11 +2519,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.7",
+        "applyRange": "26.1.12~1.16",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 212,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -1936,6 +2541,8 @@
       "name": "한강미디어고등학교 (배드민턴 전용)",
       "baseName": "한강미디어고등학교",
       "tag": "배드민턴 전용",
+      "excludeReason": "배드민턴 전용",
+      "sheetColor": "#ff0000",
       "gu": "영등포구",
       "dong": "양평동4가",
       "level": "고",
@@ -1954,15 +2561,24 @@
       "phone": "070-8852-1435",
       "parking": "불가 (학교 내 주차 금지)",
       "note": "2026.12.18 게시 공고\n허가조건: 배드민턴 외 다른 종목 사용 금지 (농구 불가)",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": true,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.12.18",
+        "applyRange": "26.12.22~12.24",
+        "applyMethod": "방문 접수만",
+        "bucket": "12",
+        "sortKey": 122,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -1971,6 +2587,8 @@
       "name": "양화중학교 (배드민턴 전용)",
       "baseName": "양화중학교",
       "tag": "배드민턴 전용",
+      "excludeReason": "배드민턴 전용",
+      "sheetColor": "#ff0000",
       "gu": "영등포구",
       "dong": "문래동3가",
       "level": "중",
@@ -1989,15 +2607,24 @@
       "phone": "02-2229-5799",
       "parking": "불가 (차량 주차 금지)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.14 게시)\n배드민턴 전용 (농구 불가)",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.14",
+        "applyRange": "26.1.19~1.23",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -2006,6 +2633,8 @@
       "name": "서울신대림초등학교",
       "baseName": "서울신대림초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "영등포구",
       "dong": "대림동",
       "level": "초",
@@ -2028,11 +2657,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2041,6 +2679,8 @@
       "name": "신암중학교",
       "baseName": "신암중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강동구",
       "dong": "암사동",
       "level": "중",
@@ -2063,11 +2703,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.26~1.30",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "no"
     },
@@ -2076,6 +2725,8 @@
       "name": "서울명일초등학교",
       "baseName": "서울명일초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강동구",
       "dong": "암사동",
       "level": "초",
@@ -2098,11 +2749,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.28",
+        "applyRange": "26.1.28~1.30",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 228,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2111,6 +2771,8 @@
       "name": "강동중학교",
       "baseName": "강동중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "강일동",
       "level": "중",
@@ -2133,11 +2795,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2146,6 +2817,8 @@
       "name": "천일중학교",
       "baseName": "천일중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "천호동",
       "level": "중",
@@ -2168,11 +2841,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2181,6 +2863,8 @@
       "name": "둔촌중학교",
       "baseName": "둔촌중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "둔촌동",
       "level": "중",
@@ -2203,11 +2887,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2216,6 +2909,8 @@
       "name": "서울강덕초등학교",
       "baseName": "서울강덕초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "고덕동",
       "level": "초",
@@ -2238,11 +2933,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2251,6 +2955,8 @@
       "name": "서울묘곡초등학교",
       "baseName": "서울묘곡초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "고덕동",
       "level": "초",
@@ -2273,11 +2979,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2286,6 +3001,8 @@
       "name": "서울명덕초등학교",
       "baseName": "서울명덕초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "고덕동",
       "level": "초",
@@ -2308,11 +3025,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2321,6 +3047,8 @@
       "name": "서울신명초등학교",
       "baseName": "서울신명초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "길동",
       "level": "초",
@@ -2343,11 +3071,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2356,6 +3093,8 @@
       "name": "서울강명초등학교",
       "baseName": "서울강명초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강동구",
       "dong": "상일동",
       "level": "초",
@@ -2378,11 +3117,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2391,6 +3139,8 @@
       "name": "덕수중학교",
       "baseName": "덕수중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "중구",
       "dong": "인현동2가",
       "level": "중",
@@ -2413,11 +3163,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2426,6 +3185,8 @@
       "name": "숭곡중학교",
       "baseName": "숭곡중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "하월곡동",
       "level": "중",
@@ -2448,11 +3209,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.6",
+        "applyRange": "26.2.6~2.10",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 306,
+        "nextHint": "2027학년도 공고는 2월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2461,6 +3231,8 @@
       "name": "서울숭곡초등학교",
       "baseName": "서울숭곡초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "하월곡동",
       "level": "초",
@@ -2483,11 +3255,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.5",
+        "applyRange": "26.1.5~1.9",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -2496,6 +3277,8 @@
       "name": "경동고등학교",
       "baseName": "경동고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "삼선동3가",
       "level": "고",
@@ -2518,11 +3301,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.5",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2531,6 +3323,8 @@
       "name": "석관중학교",
       "baseName": "석관중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "석관동",
       "level": "중",
@@ -2553,11 +3347,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.5",
+        "applyRange": "26.1.12~1.14",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 212,
+        "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2566,6 +3369,8 @@
       "name": "서울돈암초등학교",
       "baseName": "서울돈암초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "성북구",
       "dong": "동소문동6가",
       "level": "초",
@@ -2588,11 +3393,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2601,6 +3415,8 @@
       "name": "서울숭인초등학교",
       "baseName": "서울숭인초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "성북구",
       "dong": "하월곡동",
       "level": "초",
@@ -2623,11 +3439,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2636,6 +3461,8 @@
       "name": "서울청덕초등학교",
       "baseName": "서울청덕초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "성북구",
       "dong": "정릉동",
       "level": "초",
@@ -2658,11 +3485,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2671,6 +3507,8 @@
       "name": "석관고등학교",
       "baseName": "석관고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "성북구",
       "dong": "석관동",
       "level": "고",
@@ -2693,11 +3531,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2706,6 +3553,8 @@
       "name": "서울상암초등학교",
       "baseName": "서울상암초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "마포구",
       "dong": "상암동",
       "level": "초",
@@ -2728,11 +3577,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.13",
+        "applyRange": "26.1.14~1.16",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 214,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -2741,6 +3599,8 @@
       "name": "서울서강초등학교",
       "baseName": "서울서강초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "마포구",
       "dong": "상수동",
       "level": "초",
@@ -2763,11 +3623,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.5",
+        "applyRange": "26.3.10~3.13",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 503,
+        "nextHint": "2027학년도 공고는 3월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2776,6 +3645,8 @@
       "name": "서울아현초등학교 (농구 골대 없음)",
       "baseName": "서울아현초등학교",
       "tag": "농구 골대 없음",
+      "excludeReason": "농구 골대 없음",
+      "sheetColor": "#ff0000",
       "gu": "마포구",
       "dong": "아현동",
       "level": "초",
@@ -2794,15 +3665,24 @@
       "phone": "02-312-3949",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.2.2 게시)\n농구 골대 없음 (농구 불가)\n배드민턴 네트 이동 불가",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.5",
+        "applyMethod": "방문·이메일",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2811,6 +3691,8 @@
       "name": "서울금융고등학교",
       "baseName": "서울금융고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신월동",
       "level": "고",
@@ -2833,11 +3715,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 1월 말 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2846,6 +3737,8 @@
       "name": "강신중학교",
       "baseName": "강신중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신월동",
       "level": "중",
@@ -2868,11 +3761,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.20",
+        "applyRange": "26.2.2~2.5",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2881,6 +3783,8 @@
       "name": "서울양강초등학교",
       "baseName": "서울양강초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신월동",
       "level": "초",
@@ -2903,11 +3807,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.20",
+        "applyRange": "26.1.22~1.26",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 222,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -2916,6 +3829,8 @@
       "name": "양서중학교",
       "baseName": "양서중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신월동",
       "level": "중",
@@ -2938,11 +3853,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.13",
+        "applyRange": "26.1.15~1.21",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 215,
+        "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -2951,6 +3875,8 @@
       "name": "서울정목초등학교",
       "baseName": "서울정목초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "목동",
       "level": "초",
@@ -2973,11 +3899,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -2986,6 +3921,8 @@
       "name": "서울신강초등학교",
       "baseName": "서울신강초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "신월동",
       "level": "초",
@@ -3008,11 +3945,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3021,6 +3967,8 @@
       "name": "서울신목초등학교",
       "baseName": "서울신목초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "신정동",
       "level": "초",
@@ -3043,11 +3991,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3056,6 +4013,8 @@
       "name": "서울장수초등학교",
       "baseName": "서울장수초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "신정동",
       "level": "초",
@@ -3078,11 +4037,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3091,6 +4059,8 @@
       "name": "양천중학교",
       "baseName": "양천중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "신월동",
       "level": "중",
@@ -3113,11 +4083,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3126,6 +4105,8 @@
       "name": "신원중학교",
       "baseName": "신원중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "신월동",
       "level": "중",
@@ -3148,11 +4129,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3161,6 +4151,8 @@
       "name": "서울양화초등학교",
       "baseName": "서울양화초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "양천구",
       "dong": "목동",
       "level": "초",
@@ -3183,11 +4175,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3196,6 +4197,8 @@
       "name": "신도고등학교",
       "baseName": "신도고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "은평구",
       "dong": "진관동",
       "level": "고",
@@ -3218,11 +4221,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.1.16~1.23",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 216,
+        "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
       "parkCat": "no"
     },
@@ -3231,6 +4243,8 @@
       "name": "진관고등학교",
       "baseName": "진관고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "은평구",
       "dong": "진관동",
       "level": "고",
@@ -3253,11 +4267,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.28",
+        "applyRange": "26.1.29~2.6",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 229,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -3266,6 +4289,8 @@
       "name": "연신중학교",
       "baseName": "연신중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "은평구",
       "dong": "불광동",
       "level": "중",
@@ -3288,11 +4313,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.22",
+        "applyRange": "26.1.23~1.27",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 223,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3301,6 +4335,8 @@
       "name": "서울증산초등학교",
       "baseName": "서울증산초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "은평구",
       "dong": "증산동",
       "level": "초",
@@ -3323,11 +4359,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3336,6 +4381,8 @@
       "name": "서울불광초등학교",
       "baseName": "서울불광초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "은평구",
       "dong": "불광동",
       "level": "초",
@@ -3358,11 +4405,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3371,6 +4427,8 @@
       "name": "서울서신초등학교",
       "baseName": "서울서신초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "은평구",
       "dong": "신사동",
       "level": "초",
@@ -3393,11 +4451,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3406,6 +4473,8 @@
       "name": "서울진관초등학교",
       "baseName": "서울진관초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "은평구",
       "dong": "진관동",
       "level": "초",
@@ -3428,11 +4497,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3441,6 +4519,8 @@
       "name": "서울신도초등학교",
       "baseName": "서울신도초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "은평구",
       "dong": "진관동",
       "level": "초",
@@ -3463,11 +4543,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3476,6 +4565,8 @@
       "name": "공항고등학교",
       "baseName": "공항고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "마곡동",
       "level": "고",
@@ -3498,11 +4589,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.31",
+        "applyRange": "26.1.5~1.15",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": "2027학년도 공고는 12월 말~1월 초 확인 필요"
       },
       "parkCat": "no"
     },
@@ -3511,6 +4611,8 @@
       "name": "수명고등학교",
       "baseName": "수명고등학교",
       "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
       "gu": "강서구",
       "dong": "내발산동",
       "level": "고",
@@ -3529,15 +4631,24 @@
       "phone": "02-2660-5503",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.15 게시)\n평일·토요일 대관 없음",
-      "status": "has_notice",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.16~1.26",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 216,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3546,6 +4657,8 @@
       "name": "서울내발산초등학교",
       "baseName": "서울내발산초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "내발산동",
       "level": "초",
@@ -3568,11 +4681,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.26~1.29",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3581,6 +4703,8 @@
       "name": "방원중학교",
       "baseName": "방원중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "방화동",
       "level": "중",
@@ -3603,11 +4727,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.22",
+        "applyRange": "26.1.2~1.9",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 202,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3616,6 +4749,8 @@
       "name": "경서중학교 (2027년 폐교)",
       "baseName": "경서중학교",
       "tag": "2027년 폐교",
+      "excludeReason": "2027년 폐교",
+      "sheetColor": "#ff0000",
       "gu": "강서구",
       "dong": "가양동",
       "level": "중",
@@ -3634,15 +4769,24 @@
       "phone": "02-2668-0303",
       "parking": "확인 안 됨 (문의)",
       "note": "2027.3.1 폐교 확정 → 2027년 대관 불가",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.1.5~1.7",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3651,6 +4795,8 @@
       "name": "서울양천초등학교",
       "baseName": "서울양천초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강서구",
       "dong": "가양동",
       "level": "초",
@@ -3673,11 +4819,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3686,6 +4841,8 @@
       "name": "서울수명초등학교",
       "baseName": "서울수명초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강서구",
       "dong": "내발산동",
       "level": "초",
@@ -3708,11 +4865,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3721,6 +4887,8 @@
       "name": "서울가곡초등학교",
       "baseName": "서울가곡초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강서구",
       "dong": "마곡동",
       "level": "초",
@@ -3743,11 +4911,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3756,6 +4933,8 @@
       "name": "화원중학교",
       "baseName": "화원중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강서구",
       "dong": "화곡동",
       "level": "중",
@@ -3778,11 +4957,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3791,6 +4979,8 @@
       "name": "서울면남초등학교",
       "baseName": "서울면남초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "중랑구",
       "dong": "면목동",
       "level": "초",
@@ -3813,11 +5003,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.1.20~1.22",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 220,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3826,6 +5025,8 @@
       "name": "중화고등학교",
       "baseName": "중화고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "중랑구",
       "dong": "중화동",
       "level": "고",
@@ -3848,11 +5049,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.7",
+        "applyRange": "26.1.12~1.21",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 212,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3861,6 +5071,8 @@
       "name": "서울중랑초등학교",
       "baseName": "서울중랑초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "중랑구",
       "dong": "면목동",
       "level": "초",
@@ -3883,11 +5095,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.19~1.21",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3896,6 +5117,8 @@
       "name": "신현고등학교",
       "baseName": "신현고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "중랑구",
       "dong": "상봉동",
       "level": "고",
@@ -3918,11 +5141,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2025.6.11",
+        "applyRange": "25.6.11~6.13",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 597,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -3931,6 +5163,8 @@
       "name": "서일중학교",
       "baseName": "서일중학교",
       "tag": "",
+      "excludeReason": "체육관 미개방",
+      "sheetColor": "#ff0000",
       "gu": "서초구",
       "dong": "서초동",
       "level": "중",
@@ -3949,15 +5183,24 @@
       "phone": "02-3481-9394",
       "parking": "불가 (2021년 서울 생활체육포털 기준)",
       "note": "홈페이지 통합검색(체육관·시설)에서 대관 공고 못 찾음\nSheet1에는 중랑구 면목동으로 되어 있으나, 찾은 서일중은 서초구 소재 (중랑구 서일중은 확인 안 됨)\n서울 생활체육포털: 체육관 미개방 (2021.12 기준)",
-      "status": "no_notice",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -3966,6 +5209,8 @@
       "name": "서울고등학교",
       "baseName": "서울고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "서초구",
       "dong": "서초동",
       "level": "고",
@@ -3988,11 +5233,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": true
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.30",
+        "applyRange": "26.1.30~2.5",
+        "applyMethod": "",
+        "bucket": "1_late",
+        "sortKey": 230,
+        "nextHint": "2027학년도 공고는 2027년 1월 말 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -4001,6 +5255,8 @@
       "name": "서울화계초등학교",
       "baseName": "서울화계초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강북구",
       "dong": "미아동",
       "level": "초",
@@ -4023,11 +5279,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.19~1.21",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4036,6 +5301,8 @@
       "name": "수유중학교",
       "baseName": "수유중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강북구",
       "dong": "수유동",
       "level": "중",
@@ -4058,11 +5325,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.1.15",
+        "applyRange": "25.1.15~1.17",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 215,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -4071,6 +5347,8 @@
       "name": "인수중학교",
       "baseName": "인수중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강북구",
       "dong": "수유동",
       "level": "중",
@@ -4093,11 +5371,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.15",
+        "applyRange": "25.12.15~12.19",
+        "applyMethod": "방문 접수만",
+        "bucket": "12",
+        "sortKey": 115,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4106,6 +5393,8 @@
       "name": "서울미양초등학교",
       "baseName": "서울미양초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강북구",
       "dong": "미아동",
       "level": "초",
@@ -4128,11 +5417,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -4141,6 +5439,8 @@
       "name": "솔샘고등학교",
       "baseName": "솔샘고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강북구",
       "dong": "미아동",
       "level": "고",
@@ -4163,11 +5463,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4176,6 +5485,8 @@
       "name": "서울수송초등학교",
       "baseName": "서울수송초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강북구",
       "dong": "번동",
       "level": "초",
@@ -4198,11 +5509,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4211,6 +5531,8 @@
       "name": "화계중학교",
       "baseName": "화계중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강북구",
       "dong": "수유동",
       "level": "중",
@@ -4233,11 +5555,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4246,6 +5577,8 @@
       "name": "서울우이초등학교",
       "baseName": "서울우이초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "강북구",
       "dong": "수유동",
       "level": "초",
@@ -4268,11 +5601,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -4281,6 +5623,8 @@
       "name": "중계중학교 (2027 마감)",
       "baseName": "중계중학교",
       "tag": "2027 마감",
+      "excludeReason": "2027 마감",
+      "sheetColor": "#ff0000",
       "gu": "노원구",
       "dong": "중계동",
       "level": "중",
@@ -4299,15 +5643,24 @@
       "phone": "070-8677-8403",
       "parking": "확인 안 됨 (문의)",
       "note": "2027학년도 공고 (2026.12 게시)\n농구 주1회 가능\n2027.12.25~2028.2.29 화장실 공사로 화장실·샤워실 사용 불가\n본문에 개방기간 시작이 2026.3.1로 적힌 부분은 오타로 보임",
-      "status": "closed",
+      "status": "excluded",
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": true,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.12월",
+        "applyRange": "26.12.15~12.17",
+        "applyMethod": "방문 접수만",
+        "bucket": "12",
+        "sortKey": 115,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4316,6 +5669,8 @@
       "name": "서울녹천초등학교",
       "baseName": "서울녹천초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "월계동",
       "level": "초",
@@ -4338,11 +5693,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.5",
+        "applyRange": "26.2.6~2.11",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 306,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4351,6 +5715,8 @@
       "name": "서울상천초등학교",
       "baseName": "서울상천초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "초",
@@ -4373,11 +5739,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.28",
+        "applyRange": "26.2.4~2.6",
+        "applyMethod": "방문·이메일",
+        "bucket": "2",
+        "sortKey": 304,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4386,6 +5761,8 @@
       "name": "서울수암초등학교",
       "baseName": "서울수암초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "중계동",
       "level": "초",
@@ -4408,11 +5785,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.26",
+        "applyRange": "26.1.26~1.28",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4421,6 +5807,8 @@
       "name": "서울용동초등학교",
       "baseName": "서울용동초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "중계동",
       "level": "초",
@@ -4443,11 +5831,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.26",
+        "applyRange": "26.1.5~1.9",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": "2027 공고 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -4456,6 +5853,8 @@
       "name": "불암중학교",
       "baseName": "불암중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "하계동",
       "level": "중",
@@ -4478,11 +5877,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.2",
+        "applyRange": "26.1.5~1.9",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4491,6 +5899,8 @@
       "name": "상계중학교",
       "baseName": "상계중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "중",
@@ -4513,11 +5923,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.9",
+        "applyRange": "26.1.20~1.22",
+        "applyMethod": "",
+        "bucket": "1_late",
+        "sortKey": 220,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4526,6 +5945,8 @@
       "name": "신상중학교",
       "baseName": "신상중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "중",
@@ -4548,11 +5969,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2025.12.31",
+        "applyRange": "26.1.5~1.7",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -4561,6 +5991,8 @@
       "name": "신창중학교",
       "baseName": "신창중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "월계동",
       "level": "중",
@@ -4583,11 +6015,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.13",
+        "applyRange": "26.3.16~3.20",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 509,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -4596,6 +6037,8 @@
       "name": "서울상원초등학교 (농구 불가)",
       "baseName": "서울상원초등학교",
       "tag": "농구 불가",
+      "excludeReason": "농구 불가",
+      "sheetColor": "#ff0000",
       "gu": "노원구",
       "dong": "상계동",
       "level": "초",
@@ -4614,15 +6057,24 @@
       "phone": "02-952-7872",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.12 게시)\n농구·배구 종목 제외",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.19~1.23",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4631,6 +6083,8 @@
       "name": "한천중학교 (배드민턴 전용)",
       "baseName": "한천중학교",
       "tag": "배드민턴 전용",
+      "excludeReason": "배드민턴 전용",
+      "sheetColor": "#ff0000",
       "gu": "노원구",
       "dong": "공릉동",
       "level": "중",
@@ -4649,15 +6103,24 @@
       "phone": "02-948-5553",
       "parking": "확인 안 됨 (문의)",
       "note": "작년(2026학년도) 공고 참고하여 작성 (2026.1.23 게시)\n공고 시간표에 체육관 종목은 배드민턴만 있음",
-      "status": "unavailable",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": true,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.23",
+        "applyRange": "26.1.26~1.30",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4666,6 +6129,8 @@
       "name": "서울원광초등학교",
       "baseName": "서울원광초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "중계동",
       "level": "초",
@@ -4688,11 +6153,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4701,6 +6175,8 @@
       "name": "서울상경초등학교",
       "baseName": "서울상경초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "상계동",
       "level": "초",
@@ -4723,11 +6199,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4736,6 +6221,8 @@
       "name": "서울신계초등학교",
       "baseName": "서울신계초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "월계동",
       "level": "초",
@@ -4758,11 +6245,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4771,6 +6267,8 @@
       "name": "서울중현초등학교",
       "baseName": "서울중현초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "하계동",
       "level": "초",
@@ -4793,11 +6291,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4806,6 +6313,8 @@
       "name": "서울중원초등학교",
       "baseName": "서울중원초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "중계동",
       "level": "초",
@@ -4828,11 +6337,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4841,6 +6359,8 @@
       "name": "상원중학교",
       "baseName": "상원중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "상계동",
       "level": "중",
@@ -4863,11 +6383,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4876,6 +6405,8 @@
       "name": "상경중학교",
       "baseName": "상경중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "상계동",
       "level": "중",
@@ -4898,11 +6429,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4911,6 +6451,8 @@
       "name": "중원중학교",
       "baseName": "중원중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "노원구",
       "dong": "중계동",
       "level": "중",
@@ -4933,11 +6475,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4946,6 +6497,8 @@
       "name": "서울방학초등학교",
       "baseName": "서울방학초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "도봉구",
       "dong": "방학동",
       "level": "초",
@@ -4968,11 +6521,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.5",
+        "applyRange": "매년 ~1.31",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 231,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -4981,6 +6543,8 @@
       "name": "북서울중학교",
       "baseName": "북서울중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "도봉구",
       "dong": "도봉동",
       "level": "중",
@@ -5003,11 +6567,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.28",
+        "applyRange": "26.1.28~1.30",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 228,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -5016,6 +6589,8 @@
       "name": "자운고등학교",
       "baseName": "자운고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "도봉구",
       "dong": "창동",
       "level": "고",
@@ -5038,11 +6613,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.3.4",
+        "applyRange": "26.3.4~3.9",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 497,
+        "nextHint": "2027년 1월 화장실 공사 예정"
       },
       "parkCat": "unknown"
     },
@@ -5051,6 +6635,8 @@
       "name": "도봉중학교",
       "baseName": "도봉중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "도봉구",
       "dong": "도봉동",
       "level": "중",
@@ -5073,11 +6659,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -5086,6 +6681,8 @@
       "name": "서울신화초등학교",
       "baseName": "서울신화초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "도봉구",
       "dong": "창동",
       "level": "초",
@@ -5108,11 +6705,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -5121,6 +6727,8 @@
       "name": "서울자운초등학교",
       "baseName": "서울자운초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "도봉구",
       "dong": "창동",
       "level": "초",
@@ -5143,11 +6751,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -5156,6 +6773,8 @@
       "name": "서울창원초등학교",
       "baseName": "서울창원초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
       "gu": "도봉구",
       "dong": "창동",
       "level": "초",
@@ -5178,11 +6797,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -5191,6 +6819,8 @@
       "name": "서울양재초등학교",
       "baseName": "서울양재초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "서초구",
       "dong": "양재동",
       "level": "초",
@@ -5213,11 +6843,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.1.23",
+        "applyRange": "25.1.23~2.5",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 223,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -5226,6 +6865,8 @@
       "name": "서울대치초등학교",
       "baseName": "서울대치초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강남구",
       "dong": "대치동",
       "level": "초",
@@ -5248,11 +6889,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.11",
+        "applyRange": "26.2.23~2.24",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 323,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5261,6 +6911,8 @@
       "name": "세곡중학교",
       "baseName": "세곡중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강남구",
       "dong": "자곡동",
       "level": "중",
@@ -5283,11 +6935,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.23",
+        "applyRange": "26.3.23~3.27",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 516,
+        "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5296,6 +6957,8 @@
       "name": "중동중학교",
       "baseName": "중동중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강남구",
       "dong": "일원동",
       "level": "중",
@@ -5318,11 +6981,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.2.2~2.4",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 2월 초 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5331,6 +7003,8 @@
       "name": "경기여자고등학교",
       "baseName": "경기여자고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강남구",
       "dong": "개포동",
       "level": "고",
@@ -5353,11 +7027,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.28",
+        "applyRange": "26.1.28~2.3",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 228,
+        "nextHint": "2027학년도 공고는 2027년 1월 말 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5366,6 +7049,8 @@
       "name": "강남중학교 (2027 마감)",
       "baseName": "강남중학교",
       "tag": "2027 마감",
+      "excludeReason": "2027 마감",
+      "sheetColor": "#ff0000",
       "gu": "동작구",
       "dong": "대방동",
       "level": "중",
@@ -5384,15 +7069,24 @@
       "phone": "02-2086-6882",
       "parking": "가능 (1면 1시간 2,000원)",
       "note": "2027학년도 공고 (2026.12.8 게시)\n2027학년도 접수는 마감\n샤워실 사용 불가\n공고에 농구 금지 언급 없음\n체육관: 592.92㎡",
-      "status": "closed",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": true,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.12.8",
+        "applyRange": "26.12.9~12.16",
+        "applyMethod": "방문·이메일",
+        "bucket": "12",
+        "sortKey": 109,
+        "nextHint": "2027학년도 접수는 마감"
       },
       "parkCat": "ok"
     },
@@ -5401,6 +7095,8 @@
       "name": "상도중학교",
       "baseName": "상도중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "사당동",
       "level": "중",
@@ -5423,11 +7119,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.3",
+        "applyRange": "26.2.3~2.6",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 303,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5436,6 +7141,8 @@
       "name": "상현중학교",
       "baseName": "상현중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "상도동",
       "level": "중",
@@ -5458,11 +7165,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.20",
+        "applyRange": "26.1.21~1.23",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 221,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5471,6 +7187,8 @@
       "name": "장승중학교",
       "baseName": "장승중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "상도동",
       "level": "중",
@@ -5493,11 +7211,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.1.19~1.23",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5506,6 +7233,8 @@
       "name": "수도여자고등학교",
       "baseName": "수도여자고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동작구",
       "dong": "신대방동",
       "level": "고",
@@ -5528,11 +7257,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.13",
+        "applyRange": "26.2.20~2.24",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 320,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -5541,6 +7279,8 @@
       "name": "당곡중학교",
       "baseName": "당곡중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "관악구",
       "dong": "봉천동",
       "level": "중",
@@ -5563,11 +7303,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.16~1.23",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 216,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5576,6 +7325,8 @@
       "name": "삼성중학교",
       "baseName": "삼성중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "관악구",
       "dong": "신림동",
       "level": "중",
@@ -5598,11 +7349,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.22",
+        "applyRange": "26.1.28~1.29",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 228,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5611,6 +7371,8 @@
       "name": "서울문덕초등학교",
       "baseName": "서울문덕초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "송파구",
       "dong": "문정동",
       "level": "초",
@@ -5633,11 +7395,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2024.3.22",
+        "applyRange": "24.3.22~3.29",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 515,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -5646,6 +7417,8 @@
       "name": "서울석촌초등학교",
       "baseName": "서울석촌초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "송파구",
       "dong": "석촌동",
       "level": "초",
@@ -5668,11 +7441,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.3.18",
+        "applyRange": "25.3.18~3.24",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 511,
+        "nextHint": "2027학년도 공고는 홈페이지 검색에 없음 → 전화 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5681,6 +7463,8 @@
       "name": "자양고등학교",
       "baseName": "자양고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "광진구",
       "dong": "자양동",
       "level": "고",
@@ -5703,11 +7487,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.23",
+        "applyRange": "26.1.26~2.6",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5716,6 +7509,8 @@
       "name": "서울무학초등학교",
       "baseName": "서울무학초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성동구",
       "dong": "하왕십리동",
       "level": "초",
@@ -5738,11 +7533,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.14",
+        "applyRange": "26.1.21~1.23",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 221,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5751,6 +7555,8 @@
       "name": "경수중학교",
       "baseName": "경수중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성동구",
       "dong": "성수동2가",
       "level": "중",
@@ -5773,11 +7579,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.9~2.11",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 309,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -5786,6 +7601,8 @@
       "name": "경일고등학교",
       "baseName": "경일고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성동구",
       "dong": "성수동1가",
       "level": "고",
@@ -5808,11 +7625,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.20",
+        "applyRange": "26.1.20~1.28",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 220,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5821,6 +7647,8 @@
       "name": "당산중학교",
       "baseName": "당산중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "당산동",
       "level": "중",
@@ -5843,11 +7671,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.3~2.5",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 303,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5856,6 +7693,8 @@
       "name": "여의도중학교",
       "baseName": "여의도중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "여의도동",
       "level": "중",
@@ -5878,11 +7717,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.12~1.16",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 212,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -5891,6 +7739,8 @@
       "name": "대영고등학교",
       "baseName": "대영고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "신길동",
       "level": "고",
@@ -5913,11 +7763,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -5926,6 +7785,8 @@
       "name": "선유고등학교",
       "baseName": "선유고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "영등포구",
       "dong": "양평동4가",
       "level": "고",
@@ -5948,11 +7809,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.13",
+        "applyRange": "26.1.13~1.19",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 213,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -5961,6 +7831,8 @@
       "name": "명일중학교",
       "baseName": "명일중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강동구",
       "dong": "고덕동",
       "level": "중",
@@ -5983,11 +7855,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.26",
+        "applyRange": "26.1.5~1.9",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 205,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -5996,6 +7877,8 @@
       "name": "서울청구초등학교",
       "baseName": "서울청구초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "중구",
       "dong": "신당동",
       "level": "초",
@@ -6018,11 +7901,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.6",
+        "applyRange": "26.2.9~2.11",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 309,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6031,6 +7923,8 @@
       "name": "서울동신초등학교",
       "baseName": "서울동신초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "보문동3가",
       "level": "초",
@@ -6053,11 +7947,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.21",
+        "applyRange": "26.1.22~1.28",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 222,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6066,6 +7969,8 @@
       "name": "서울삼선초등학교",
       "baseName": "서울삼선초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "삼선동3가",
       "level": "초",
@@ -6088,11 +7993,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.21",
+        "applyRange": "26.1.22~1.26",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 222,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6101,6 +8015,8 @@
       "name": "서울석관초등학교",
       "baseName": "서울석관초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "석관동",
       "level": "초",
@@ -6123,11 +8039,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": true
+        "satAm": true,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2025.1.2",
+        "applyRange": "25.1.6~1.10",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 206,
+        "nextHint": ""
       },
       "parkCat": "ok"
     },
@@ -6136,6 +8061,8 @@
       "name": "서울성북초등학교",
       "baseName": "서울성북초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "성북동",
       "level": "초",
@@ -6158,11 +8085,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.14~1.30",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 214,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6171,6 +8107,8 @@
       "name": "서울숭덕초등학교",
       "baseName": "서울숭덕초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "성북구",
       "dong": "정릉동",
       "level": "초",
@@ -6193,11 +8131,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.9",
+        "applyRange": "26.2.10~2.12",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 310,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6206,6 +8153,8 @@
       "name": "서울공덕초등학교",
       "baseName": "서울공덕초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "마포구",
       "dong": "공덕동",
       "level": "초",
@@ -6228,11 +8177,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.14",
+        "applyRange": "26.1.19~1.25",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6241,6 +8199,8 @@
       "name": "서울성원초등학교",
       "baseName": "서울성원초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "마포구",
       "dong": "성산동",
       "level": "초",
@@ -6263,11 +8223,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": true,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.21",
+        "applyRange": "26.1.26~1.28",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -6276,6 +8245,8 @@
       "name": "서울신석초등학교",
       "baseName": "서울신석초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "마포구",
       "dong": "신수동",
       "level": "초",
@@ -6298,11 +8269,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2024.1.15",
+        "applyRange": "24.1.15~1.19",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 215,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -6311,6 +8291,8 @@
       "name": "서울갈산초등학교",
       "baseName": "서울갈산초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신정동",
       "level": "초",
@@ -6333,11 +8315,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.3.4",
+        "applyRange": "26.3.4~3.13",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 497,
+        "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -6346,6 +8337,8 @@
       "name": "서울강서초등학교",
       "baseName": "서울강서초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신월동",
       "level": "초",
@@ -6368,11 +8361,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.19~1.30",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6381,6 +8383,8 @@
       "name": "서울목동초등학교",
       "baseName": "서울목동초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신정동",
       "level": "초",
@@ -6403,11 +8407,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.16",
+        "applyRange": "26.1.16~1.20",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 216,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -6416,6 +8429,8 @@
       "name": "서울양목초등학교",
       "baseName": "서울양목초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신정동",
       "level": "초",
@@ -6438,11 +8453,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.3",
+        "applyRange": "25.12.8~12.10",
+        "applyMethod": "방문 접수만",
+        "bucket": "12",
+        "sortKey": 108,
+        "nextHint": "2027학년도 공고는 2026년 12월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6451,6 +8475,8 @@
       "name": "금옥중학교",
       "baseName": "금옥중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신정동",
       "level": "중",
@@ -6473,11 +8499,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.15~1.21",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_early",
+        "sortKey": 215,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6486,6 +8521,8 @@
       "name": "목동중학교",
       "baseName": "목동중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신정동",
       "level": "중",
@@ -6508,11 +8545,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.19~1.22",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6521,6 +8567,8 @@
       "name": "신목중학교",
       "baseName": "신목중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "목동",
       "level": "중",
@@ -6543,11 +8591,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6556,6 +8613,8 @@
       "name": "신서중학교",
       "baseName": "신서중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신정동",
       "level": "중",
@@ -6578,11 +8637,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.25",
+        "applyRange": "26.3.25~3.31",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 518,
+        "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6591,6 +8659,8 @@
       "name": "양동중학교",
       "baseName": "양동중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "목동",
       "level": "중",
@@ -6613,11 +8683,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.5",
+        "applyRange": "26.3.5~3.11",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 498,
+        "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6626,6 +8705,8 @@
       "name": "월촌중학교",
       "baseName": "월촌중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "목동",
       "level": "중",
@@ -6648,11 +8729,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.21",
+        "applyRange": "26.1.21~1.23",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 221,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6661,6 +8751,8 @@
       "name": "광영여자고등학교",
       "baseName": "광영여자고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "양천구",
       "dong": "신월동",
       "level": "고",
@@ -6683,11 +8775,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2024.12.6",
+        "applyRange": "",
+        "applyMethod": "이메일 접수",
+        "bucket": "12",
+        "sortKey": 106,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -6696,6 +8797,8 @@
       "name": "덕산중학교",
       "baseName": "덕산중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "은평구",
       "dong": "신사동",
       "level": "중",
@@ -6718,11 +8821,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.2",
+        "applyRange": "26.1.7~1.14",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 207,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -6731,6 +8843,8 @@
       "name": "불광중학교",
       "baseName": "불광중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "은평구",
       "dong": "불광동",
       "level": "중",
@@ -6753,11 +8867,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.20~1.23",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 220,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -6766,6 +8889,8 @@
       "name": "서울발산초등학교",
       "baseName": "서울발산초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "내발산동",
       "level": "초",
@@ -6788,11 +8913,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.26",
+        "applyRange": "26.1.26~1.30",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -6801,6 +8935,8 @@
       "name": "공항중학교",
       "baseName": "공항중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "공항동",
       "level": "중",
@@ -6823,11 +8959,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.23",
+        "applyRange": "26.1.26~1.30",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -6836,6 +8981,8 @@
       "name": "송정중학교",
       "baseName": "송정중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "공항동",
       "level": "중",
@@ -6858,11 +9005,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.1.26~1.30",
+        "applyMethod": "이메일 접수",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6871,6 +9027,8 @@
       "name": "대일고등학교",
       "baseName": "대일고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강서구",
       "dong": "등촌동",
       "level": "고",
@@ -6893,11 +9051,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2025.12.18",
+        "applyRange": "25.12.18~12.22",
+        "applyMethod": "방문·이메일",
+        "bucket": "12",
+        "sortKey": 118,
+        "nextHint": "2027학년도 공고는 아직 검색 안 됨 → 지금 바로 전화 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6906,6 +9073,8 @@
       "name": "서울면동초등학교",
       "baseName": "서울면동초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "중랑구",
       "dong": "면목동",
       "level": "초",
@@ -6928,11 +9097,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2024.3.12",
+        "applyRange": "24.3.12~3.14",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 505,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -6941,6 +9119,8 @@
       "name": "번동중학교",
       "baseName": "번동중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "강북구",
       "dong": "번동",
       "level": "중",
@@ -6963,11 +9143,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.9",
+        "applyRange": "26.1.19~1.21",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -6976,6 +9165,8 @@
       "name": "서울동일초등학교",
       "baseName": "서울동일초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "초",
@@ -6998,11 +9189,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1월",
+        "applyRange": "26.1.29~2.4",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 229,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7011,6 +9211,8 @@
       "name": "서울상계초등학교",
       "baseName": "서울상계초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "초",
@@ -7033,11 +9235,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.29",
+        "applyRange": "26.2.2~2.10",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7046,6 +9257,8 @@
       "name": "서울용원초등학교",
       "baseName": "서울용원초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "공릉동",
       "level": "초",
@@ -7068,11 +9281,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.22",
+        "applyRange": "26.1.23~1.28",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 223,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7081,6 +9303,8 @@
       "name": "노원중학교",
       "baseName": "노원중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "중",
@@ -7103,11 +9327,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.16",
+        "applyRange": "26.3.19~3.25",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 512,
+        "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -7116,6 +9349,8 @@
       "name": "수락고등학교",
       "baseName": "수락고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "노원구",
       "dong": "상계동",
       "level": "고",
@@ -7138,11 +9373,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.3.16",
+        "applyRange": "26.3.16~3.20",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 509,
+        "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7151,6 +9395,8 @@
       "name": "서울창경초등학교",
       "baseName": "서울창경초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "도봉구",
       "dong": "쌍문동",
       "level": "초",
@@ -7173,11 +9419,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2024.2.1",
+        "applyRange": "24.2.2~2.6",
+        "applyMethod": "",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": ""
       },
       "parkCat": "unknown"
     },
@@ -7186,6 +9441,8 @@
       "name": "창동중학교",
       "baseName": "창동중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "도봉구",
       "dong": "방학동",
       "level": "중",
@@ -7208,11 +9465,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.13",
+        "applyRange": "26.1.13~1.16",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 213,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7221,6 +9487,8 @@
       "name": "서울문화고등학교",
       "baseName": "서울문화고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "도봉구",
       "dong": "방학동",
       "level": "고",
@@ -7243,11 +9511,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7256,6 +9533,8 @@
       "name": "서울구로초등학교",
       "baseName": "서울구로초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "구로동",
       "level": "초",
@@ -7278,11 +9557,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.9",
+        "applyRange": "26.1.12~1.16",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_early",
+        "sortKey": 212,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7291,6 +9579,8 @@
       "name": "서울덕의초등학교",
       "baseName": "서울덕의초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "고척동",
       "level": "초",
@@ -7313,11 +9603,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.15",
+        "applyRange": "26.1.22~1.27",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 222,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7326,6 +9625,8 @@
       "name": "서울하늘숲초등학교",
       "baseName": "서울하늘숲초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "천왕동",
       "level": "초",
@@ -7348,11 +9649,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.24",
+        "applyRange": "26.2.25~3.3",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 325,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7361,6 +9671,8 @@
       "name": "개봉중학교",
       "baseName": "개봉중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "개봉동",
       "level": "중",
@@ -7383,11 +9695,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.27",
+        "applyRange": "26.1.29~2.4",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 229,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7396,6 +9717,8 @@
       "name": "개웅중학교",
       "baseName": "개웅중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "개봉동",
       "level": "중",
@@ -7418,11 +9741,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.8",
+        "applyRange": "26.1.19~1.21",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7431,6 +9763,8 @@
       "name": "경인중학교",
       "baseName": "경인중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "개봉동",
       "level": "중",
@@ -7453,11 +9787,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.23",
+        "applyRange": "26.1.26~1.30",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7466,6 +9809,8 @@
       "name": "구로중학교",
       "baseName": "구로중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "구로동",
       "level": "중",
@@ -7488,11 +9833,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.1.26~1.28",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 226,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7501,6 +9855,8 @@
       "name": "영림중학교",
       "baseName": "영림중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "구로동",
       "level": "중",
@@ -7523,11 +9879,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.3.27",
+        "applyRange": "26.3.27~4.1",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 520,
+        "nextHint": "2027학년도 공고는 2027년 1~3월 확인 필요"
       },
       "parkCat": "no"
     },
@@ -7536,6 +9901,8 @@
       "name": "천왕중학교",
       "baseName": "천왕중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "천왕동",
       "level": "중",
@@ -7558,11 +9925,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
-        "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.12",
+        "applyRange": "26.1.20~1.22",
+        "applyMethod": "방문·이메일",
+        "bucket": "1_late",
+        "sortKey": 220,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7571,6 +9947,8 @@
       "name": "구로고등학교",
       "baseName": "구로고등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "구로구",
       "dong": "구로동",
       "level": "고",
@@ -7593,11 +9971,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": false,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.23",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -7606,6 +9993,8 @@
       "name": "가재울중학교",
       "baseName": "가재울중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "서대문구",
       "dong": "북가좌동",
       "level": "중",
@@ -7628,11 +10017,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.9",
+        "applyRange": "26.1.12~1.19",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 212,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7641,6 +10039,8 @@
       "name": "연북중학교",
       "baseName": "연북중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "서대문구",
       "dong": "연희동",
       "level": "중",
@@ -7663,11 +10063,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.2.6",
+        "applyRange": "26.2.6~2.12",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 306,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7676,6 +10085,8 @@
       "name": "인왕중학교",
       "baseName": "인왕중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "서대문구",
       "dong": "홍제동",
       "level": "중",
@@ -7698,11 +10109,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": false,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.4.15",
+        "applyRange": "26.4.20~4.23",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 544,
+        "nextHint": "2027학년도 공고는 2027년 1~4월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7711,6 +10131,8 @@
       "name": "서울매동초등학교",
       "baseName": "서울매동초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "종로구",
       "dong": "필운동",
       "level": "초",
@@ -7733,11 +10155,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.13",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "ok"
     },
@@ -7746,6 +10177,8 @@
       "name": "서울명신초등학교",
       "baseName": "서울명신초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "종로구",
       "dong": "창신동",
       "level": "초",
@@ -7768,11 +10201,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": false,
-        "sunAm": false
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.19",
+        "applyRange": "26.1.19~1.26",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7781,6 +10223,8 @@
       "name": "서울용두초등학교",
       "baseName": "서울용두초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동대문구",
       "dong": "용두동",
       "level": "초",
@@ -7803,11 +10247,20 @@
       "bballExplicit": true,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": false,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.20",
+        "applyRange": "26.2.23~2.25",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 323,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7816,6 +10269,8 @@
       "name": "서울장평초등학교",
       "baseName": "서울장평초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동대문구",
       "dong": "장안동",
       "level": "초",
@@ -7838,11 +10293,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.2",
+        "applyRange": "26.2.2~2.6",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 302,
+        "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7851,6 +10315,8 @@
       "name": "서울전농초등학교",
       "baseName": "서울전농초등학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동대문구",
       "dong": "전농동",
       "level": "초",
@@ -7873,11 +10339,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2025.1.2",
+        "applyRange": "25.1.2~1.7",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_early",
+        "sortKey": 202,
+        "nextHint": ""
       },
       "parkCat": "no"
     },
@@ -7886,6 +10361,8 @@
       "name": "전일중학교",
       "baseName": "전일중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동대문구",
       "dong": "전농동",
       "level": "중",
@@ -7908,11 +10385,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": true
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.2.20",
+        "applyRange": "26.2.20~2.24",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 320,
+        "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
       "parkCat": "unknown"
     },
@@ -7921,6 +10407,8 @@
       "name": "청량중학교",
       "baseName": "청량중학교",
       "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
       "gu": "동대문구",
       "dong": "청량리동",
       "level": "중",
@@ -7943,11 +10431,20 @@
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": false,
-      "days": {
+      "slots": {
         "weekday": true,
-        "sat": true,
-        "sun": true,
-        "sunAm": false
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.1.14",
+        "applyRange": "26.1.19~1.23",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 219,
+        "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
       "parkCat": "ok"
     }

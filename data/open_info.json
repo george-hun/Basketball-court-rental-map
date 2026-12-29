@@ -2,4810 +2,3436 @@
   "가락고등학교": {
     "address": "서울특별시 송파구 송이로 42",
     "facility": "체육관,강당",
-    "area": "662㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022636&fileSn=00"
+    "area": "662㎡"
   },
   "가락중학교": {
     "address": "서울특별시 송파구 송이로 168번지",
     "facility": "체육관,강당",
-    "area": "1287㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027979&fileSn=00"
+    "area": "1287㎡"
   },
   "가산중학교": {
     "address": "서울특별시 금천구 시흥대로115길 115길 48(독산동 300-21)",
     "facility": "체육관,강당",
-    "area": "970㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027622&fileSn=00"
+    "area": "970㎡"
   },
   "가재울중학교": {
     "address": "서울특별시 서대문구 수색로 145-106(수색로 100-75)",
     "facility": "체육관,강당",
-    "area": "601㎡",
-    "capacity": "400",
-    "photo": ""
+    "area": "601㎡"
   },
   "강남중학교": {
     "address": "서울특별시 동작구 대방동15길 15길 29",
     "facility": "체육관,강당",
-    "area": "640㎡",
-    "capacity": "460",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023031&fileSn=00"
+    "area": "640㎡"
   },
   "강동중학교": {
     "address": "서울특별시 강동구 풍산로 237",
     "facility": "체육관,강당",
-    "area": "696㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000042784&fileSn=00"
+    "area": "696㎡"
   },
   "강북중학교": {
     "address": "서울특별시 강북구 한천로150길 강북중학교",
     "facility": "체육관,강당",
-    "area": "534㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027417&fileSn=00"
+    "area": "534㎡"
   },
   "개포중학교": {
     "address": "서울특별시 강남구 선릉로 660-37",
     "facility": "체육관,강당",
-    "area": "841.02㎡",
-    "capacity": "20",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047524&fileSn=00"
+    "area": "841.02㎡"
   },
   "거원중학교": {
     "address": "서울특별시 송파구 양산로2길 296",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000009526&fileSn=00"
+    "area": "486㎡"
   },
   "경기고등학교": {
     "address": "서울특별시 강남구 영동대로 74, 경기고등학교 (영동대로 643)",
     "facility": "체육관,강당",
-    "area": "723㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027924&fileSn=00"
+    "area": "723㎡"
   },
   "경기기계공업고등학교": {
     "address": "서울특별시 노원구 공릉로 공릉로264 경기기계공업고등학교",
     "facility": "체육관,강당",
-    "area": "894㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028589&fileSn=00"
+    "area": "894㎡"
   },
   "경기상업고등학교": {
     "address": "서울특별시 종로구 자하문로 89번지",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028060&fileSn=00"
+    "area": "450㎡"
   },
   "경기여자고등학교": {
     "address": "서울특별시 강남구 삼성로 152번지",
     "facility": "체육관,강당",
-    "area": "828㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028450&fileSn=00"
+    "area": "828㎡"
   },
   "경동고등학교": {
     "address": "서울특별시 성북구 보문로29길 3가 50",
     "facility": "체육관,강당",
-    "area": "758㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027768&fileSn=00"
+    "area": "758㎡"
   },
   "경복고등학교": {
     "address": "서울특별시 종로구 자하문로28가길 89-9",
     "facility": "체육관,강당",
-    "area": "860㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023640&fileSn=00"
+    "area": "860㎡"
   },
   "경서중학교": {
     "address": "서울특별시 강서구 양천로59길 1483번지",
     "facility": "체육관,강당",
-    "area": "1166㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029146&fileSn=00"
+    "area": "1166㎡"
   },
   "경수중학교": {
     "address": "서울특별시 성동구 뚝섬로13길 268번지",
     "facility": "체육관,강당",
-    "area": "680㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "680㎡"
   },
   "경인고등학교": {
     "address": "서울특별시 구로구 경인로46길 66-28번지",
     "facility": "체육관,강당",
-    "area": "1017㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031382&fileSn=00"
+    "area": "1017㎡"
   },
   "경인중학교": {
     "address": "서울특별시 구로구 경인로 143-4 (구로구 경인로 301)",
     "facility": "체육관,강당",
-    "area": "580㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000039525&fileSn=00"
+    "area": "580㎡"
   },
   "경일고등학교": {
     "address": "서울특별시 성동구 성수일로 22-27번지",
     "facility": "체육관,강당",
-    "area": "1050㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000048477&fileSn=00"
+    "area": "1050㎡"
   },
   "경일중학교": {
     "address": "서울특별시 성동구 성수일로 22-27번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025247&fileSn=00"
+    "area": "540㎡"
   },
   "고척중학교": {
     "address": "서울특별시 구로구 중앙로3길 76-2 새주소: 08225 서울특별시 구로구 중앙로3길 20(고척동)",
     "facility": "체육관,강당",
-    "area": "652㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022194&fileSn=00"
+    "area": "652㎡"
   },
   "공릉중학교": {
     "address": "서울특별시 노원구 노원로1길 노원로1길 42",
     "facility": "체육관,강당",
-    "area": "759㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027191&fileSn=00"
+    "area": "759㎡"
   },
   "공항고등학교": {
     "address": "서울특별시 강서구 방화대로34길 733-3번지",
     "facility": "체육관,강당",
-    "area": "850㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036218&fileSn=00"
+    "area": "850㎡"
   },
   "공항중학교": {
     "address": "서울특별시 강서구 방화대로 12-3번지",
     "facility": "체육관,강당",
-    "area": "841㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030287&fileSn=00"
+    "area": "841㎡"
   },
   "관악고등학교": {
     "address": "서울특별시 영등포구 영등포로6길 26",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "700㎡"
   },
   "관악중학교": {
     "address": "서울특별시 관악구 남부순환로237길 100-569",
     "facility": "체육관,강당",
-    "area": "580㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034643&fileSn=00"
+    "area": "580㎡"
   },
   "광남고등학교": {
     "address": "서울특별시 광진구 아차산로70길 554-11",
     "facility": "체육관,강당",
-    "area": "886㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000004017&fileSn=00"
+    "area": "886㎡"
   },
   "광남중학교": {
     "address": "서울특별시 광진구 아차산로70길 554-15",
     "facility": "체육관,강당",
-    "area": "518㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030108&fileSn=00"
+    "area": "518㎡"
   },
   "광양고등학교": {
     "address": "서울특별시 광진구 자양로3가길 674-1번지(새주소명: 광진구 자양로 3가길 31)",
     "facility": "체육관,강당",
-    "area": "684㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029506&fileSn=00"
+    "area": "684㎡"
   },
   "광양중학교": {
     "address": "서울특별시 광진구 자양로3길 674번지",
     "facility": "체육관,강당",
-    "area": "808㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022785&fileSn=00"
+    "area": "808㎡"
   },
   "광진중학교": {
     "address": "서울특별시 광진구 뚝섬로64길 693번지",
     "facility": "체육관,강당",
-    "area": "630㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025566&fileSn=00"
+    "area": "630㎡"
   },
   "대치중학교": {
     "address": "서울특별시 강남구 남부순환로378길 460번지",
     "facility": "체육관,강당",
-    "area": "1000㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "1000㎡"
   },
   "덕산중학교": {
     "address": "서울특별시 은평구 가좌로 265-4번지",
     "facility": "체육관,강당",
-    "area": "682㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047578&fileSn=00"
+    "area": "682㎡"
   },
   "덕수중학교": {
     "address": "서울특별시 중구 마른내로9길 3",
     "facility": "체육관,강당",
-    "area": "756㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028001&fileSn=00"
+    "area": "756㎡"
   },
   "도봉중학교": {
     "address": "서울특별시 도봉구 마들로 622-40번지(마들길 671)",
     "facility": "체육관,강당",
-    "area": "568㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026827&fileSn=00"
+    "area": "568㎡"
   },
   "도선고등학교": {
     "address": "서울특별시 성동구 마장로 1070-4",
     "facility": "체육관,강당",
-    "area": "817㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030294&fileSn=00"
+    "area": "817㎡"
   },
   "독산고등학교": {
     "address": "서울특별시 금천구 문성로 907-34",
     "facility": "체육관,강당",
-    "area": "690㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026683&fileSn=00"
+    "area": "690㎡"
   },
   "동마중학교": {
     "address": "서울특별시 성동구 마조로11길 405-45",
     "facility": "체육관,강당",
-    "area": "659㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021883&fileSn=00"
+    "area": "659㎡"
   },
   "강신중학교": {
     "address": "서울특별시 양천구 남부순환로 1010번지",
     "facility": "체육관,강당",
-    "area": "762㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028077&fileSn=00"
+    "area": "762㎡"
   },
   "강일중학교": {
     "address": "서울특별시 강동구 고덕로27길 414-17",
     "facility": "체육관,강당",
-    "area": "678㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029861&fileSn=00"
+    "area": "678㎡"
   },
   "강현중학교": {
     "address": "서울특별시 동작구 상도로13라길 335-5번지",
     "facility": "체육관,강당",
-    "area": "718㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "718㎡"
   },
   "개봉중학교": {
     "address": "서울특별시 구로구 고척로21나길 24-2번지(08250 서울시 구로구 고척로 21나길 68(개봉동))",
     "facility": "체육관,강당",
-    "area": "488㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025649&fileSn=00"
+    "area": "488㎡"
   },
   "개웅중학교": {
     "address": "서울특별시 구로구 개봉로11길 273-15호",
     "facility": "체육관,강당",
-    "area": "524㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029093&fileSn=00"
+    "area": "524㎡"
   },
   "개원중학교": {
     "address": "서울특별시 강남구 영동대로 강남구 개포2동 184번지",
     "facility": "체육관,강당",
-    "area": "994㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "994㎡"
   },
   "당곡중학교": {
     "address": "서울특별시 관악구 봉천로13길 682번지",
     "facility": "체육관,강당",
-    "area": "856㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023338&fileSn=00"
+    "area": "856㎡"
   },
   "당산서중학교": {
     "address": "서울특별시 영등포구 당산로41길 12 (당산동5가, 당산서중학교)",
     "facility": "체육관,강당",
-    "area": "435㎡",
-    "capacity": "20",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028416&fileSn=00"
+    "area": "435㎡"
   },
   "당산중학교": {
     "address": "서울특별시 영등포구 버드나루로",
     "facility": "체육관,강당",
-    "area": "616㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000015803&fileSn=00"
+    "area": "616㎡"
   },
   "대림중학교": {
     "address": "서울특별시 영등포구 시흥대로185길 6",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022749&fileSn=00"
+    "area": "600㎡"
   },
   "대방중학교": {
     "address": "서울특별시 동작구 여의대방로10길 492-200(여의대방로10길 24)",
     "facility": "체육관,강당",
-    "area": "641㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023703&fileSn=00"
+    "area": "641㎡"
   },
   "대영고등학교": {
     "address": "서울특별시 영등포구 도림로86길 16",
     "facility": "체육관,강당",
-    "area": "810㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030606&fileSn=00"
+    "area": "810㎡"
   },
   "대청중학교": {
     "address": "서울특별시 강남구 양재천로 321",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "450㎡"
   },
   "남서울중학교": {
     "address": "서울특별시 관악구 남부순환로172길 1690-3 남서울중학교",
     "facility": "체육관,강당",
-    "area": "522㎡",
-    "capacity": "700",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023238&fileSn=00"
+    "area": "522㎡"
   },
   "남성중학교": {
     "address": "서울특별시 동작구 남부순환로269길 304-45번지",
     "facility": "체육관,강당",
-    "area": "610㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022685&fileSn=00"
+    "area": "610㎡"
   },
   "노곡중학교": {
     "address": "서울특별시 도봉구 노해로70길 95",
     "facility": "체육관,강당",
-    "area": "739㎡",
-    "capacity": "700",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021718&fileSn=00"
+    "area": "739㎡"
   },
   "노원고등학교": {
     "address": "서울특별시 노원구 노원로 664번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "40",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031205&fileSn=00"
+    "area": "540㎡"
   },
   "노원중학교": {
     "address": "서울특별시 노원구 동일로213길 742~743 743번지",
     "facility": "체육관,강당",
-    "area": "658㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029129&fileSn=00"
+    "area": "658㎡"
   },
   "녹천중학교": {
     "address": "서울특별시 노원구 월계로 321-7번지",
     "facility": "체육관,강당",
-    "area": "1117㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022872&fileSn=00"
+    "area": "1117㎡"
   },
   "당곡고등학교": {
     "address": "서울특별시 관악구 봉천로21길 682번지",
     "facility": "체육관,강당",
-    "area": "850㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022928&fileSn=00"
+    "area": "850㎡"
   },
   "구로고등학교": {
     "address": "서울특별시 구로구 가마산로27길 105-1",
     "facility": "체육관,강당",
-    "area": "651㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030668&fileSn=00"
+    "area": "651㎡"
   },
   "구로중학교": {
     "address": "서울특별시 구로구 구로중앙로 90번지",
     "facility": "체육관,강당",
-    "area": "708㎡(마루)",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021697&fileSn=00"
+    "area": "708㎡(마루)"
   },
   "구룡중학교": {
     "address": "서울특별시 강남구 선릉로 서울특별시 강남구 선릉로 103",
     "facility": "체육관,강당",
-    "area": "594㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "594㎡"
   },
   "구산중학교": {
     "address": "서울특별시 은평구 갈현로15길 갈현로15길 20-23",
     "facility": "체육관,강당",
-    "area": "997㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000042446&fileSn=00"
+    "area": "997㎡"
   },
   "구암고등학교": {
     "address": "서울특별시 관악구 성현로 1712-25",
     "facility": "체육관,강당",
-    "area": "834㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025475&fileSn=00"
+    "area": "834㎡"
   },
   "구암중학교": {
     "address": "서울특별시 관악구 성현로 1712-5",
     "facility": "체육관,강당",
-    "area": "487㎡",
-    "capacity": "20",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000039284&fileSn=00"
+    "area": "487㎡"
   },
   "구의중학교": {
     "address": "서울특별시 광진구 광나루로30길 303-18(광나루로30길80)",
     "facility": "체육관,강당",
-    "area": "1896㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000046211&fileSn=00"
+    "area": "1896㎡"
   },
   "구일중학교": {
     "address": "서울특별시 구로구 구일로 90-133",
     "facility": "체육관,강당",
-    "area": "973㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029562&fileSn=00"
+    "area": "973㎡"
   },
   "구현고등학교": {
     "address": "서울특별시 구로구 경인로53가길 625-30",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022719&fileSn=00"
+    "area": "540㎡"
   },
   "국사봉중학교": {
     "address": "서울특별시 동작구 양녕로20길 산65-41번지",
     "facility": "체육관,강당",
-    "area": "627㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026910&fileSn=00"
+    "area": "627㎡"
   },
   "금옥여자고등학교": {
     "address": "서울특별시 양천구 신정로 신정로 213",
     "facility": "체육관,강당",
-    "area": "714㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023005&fileSn=00"
+    "area": "714㎡"
   },
   "금옥중학교": {
     "address": "서울특별시 양천구 신정로 729번지",
     "facility": "체육관,강당",
-    "area": "495㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027402&fileSn=00"
+    "area": "495㎡"
   },
   "금천고등학교": {
     "address": "서울특별시 금천구 시흥대로38길 산24-4",
     "facility": "체육관,강당",
-    "area": "481㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "481㎡"
   },
   "금호고등학교": {
     "address": "서울특별시 성동구 금호로 서울특별시 성동구 금호로 118 (금호고등학교)",
     "facility": "체육관,강당",
-    "area": "512㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025987&fileSn=00"
+    "area": "512㎡"
   },
   "길음중학교": {
     "address": "서울특별시 성북구 길음로 길음로 144",
     "facility": "체육관,강당",
-    "area": "709㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030177&fileSn=00"
+    "area": "709㎡"
   },
   "난곡중학교": {
     "address": "서울특별시 금천구 문성로 906-41번지",
     "facility": "체육관,강당",
-    "area": "993㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031917&fileSn=00"
+    "area": "993㎡"
   },
   "마장중학교": {
     "address": "서울특별시 성동구 마장로35나길 마장로35나길 31",
     "facility": "체육관,강당",
-    "area": "796㎡",
-    "capacity": "600",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026302&fileSn=00"
+    "area": "796㎡"
   },
   "면목고등학교": {
     "address": "서울특별시 중랑구 용마산로72길 77번지 면목고등학교",
     "facility": "체육관,강당",
-    "area": "709㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028768&fileSn=00"
+    "area": "709㎡"
   },
   "면목중학교": {
     "address": "서울특별시 중랑구 용마산로70길 490번지",
     "facility": "체육관,강당",
-    "area": "548㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030792&fileSn=00"
+    "area": "548㎡"
   },
   "명일여자고등학교": {
     "address": "서울특별시 강동구 명일로 350, 명일여자고등학교",
     "facility": "체육관,강당",
-    "area": "950㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "950㎡"
   },
   "명일중학교": {
     "address": "서울특별시 강동구 양재대로156길 489번지",
     "facility": "체육관,강당",
-    "area": "1618㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "1618㎡"
   },
   "목동중학교": {
     "address": "서울특별시 양천구 목동동로 88-1번지 (신주소) 양천구 목동동로 172",
     "facility": "체육관,강당",
-    "area": "670㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021928&fileSn=00"
+    "area": "670㎡"
   },
   "목운중학교": {
     "address": "서울특별시 양천구 목동동로 922",
     "facility": "체육관,강당",
-    "area": "1180㎡",
-    "capacity": "1500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000046223&fileSn=00"
+    "area": "1180㎡"
   },
   "무학중학교": {
     "address": "서울특별시 성동구 행당로 322-1번지 (도로명: 서울특별시 성동구 행당로 120)",
     "facility": "체육관,강당",
-    "area": "566㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026317&fileSn=00"
+    "area": "566㎡"
   },
   "동작고등학교": {
     "address": "서울특별시 동작구 솔밭로 236-4",
     "facility": "체육관,강당",
-    "area": "648㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000042192&fileSn=00"
+    "area": "648㎡"
   },
   "동작중학교": {
     "address": "서울특별시 동작구 동작대로39가길 83",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021590&fileSn=00"
+    "area": "540㎡"
   },
   "둔촌고등학교": {
     "address": "서울특별시 강동구 명일로 79-3",
     "facility": "체육관,강당",
-    "area": "1100㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029504&fileSn=00"
+    "area": "1100㎡"
   },
   "둔촌중학교": {
     "address": "서울특별시 강동구 진황도로61길 19-1번지",
     "facility": "체육관,강당",
-    "area": "752㎡",
-    "capacity": "40",
-    "photo": ""
+    "area": "752㎡"
   },
   "등원중학교": {
     "address": "서울특별시 강서구 화곡로65길 707-4번지",
     "facility": "체육관,강당",
-    "area": "513㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028110&fileSn=00"
+    "area": "513㎡"
   },
   "등촌고등학교": {
     "address": "서울특별시 강서구 공항대로39길 공항대로39길 115",
     "facility": "체육관,강당",
-    "area": "779㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030239&fileSn=00"
+    "area": "779㎡"
   },
   "마곡하늬중학교": {
     "address": "서울특별시 강서구 마곡서1로 강서구 마곡서1로 16",
     "facility": "체육관,강당",
-    "area": "2124㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000043458&fileSn=00"
+    "area": "2124㎡"
   },
   "문래중학교": {
     "address": "서울특별시 영등포구 선유서로13길 44번지",
     "facility": "체육관,강당",
-    "area": "670㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023058&fileSn=00"
+    "area": "670㎡"
   },
   "문성중학교": {
     "address": "서울특별시 금천구 독산로102길 61번지(독산로 102길 78)",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036434&fileSn=00"
+    "area": "486㎡"
   },
   "문정고등학교": {
     "address": "서울특별시 송파구 송이로34길 90",
     "facility": "체육관,강당",
-    "area": "864㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026265&fileSn=00"
+    "area": "864㎡"
   },
   "문정중학교": {
     "address": "서울특별시 송파구 문정로 12-1",
     "facility": "체육관,강당",
-    "area": "689㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026532&fileSn=00"
+    "area": "689㎡"
   },
   "문창중학교": {
     "address": "서울특별시 동작구 여의대방로22나길 364-58 문창중학교",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "300",
-    "photo": ""
+    "area": ""
   },
   "문현중학교": {
     "address": "서울특별시 송파구 충민로 838-3",
     "facility": "체육관,강당",
-    "area": "821㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025218&fileSn=00"
+    "area": "821㎡"
   },
   "미성중학교": {
     "address": "서울특별시 관악구 문성로16길 745-24",
     "facility": "체육관,강당",
-    "area": "587㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025091&fileSn=00"
+    "area": "587㎡"
   },
   "방산고등학교": {
     "address": "서울특별시 송파구 오금로27길 220-5번지",
     "facility": "체육관,강당",
-    "area": "819㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000009218&fileSn=00"
+    "area": "819㎡"
   },
   "방산중학교": {
     "address": "서울특별시 송파구 오금로29길 220번지",
     "facility": "체육관,강당",
-    "area": "721㎡",
-    "capacity": "800",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021694&fileSn=00"
+    "area": "721㎡"
   },
   "방원중학교": {
     "address": "서울특별시 강서구 금낭화로 808번지",
     "facility": "체육관,강당",
-    "area": "640㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026413&fileSn=00"
+    "area": "640㎡"
   },
   "방이중학교": {
     "address": "서울특별시 송파구 오금로11길 오금로 11길 64",
     "facility": "체육관,강당",
-    "area": "650㎡",
-    "capacity": "364",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036271&fileSn=00"
+    "area": "650㎡"
   },
   "방학중학교": {
     "address": "서울특별시 도봉구 시루봉로 313번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027157&fileSn=00"
+    "area": "540㎡"
   },
   "방화중학교": {
     "address": "서울특별시 강서구 개화동로27길 636-2",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": ""
+    "area": ""
   },
   "백석중학교": {
     "address": "서울특별시 강서구 등촌로51나길 등촌로 51 나길 35",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027410&fileSn=00"
+    "area": "540㎡"
   },
   "백운중학교": {
     "address": "서울특별시 도봉구 도봉로129길 68-2번지",
     "facility": "체육관,강당",
-    "area": "672㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "672㎡"
   },
   "번동중학교": {
     "address": "서울특별시 강북구 오현로35길 230~234 231번지",
     "facility": "체육관,강당",
-    "area": "646㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030354&fileSn=00"
+    "area": "646㎡"
   },
   "봉림중학교": {
     "address": "서울특별시 관악구 장군봉길 1531-38(장군봉길72)",
     "facility": "체육관,강당",
-    "area": "882㎡",
-    "capacity": "0",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023071&fileSn=00"
+    "area": "882㎡"
   },
   "봉원중학교": {
     "address": "서울특별시 관악구 관악로24가길 25-19번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036629&fileSn=00"
+    "area": "540㎡"
   },
   "봉은중학교": {
     "address": "서울특별시 강남구 영동대로128길 82-7번지",
     "facility": "체육관,강당",
-    "area": "894㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "894㎡"
   },
   "봉화중학교": {
     "address": "서울특별시 중랑구 망우로70길 122-1",
     "facility": "체육관,강당",
-    "area": "595㎡",
-    "capacity": "600",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027690&fileSn=00"
+    "area": "595㎡"
   },
   "북서울중학교": {
     "address": "서울특별시 도봉구 도봉로169가길 585번지",
     "facility": "체육관,강당",
-    "area": "1002㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025694&fileSn=00"
+    "area": "1002㎡"
   },
   "불광중학교": {
     "address": "서울특별시 은평구 불광로 173번지",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022090&fileSn=00"
+    "area": "486㎡"
   },
   "불암중학교": {
     "address": "서울특별시 노원구 한글비석로5길 288-3",
     "facility": "체육관,강당",
-    "area": "756㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026462&fileSn=00"
+    "area": "756㎡"
   },
   "사당중학교": {
     "address": "서울특별시 동작구 사당로9가길 209-16",
     "facility": "체육관,강당",
-    "area": "398㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026930&fileSn=00"
+    "area": "398㎡"
   },
   "서울개롱초등학교": {
     "address": "서울특별시 송파구 문정로 159",
     "facility": "체육관,강당",
-    "area": "597㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028126&fileSn=00"
+    "area": "597㎡"
   },
   "서울개명초등학교": {
     "address": "서울특별시 구로구 개봉로1다길 산64-21(개봉로 1다길 16-9)",
     "facility": "체육관,강당",
-    "area": "731㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032371&fileSn=00"
+    "area": "731㎡"
   },
   "서울개원초등학교": {
     "address": "서울특별시 강남구 선릉로 660-10번지",
     "facility": "체육관,강당",
-    "area": "580㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000049019&fileSn=00"
+    "area": "580㎡"
   },
   "서울개일초등학교": {
     "address": "서울특별시 강남구 개포로 174번지",
     "facility": "체육관,강당",
-    "area": "567㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025884&fileSn=00"
+    "area": "567㎡"
   },
   "서울개포초등학교": {
     "address": "서울특별시 강남구 삼성로4길 삼성로4길 30",
     "facility": "체육관,강당",
-    "area": "754㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "754㎡"
   },
   "삼성고등학교": {
     "address": "서울특별시 관악구 신림로 222번지",
     "facility": "체육관,강당",
-    "area": "745㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029716&fileSn=00"
+    "area": "745㎡"
   },
   "삼성중학교": {
     "address": "서울특별시 관악구 신림로3가길 220-1번지",
     "facility": "체육관,강당",
-    "area": "675㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027449&fileSn=00"
+    "area": "675㎡"
   },
   "삼정중학교": {
     "address": "서울특별시 강서구 금낭화로 210",
     "facility": "체육관,강당",
-    "area": "310㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030447&fileSn=00"
+    "area": "310㎡"
   },
   "상경중학교": {
     "address": "서울특별시 노원구 동일로227길 653번지",
     "facility": "체육관,강당",
-    "area": "691㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028290&fileSn=00"
+    "area": "691㎡"
   },
   "상계제일중학교": {
     "address": "서울특별시 노원구 덕릉로86길 덕릉로86길 29-15",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022792&fileSn=00"
+    "area": "720㎡"
   },
   "상계중학교": {
     "address": "서울특별시 노원구 노원로 195-5",
     "facility": "체육관,강당",
-    "area": "676㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026789&fileSn=00"
+    "area": "676㎡"
   },
   "상도중학교": {
     "address": "서울특별시 동작구 사당로2가길 181-20번지",
     "facility": "체육관,강당",
-    "area": "570㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000037436&fileSn=00"
+    "area": "570㎡"
   },
   "상신중학교": {
     "address": "서울특별시 은평구 증산로15길 은평구 증산로 15길 61",
     "facility": "체육관,강당",
-    "area": "643㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029679&fileSn=00"
+    "area": "643㎡"
   },
   "상암고등학교": {
     "address": "서울특별시 마포구 월드컵북로 355-1",
     "facility": "체육관,강당",
-    "area": "801㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028847&fileSn=00"
+    "area": "801㎡"
   },
   "상암중학교": {
     "address": "서울특별시 마포구 상암산로1길 1657(지번) 상암중학교",
     "facility": "체육관,강당",
-    "area": "631㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027528&fileSn=00"
+    "area": "631㎡"
   },
   "상원중학교": {
     "address": "서울특별시 노원구 수락산로 632번지",
     "facility": "체육관,강당",
-    "area": "594㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028915&fileSn=00"
+    "area": "594㎡"
   },
   "상현중학교": {
     "address": "서울특별시 동작구 사당로2길 111-52",
     "facility": "체육관,강당",
-    "area": "714㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029748&fileSn=00"
+    "area": "714㎡"
   },
   "서운중학교": {
     "address": "서울특별시 서초구 서운로 1325-1",
     "facility": "체육관,강당",
-    "area": "706㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000033535&fileSn=00"
+    "area": "706㎡"
   },
   "서울가곡초등학교": {
     "address": "서울특별시 강서구 공항대로36길 153-7번지",
     "facility": "체육관,강당",
-    "area": "675㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034254&fileSn=00"
+    "area": "675㎡"
   },
   "서울가동초등학교": {
     "address": "서울특별시 송파구 중대로20길 163번지",
     "facility": "체육관,강당",
-    "area": "768㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031504&fileSn=00"
+    "area": "768㎡"
   },
   "서울가락초등학교": {
     "address": "서울특별시 송파구 송파대로37길 477번지",
     "facility": "체육관,강당",
-    "area": "760㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032755&fileSn=00"
+    "area": "760㎡"
   },
   "서울가원초등학교": {
     "address": "서울특별시 송파구 중대로4길 150-10 (송파대로 4길 8)",
     "facility": "체육관,강당",
-    "area": "650㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025545&fileSn=00"
+    "area": "650㎡"
   },
   "서울가재울초등학교": {
     "address": "서울특별시 서대문구 모래내로15길 385-1",
     "facility": "체육관,강당",
-    "area": "536㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000019833&fileSn=00"
+    "area": "536㎡"
   },
   "서울가주초등학교": {
     "address": "서울특별시 송파구 오금로40길 140-6번지",
     "facility": "체육관,강당",
-    "area": "570㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000040079&fileSn=00"
+    "area": "570㎡"
   },
   "서울갈산초등학교": {
     "address": "서울특별시 양천구 목동로 목동로 31",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026369&fileSn=00"
+    "area": "540㎡"
   },
   "서울강남초등학교": {
     "address": "서울특별시 동작구 강남초등길 501-1",
     "facility": "체육관,강당",
-    "area": "1084㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025251&fileSn=00"
+    "area": "1084㎡"
   },
   "서울강덕초등학교": {
     "address": "서울특별시 강동구 동남로82길 동남로82길 94-54",
     "facility": "체육관,강당",
-    "area": "528㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "528㎡"
   },
   "서울강동초등학교": {
     "address": "서울특별시 강동구 상암로14길 306번지(서울시 강동구 상암로14길 77)",
     "facility": "체육관,강당",
-    "area": "751㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028302&fileSn=00"
+    "area": "751㎡"
   },
   "서울강명초등학교": {
     "address": "서울특별시 강동구 상일로 74-1",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025728&fileSn=00"
+    "area": ""
   },
   "서울강서초등학교": {
     "address": "서울특별시 양천구 오목로 441번지",
     "facility": "체육관,강당",
-    "area": "719㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029369&fileSn=00"
+    "area": "719㎡"
   },
   "서울강솔초등학교": {
     "address": "서울특별시 강동구 고덕로97길 694",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029363&fileSn=00"
+    "area": "660㎡"
   },
   "서울강월초등학교": {
     "address": "서울특별시 양천구 신월로 신월로 97 (987-3번지)",
     "facility": "체육관,강당",
-    "area": "297㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027722&fileSn=00"
+    "area": "297㎡"
   },
   "서울강일초등학교": {
     "address": "서울특별시 강동구 아리수로98길 685번지",
     "facility": "체육관,강당",
-    "area": "766㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021893&fileSn=00"
+    "area": "766㎡"
   },
   "서울광희초등학교": {
     "address": "서울특별시 중구 다산로 254-16 (도로명주소: 서울시 중구 다산로 269)",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "120",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028211&fileSn=00"
+    "area": "450㎡"
   },
   "서울교동초등학교": {
     "address": "서울특별시 종로구 삼일대로 2번지 서울교동초등학교",
     "facility": "체육관,강당",
-    "area": "396㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030496&fileSn=00"
+    "area": "396㎡"
   },
   "서울구로남초등학교": {
     "address": "서울특별시 구로구 디지털로27길 253번지",
     "facility": "체육관,강당",
-    "area": "643㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027063&fileSn=00"
+    "area": "643㎡"
   },
   "서울구로초등학교": {
     "address": "서울특별시 구로구 구로중앙로27나길 (구로중앙로 27 나길 9)",
     "facility": "체육관,강당",
-    "area": "6355㎡",
-    "capacity": "15",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000033662&fileSn=00"
+    "area": "6355㎡"
   },
   "서울구룡초등학교": {
     "address": "서울특별시 강남구 개포로 655번지",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028989&fileSn=00"
+    "area": "660㎡"
   },
   "서울구산초등학교": {
     "address": "서울특별시 은평구 서오릉로15길 서오릉로15길 16 (152-3번지)",
     "facility": "체육관,강당",
-    "area": "615㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000043341&fileSn=00"
+    "area": "615㎡"
   },
   "서울구암초등학교": {
     "address": "서울특별시 관악구 구암길 491-5 서울구암초등학교",
     "facility": "체육관,강당",
-    "area": "568㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "568㎡"
   },
   "서울구의초등학교": {
     "address": "서울특별시 광진구 광나루로30길 서울시 광진구 광나루로 30길 49",
     "facility": "체육관,강당",
-    "area": "740㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022770&fileSn=00"
+    "area": "740㎡"
   },
   "서울금천초등학교": {
     "address": "서울특별시 금천구 탑골로5길 218-6",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023086&fileSn=00"
+    "area": "540㎡"
   },
   "서울금화초등학교": {
     "address": "서울특별시 서대문구 통일로 (천연동) 통일로 165",
     "facility": "체육관,강당",
-    "area": "643㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026877&fileSn=00"
+    "area": "643㎡"
   },
   "서울길동초등학교": {
     "address": "서울특별시 강동구 양재대로116길",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028115&fileSn=00"
+    "area": ""
   },
   "서울난곡초등학교": {
     "address": "서울특별시 관악구 난곡로35길 711-136",
     "facility": "체육관,강당",
-    "area": "568㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "568㎡"
   },
   "서울난우초등학교": {
     "address": "서울특별시 관악구 난우길 589-1",
     "facility": "체육관,강당",
-    "area": "985㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "985㎡"
   },
   "서울난향초등학교": {
     "address": "서울특별시 관악구 난향길 672",
     "facility": "체육관,강당",
-    "area": "678㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029053&fileSn=00"
+    "area": "678㎡"
   },
   "서울공업고등학교": {
     "address": "서울특별시 동작구 대방동1길 대방동1길 46",
     "facility": "체육관,강당",
-    "area": "717㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030990&fileSn=00"
+    "area": "717㎡"
   },
   "서울공진초등학교": {
     "address": "서울특별시 강서구 마곡서로 마곡서로 33",
     "facility": "체육관,강당",
-    "area": "676㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000018124&fileSn=00"
+    "area": "676㎡"
   },
   "서울공항초등학교": {
     "address": "서울특별시 강서구 마곡서1로 743-5",
     "facility": "체육관,강당",
-    "area": "676㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "676㎡"
   },
   "서울관악초등학교": {
     "address": "서울특별시 관악구 청룡4길 920",
     "facility": "체육관,강당",
-    "area": "1113㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034345&fileSn=00"
+    "area": "1113㎡"
   },
   "서울광남초등학교": {
     "address": "서울특별시 광진구 아차산로70길 554번지",
     "facility": "체육관,강당",
-    "area": "750㎡",
-    "capacity": "163",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027748&fileSn=00"
+    "area": "750㎡"
   },
   "서울광장초등학교": {
     "address": "서울특별시 광진구 광장로1길 389번지(광장로1길 27)",
     "facility": "체육관,강당",
-    "area": "553㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022400&fileSn=00"
+    "area": "553㎡"
   },
   "서울광진초등학교": {
     "address": "서울특별시 광진구 자양로40길 60-44번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000045457&fileSn=00"
+    "area": "540㎡"
   },
   "서울광진학교": {
     "address": "서울특별시 광진구 강변역로 587-52",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "486㎡"
   },
   "서울거원초등학교": {
     "address": "서울특별시 송파구 양산로2길 서울특별시 송파구 거여2동 296-1번지",
     "facility": "체육관,강당",
-    "area": "557㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030409&fileSn=00"
+    "area": "557㎡"
   },
   "서울경동초등학교": {
     "address": "서울특별시 성동구 성수일로 19-1번지",
     "facility": "체육관,강당",
-    "area": "732㎡",
-    "capacity": "0",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030443&fileSn=00"
+    "area": "732㎡"
   },
   "서울경수초등학교": {
     "address": "서울특별시 성동구 뚝섬로13길 268번지",
     "facility": "체육관,강당",
-    "area": "912㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027093&fileSn=00"
+    "area": "912㎡"
   },
   "서울경인초등학교(신청불가-공사중)": {
     "address": "서울특별시 양천구 안양천로 911-4(안양천로 1009)",
     "facility": "체육관,강당",
-    "area": "631㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027822&fileSn=00"
+    "area": "631㎡"
   },
   "서울계남초등학교": {
     "address": "서울특별시 양천구 목동동로2길 325-7번지",
     "facility": "체육관,강당",
-    "area": "983㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022710&fileSn=00"
+    "area": "983㎡"
   },
   "서울계상초등학교": {
     "address": "서울특별시 노원구 한글비석로41가길 447-1",
     "facility": "체육관,강당",
-    "area": "712㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029799&fileSn=00"
+    "area": "712㎡"
   },
   "서울고덕초등학교": {
     "address": "서울특별시 강동구 아리수로82길 158번지",
     "facility": "체육관,강당",
-    "area": "567㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022446&fileSn=00"
+    "area": "567㎡"
   },
   "서울고등학교": {
     "address": "서울특별시 서초구 효령로 197",
     "facility": "체육관,강당",
-    "area": "1456㎡",
-    "capacity": "700",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029340&fileSn=00"
+    "area": "1456㎡"
   },
   "서울고명초등학교": {
     "address": "서울특별시 강동구 고덕로46길 296-1번지",
     "facility": "체육관,강당",
-    "area": "892㎡",
-    "capacity": "450",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000044773&fileSn=00"
+    "area": "892㎡"
   },
   "서울고산초등학교": {
     "address": "서울특별시 구로구 중앙로 76-10번지",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022861&fileSn=00"
+    "area": "700㎡"
   },
   "서울고원초등학교": {
     "address": "서울특별시 구로구 경인로46길 경인로 46길13",
     "facility": "체육관,강당",
-    "area": "695㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021732&fileSn=00"
+    "area": "695㎡"
   },
   "서울고현초등학교": {
     "address": "서울특별시 강동구 상일로11길 520-5",
     "facility": "체육관,강당",
-    "area": "852㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "852㎡"
   },
   "서울공덕초등학교": {
     "address": "서울특별시 마포구 만리재옛길 서울특별시 마포구 만리재옛길13 우편번호:04214",
     "facility": "체육관,강당",
-    "area": "976㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028457&fileSn=00"
+    "area": "976㎡"
   },
   "서울공릉초등학교": {
     "address": "서울특별시 노원구 동일로173길 610-1",
     "facility": "체육관,강당",
-    "area": "494㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000033051&fileSn=00"
+    "area": "494㎡"
   },
   "서울금나래초등학교": {
     "address": "서울특별시 금천구 시흥대로79길 441-28",
     "facility": "체육관,강당",
-    "area": "427㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "427㎡"
   },
   "서울금산초등학교": {
     "address": "서울특별시 금천구 시흥대로24길 시흥대로 24길 57",
     "facility": "체육관,강당",
-    "area": "620㎡",
-    "capacity": "187",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000040094&fileSn=00"
+    "area": "620㎡"
   },
   "서울금옥초등학교": {
     "address": "서울특별시 성동구 독서당로 251 서울금옥초등학교",
     "facility": "체육관,강당",
-    "area": "702㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000006268&fileSn=00"
+    "area": "702㎡"
   },
   "서울금융고등학교": {
     "address": "서울특별시 양천구 가로공원로61길 43-8번지",
     "facility": "체육관,강당",
-    "area": "1575㎡",
-    "capacity": "700",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000035924&fileSn=00"
+    "area": "1575㎡"
   },
   "서울노일초등학교": {
     "address": "서울특별시 노원구 동일로 1044-2번지",
     "facility": "체육관,강당",
-    "area": "582㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028466&fileSn=00"
+    "area": "582㎡"
   },
   "서울녹천초등학교": {
     "address": "서울특별시 노원구 마들로3길 322-2번지",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028502&fileSn=00"
+    "area": "720㎡"
   },
   "서울누원초등학교": {
     "address": "서울특별시 도봉구 마들로 22-19번지 (마들로 859-44)",
     "facility": "체육관,강당",
-    "area": "524㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026705&fileSn=00"
+    "area": "524㎡"
   },
   "서울다솜관광고등학교": {
     "address": "서울특별시 종로구 종로58길 242-1 서울다솜관광고등학교",
     "facility": "체육관,강당",
-    "area": "581㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027223&fileSn=00"
+    "area": "581㎡"
   },
   "서울다원학교": {
     "address": "서울특별시 성북구 성북로31길 성북로 31길 5-15",
     "facility": "체육관,강당",
-    "area": "197㎡",
-    "capacity": "15",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023120&fileSn=00"
+    "area": "197㎡"
   },
   "서울당곡초등학교": {
     "address": "서울특별시 관악구 보라매로2길 보라매로 2길 23",
     "facility": "체육관,강당",
-    "area": "198㎡",
-    "capacity": "70",
-    "photo": ""
+    "area": "198㎡"
   },
   "서울남부초등학교": {
     "address": "서울특별시 관악구 남부순환로163길 467",
     "facility": "체육관,강당",
-    "area": "692㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "692㎡"
   },
   "서울남산초등학교": {
     "address": "서울특별시 중구 퇴계로22길 2번지",
     "facility": "체육관,강당",
-    "area": "476㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "476㎡"
   },
   "서울내발산초등학교": {
     "address": "서울특별시 강서구 강서로46길 707",
     "facility": "체육관,강당",
-    "area": "684㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023098&fileSn=00"
+    "area": "684㎡"
   },
   "서울노원초등학교": {
     "address": "서울특별시 노원구 동일로230나길 1014번지",
     "facility": "체육관,강당",
-    "area": "723㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034824&fileSn=00"
+    "area": "723㎡"
   },
   "서울당서초등학교": {
     "address": "서울특별시 영등포구 당산로 5-3",
     "facility": "체육관,강당",
-    "area": "1577㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "1577㎡"
   },
   "서울당현초등학교": {
     "address": "서울특별시 노원구 동일로213길 당현1길 26번지",
     "facility": "체육관,강당",
-    "area": "374㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029527&fileSn=00"
+    "area": "374㎡"
   },
   "서울대곡초등학교": {
     "address": "서울특별시 강남구 남부순환로 510번지(남부순환로 3022)",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030776&fileSn=00"
+    "area": "720㎡"
   },
   "서울대길초등학교": {
     "address": "서울특별시 영등포구 대방천로 4482번지",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": ""
+    "area": ""
   },
   "서울대림초등학교": {
     "address": "서울특별시 동작구 대방동1길 서울특별시 동작구 대방동 1길 22",
     "facility": "체육관,강당",
-    "area": "183㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "183㎡"
   },
   "서울대명초등학교": {
     "address": "서울특별시 강동구 상암로 234번지(상암로 271)",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "600㎡"
   },
   "서울대방초등학교": {
     "address": "서울특별시 영등포구 여의대방로35길 1444번지",
     "facility": "체육관,강당",
-    "area": "512㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025739&fileSn=00"
+    "area": "512㎡"
   },
   "서울대신초등학교": {
     "address": "서울특별시 서대문구 이화여대2길 67-1",
     "facility": "체육관,강당",
-    "area": "336㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022888&fileSn=00"
+    "area": "336㎡"
   },
   "서울대영초등학교": {
     "address": "서울특별시 영등포구 신길로23길 341-1번지",
     "facility": "체육관,강당",
-    "area": "595㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034060&fileSn=00"
+    "area": "595㎡"
   },
   "서울대왕초등학교": {
     "address": "서울특별시 강남구 헌릉로618길 122-2",
     "facility": "체육관,강당",
-    "area": "1046㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "1046㎡"
   },
   "서울대은초등학교": {
     "address": "서울특별시 은평구 통일로69길 82-5",
     "facility": "체육관,강당",
-    "area": "956㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "956㎡"
   },
   "서울대진초등학교": {
     "address": "서울특별시 강남구 개포로109길 109길 74",
     "facility": "체육관,강당",
-    "area": "330㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "330㎡"
   },
   "서울대청초등학교": {
     "address": "서울특별시 강남구 양재대로55길 서울특별시 강남구 양재대로 55길 28",
     "facility": "체육관,강당",
-    "area": "412㎡",
-    "capacity": "250",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034110&fileSn=00"
+    "area": "412㎡"
   },
   "서울대치초등학교": {
     "address": "서울특별시 강남구 양재천로 363",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "0",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034867&fileSn=00"
+    "area": "450㎡"
   },
   "서울덕의초등학교": {
     "address": "서울특별시 구로구 고척로 217 (고척로 213)",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023305&fileSn=00"
+    "area": ""
   },
   "서울도곡초등학교": {
     "address": "서울특별시 강남구 선릉로64길 924-10",
     "facility": "체육관,강당",
-    "area": "649㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021573&fileSn=00"
+    "area": "649㎡"
   },
   "서울도봉초등학교": {
     "address": "서울특별시 도봉구 도봉산길 27 도봉초등학교",
     "facility": "체육관,강당",
-    "area": "792㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000046439&fileSn=00"
+    "area": "792㎡"
   },
   "서울도솔학교": {
     "address": "서울특별시 도봉구 평화로15번길 평화로15번길 9-25",
     "facility": "체육관,강당",
-    "area": "390㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000038016&fileSn=00"
+    "area": "390㎡"
   },
   "서울독산초등학교": {
     "address": "서울특별시 금천구 시흥대로104길 시흥대로 104길 31",
     "facility": "체육관,강당",
-    "area": "575㎡",
-    "capacity": "70",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023214&fileSn=00"
+    "area": "575㎡"
   },
   "서울돈암초등학교": {
     "address": "서울특별시 성북구 동소문로13길 27-1번지",
     "facility": "체육관,강당",
-    "area": "864㎡",
-    "capacity": "800",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027916&fileSn=00"
+    "area": "864㎡"
   },
   "서울동구로초등학교": {
     "address": "서울특별시 구로구 구로중앙로14길 93",
     "facility": "체육관,강당",
-    "area": "650㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022677&fileSn=00"
+    "area": "650㎡"
   },
   "서울동명초등학교": {
     "address": "서울특별시 성동구 마장로29길 556번지",
     "facility": "체육관,강당",
-    "area": "992㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021860&fileSn=00"
+    "area": "992㎡"
   },
   "서울동신초등학교": {
     "address": "서울특별시 성북구 보문사길 228번지",
     "facility": "체육관,강당",
-    "area": "588㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029044&fileSn=00"
+    "area": "588㎡"
   },
   "서울동원초등학교": {
     "address": "서울특별시 중랑구 송림길 216",
     "facility": "체육관,강당",
-    "area": "716㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "716㎡"
   },
   "서울동의초등학교": {
     "address": "서울특별시 광진구 영화사로 영화사로 111",
     "facility": "체육관,강당",
-    "area": "673㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036771&fileSn=00"
+    "area": "673㎡"
   },
   "서울동일초등학교": {
     "address": "서울특별시 노원구 한글비석로 655(노원구 한글비석로 566)",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000016713&fileSn=00"
+    "area": "600㎡"
   },
   "서울동자초등학교": {
     "address": "서울특별시 광진구 뚝섬로 뚝섬로 561",
     "facility": "체육관,강당",
-    "area": "1036㎡",
-    "capacity": "50",
-    "photo": ""
+    "area": "1036㎡"
   },
   "서울동작초등학교": {
     "address": "서울특별시 동작구 동작대로29길 산9-1",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022905&fileSn=00"
+    "area": "540㎡"
   },
   "서울동호초등학교": {
     "address": "서울특별시 성동구 매봉길 556-1(서울특별시 성동구 매봉길 49-35)",
     "facility": "체육관,강당",
-    "area": "891㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028078&fileSn=00"
+    "area": "891㎡"
   },
   "서울둔촌초등학교": {
     "address": "서울특별시 강동구 양재대로88길 27 서울둔촌초등학교",
     "facility": "체육관,강당",
-    "area": "597㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022347&fileSn=00"
+    "area": "597㎡"
   },
   "서울등마초등학교": {
     "address": "서울특별시 강서구 등촌로35길 산86",
     "facility": "체육관,강당",
-    "area": "649㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000018842&fileSn=00"
+    "area": "649㎡"
   },
   "서울등서초등학교": {
     "address": "서울특별시 강서구 화곡로58길 1130-4번지",
     "facility": "체육관,강당",
-    "area": "572㎡",
-    "capacity": "80",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000040160&fileSn=00"
+    "area": "572㎡"
   },
   "서울등양초등학교": {
     "address": "서울특별시 강서구 강서로56나길 강서로56나길 140(등촌3동 691번지)",
     "facility": "체육관,강당",
-    "area": "873㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021636&fileSn=00"
+    "area": "873㎡"
   },
   "서울문교초등학교": {
     "address": "서울특별시 금천구 독산로54길 202-1",
     "facility": "체육관,강당",
-    "area": "612㎡",
-    "capacity": "90",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036300&fileSn=00"
+    "area": "612㎡"
   },
   "서울문덕초등학교": {
     "address": "서울특별시 송파구 송이로34길 90-3번지",
     "facility": "체육관,강당",
-    "area": "621㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022939&fileSn=00"
+    "area": "621㎡"
   },
   "서울문래초등학교": {
     "address": "서울특별시 영등포구 문래로 77-7번지",
     "facility": "체육관,강당",
-    "area": "225㎡",
-    "capacity": "20",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027235&fileSn=00"
+    "area": "225㎡"
   },
   "서울문백초등학교": {
     "address": "서울특별시 금천구 시흥대로47길 564-5번지",
     "facility": "체육관,강당",
-    "area": "570㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022356&fileSn=00"
+    "area": "570㎡"
   },
   "서울문성초등학교": {
     "address": "서울특별시 금천구 시흥대로 982 서울문성초등학교",
     "facility": "체육관,강당",
-    "area": "580㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000024862&fileSn=00"
+    "area": "580㎡"
   },
   "서울문정초등학교": {
     "address": "서울특별시 송파구 문정로5길 문정로 5길 20(문정동)",
     "facility": "체육관,강당",
-    "area": "525㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025437&fileSn=00"
+    "area": "525㎡"
   },
   "서울문창초등학교": {
     "address": "서울특별시 동작구 신대방2길 640",
     "facility": "체육관,강당",
-    "area": "642㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022279&fileSn=00"
+    "area": "642㎡"
   },
   "서울문화고등학교": {
     "address": "서울특별시 도봉구 마들로 723",
     "facility": "체육관,강당",
-    "area": "640㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026168&fileSn=00"
+    "area": "640㎡"
   },
   "서울미동초등학교": {
     "address": "서울특별시 서대문구 충정로 36-1",
     "facility": "체육관,강당",
-    "area": "792㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022679&fileSn=00"
+    "area": "792㎡"
   },
   "서울명신초등학교": {
     "address": "서울특별시 종로구 낙산길 7-40번지(낙산길250)",
     "facility": "체육관,강당",
-    "area": "680㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030278&fileSn=00"
+    "area": "680㎡"
   },
   "서울명원초등학교": {
     "address": "서울특별시 강동구 명일로 39번지",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022343&fileSn=00"
+    "area": "450㎡"
   },
   "서울명일초등학교": {
     "address": "서울특별시 강동구 고덕로38길 418-18번지",
     "facility": "체육관,강당",
-    "area": "735㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021925&fileSn=00"
+    "area": "735㎡"
   },
   "서울목동초등학교": {
     "address": "서울특별시 양천구 목동동로12길 86-2번지 (목동동로 12길 12)",
     "facility": "체육관,강당",
-    "area": "564㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000024171&fileSn=00"
+    "area": "564㎡"
   },
   "서울목운초등학교": {
     "address": "서울특별시 양천구 목동동로 922 (도로명 주소: 서울시 양천구 목동동로 235 (목동))",
     "facility": "체육관,강당",
-    "area": "1181㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000007994&fileSn=00"
+    "area": "1181㎡"
   },
   "서울목원초등학교": {
     "address": "서울특별시 양천구 목동중앙로 목동중앙로 204(목5동 929번지)",
     "facility": "체육관,강당",
-    "area": "400㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047145&fileSn=00"
+    "area": "400㎡"
   },
   "서울묘곡초등학교": {
     "address": "서울특별시 강동구 동남로79길 498번지서울묘곡초등학교",
     "facility": "체육관,강당",
-    "area": "949㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028493&fileSn=00"
+    "area": "949㎡"
   },
   "서울무학초등학교": {
     "address": "서울특별시 성동구 무학봉15길 950-1번지 (성동구 무학봉15길 21)",
     "facility": "체육관,강당",
-    "area": "855㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000046332&fileSn=00"
+    "area": "855㎡"
   },
   "서울묵동초등학교": {
     "address": "서울특별시 중랑구 동일로138길 277-1",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021458&fileSn=00"
+    "area": "720㎡"
   },
   "서울묵현초등학교": {
     "address": "서울특별시 중랑구 동일로157길 242-55번지",
     "facility": "체육관,강당",
-    "area": "748㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022849&fileSn=00"
+    "area": "748㎡"
   },
   "서울미래초등학교": {
     "address": "서울특별시 구로구 새말로 3-13 서울미래초등학교",
     "facility": "체육관,강당",
-    "area": "476㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "476㎡"
   },
   "서울미성초등학교": {
     "address": "서울특별시 관악구 문성로 768-23(문성로 79)",
     "facility": "체육관,강당",
-    "area": "544㎡",
-    "capacity": "250",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025711&fileSn=00"
+    "area": "544㎡"
   },
   "서울미아초등학교": {
     "address": "서울특별시 성북구 삼양로 77",
     "facility": "체육관,강당",
-    "area": "626㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026055&fileSn=00"
+    "area": "626㎡"
   },
   "서울미양초등학교": {
     "address": "서울특별시 강북구 솔샘로 솔샘로 195",
     "facility": "체육관,강당",
-    "area": "760㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028781&fileSn=00"
+    "area": "760㎡"
   },
   "서울반도체고등학교": {
     "address": "서울특별시 동대문구 겸재로 49-327번지",
     "facility": "체육관,강당",
-    "area": "756㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000037844&fileSn=00"
+    "area": "756㎡"
   },
   "서울반원초등학교": {
     "address": "서울특별시 서초구 잠원로3길 72",
     "facility": "체육관,강당",
-    "area": "375㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032727&fileSn=00"
+    "area": "375㎡"
   },
   "서울발산초등학교": {
     "address": "서울특별시 강서구 강서로45길 408(강서로 45길 113)",
     "facility": "체육관,강당",
-    "area": "483㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029828&fileSn=00"
+    "area": "483㎡"
   },
   "서울방배초등학교": {
     "address": "서울특별시 서초구 방배중앙로13길 방배중앙로13길 16(서울방배초등학교)",
     "facility": "체육관,강당",
-    "area": "844㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027647&fileSn=00"
+    "area": "844㎡"
   },
   "서울방산초등학교": {
     "address": "서울특별시 송파구 오금로27길 220번지",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031922&fileSn=00"
+    "area": "600㎡"
   },
   "서울방이초등학교": {
     "address": "서울특별시 송파구 위례성대로10길 167번지",
     "facility": "체육관,강당",
-    "area": "483㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026323&fileSn=00"
+    "area": "483㎡"
   },
   "서울방일초등학교": {
     "address": "서울특별시 서초구 방배로18길 167-4번지(서울특별시 서초구 방배로 18길 52)",
     "facility": "체육관,강당",
-    "area": "813㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034819&fileSn=00"
+    "area": "813㎡"
   },
   "서울방학초등학교": {
     "address": "서울특별시 도봉구 도당로9길 (도당로 9길 34번지)",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028799&fileSn=00"
+    "area": "540㎡"
   },
   "서울방현초등학교": {
     "address": "서울특별시 서초구 효령로4길 효령로 4길 58",
     "facility": "체육관,강당",
-    "area": "943㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021974&fileSn=00"
+    "area": "943㎡"
   },
   "서울배봉초등학교": {
     "address": "서울특별시 동대문구 사가정로 사가정로 193 서울배봉초등학교",
     "facility": "체육관,강당",
-    "area": "615㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021734&fileSn=00"
+    "area": "615㎡"
   },
   "서울백산초등학교": {
     "address": "서울특별시 금천구 시흥대로38길 78",
     "facility": "체육관,강당",
-    "area": "513㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026485&fileSn=00"
+    "area": "513㎡"
   },
   "서울백석초등학교": {
     "address": "서울특별시 강서구 공항대로 650-14번지",
     "facility": "체육관,강당",
-    "area": "476㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027385&fileSn=00"
+    "area": "476㎡"
   },
   "서울백운초등학교": {
     "address": "서울특별시 도봉구 삼양로146길 422-1(백운길 11)",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025226&fileSn=00"
+    "area": "540㎡"
   },
   "서울번동초등학교": {
     "address": "서울특별시 강북구 오현로 236번지 서울번동초등학교",
     "facility": "체육관,강당",
-    "area": "574㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025659&fileSn=00"
+    "area": "574㎡"
   },
   "서울보라매초등학교": {
     "address": "서울특별시 동작구 여의대방로16길 488-1",
     "facility": "체육관,강당",
-    "area": "475㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027695&fileSn=00"
+    "area": "475㎡"
   },
   "서울본동초등학교": {
     "address": "서울특별시 동작구 노량진로26길 133",
     "facility": "체육관,강당",
-    "area": "663㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023347&fileSn=00"
+    "area": "663㎡"
   },
   "서울봉래초등학교": {
     "address": "서울특별시 중구 손기정로 2번지",
     "facility": "체육관,강당",
-    "area": "653㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029864&fileSn=00"
+    "area": "653㎡"
   },
   "서울봉은초등학교": {
     "address": "서울특별시 강남구 학동로 79-2번지 , 도로명주소 : 우)06078 강남구 학동로 610 (삼성동 79-2)",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031213&fileSn=00"
+    "area": "720㎡"
   },
   "서울봉화초등학교": {
     "address": "서울특별시 중랑구 신내로15길 655",
     "facility": "체육관,강당",
-    "area": "810㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "810㎡"
   },
   "서울등원초등학교": {
     "address": "서울특별시 강서구 화곡로65길 704-1번지",
     "facility": "체육관,강당",
-    "area": "582㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034619&fileSn=00"
+    "area": "582㎡"
   },
   "서울등촌초등학교": {
     "address": "서울특별시 강서구 등촌로39길 520-4(강서구 등촌로 39길 71)",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029029&fileSn=00"
+    "area": "540㎡"
   },
   "서울등현초등학교": {
     "address": "서울특별시 강서구 화곡로65길 702-5번지(강서구 화곡로65길 124)",
     "facility": "체육관,강당",
-    "area": "650㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000044606&fileSn=00"
+    "area": "650㎡"
   },
   "서울디지털콘텐츠고등학교": {
     "address": "서울특별시 강서구 방화대로47길 834번지",
     "facility": "체육관,강당",
-    "area": "641㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027023&fileSn=00"
+    "area": "641㎡"
   },
   "서울로봇고등학교": {
     "address": "서울특별시 강남구 광평로20길 738",
     "facility": "체육관,강당",
-    "area": "729㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026733&fileSn=00"
+    "area": "729㎡"
   },
   "서울매동초등학교": {
     "address": "서울특별시 종로구 사직로9길 19번지",
     "facility": "체육관,강당",
-    "area": "683㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030509&fileSn=00"
+    "area": "683㎡"
   },
   "서울매헌초등학교": {
     "address": "서울특별시 서초구 언남길 311-1",
     "facility": "체육관,강당",
-    "area": "694㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000033292&fileSn=00"
+    "area": "694㎡"
   },
   "서울면남초등학교": {
     "address": "서울특별시 중랑구 면목로30나길 583-15",
     "facility": "체육관,강당",
-    "area": "527㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000016223&fileSn=00"
+    "area": "527㎡"
   },
   "서울면동초등학교": {
     "address": "서울특별시 중랑구 면목로57길 551",
     "facility": "체육관,강당",
-    "area": "630㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029108&fileSn=00"
+    "area": "630㎡"
   },
   "서울면북초등학교": {
     "address": "서울특별시 중랑구 용마공원로5길 119번지 서울면북초등학교",
     "facility": "체육관,강당",
-    "area": "270㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027717&fileSn=00"
+    "area": "270㎡"
   },
   "서울명덕초등학교": {
     "address": "서울특별시 강동구 양재대로156길 487-15번지",
     "facility": "체육관,강당",
-    "area": "500㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "500㎡"
   },
   "서울상도초등학교": {
     "address": "서울특별시 동작구 성대로21길 238-2(성대로21길 62)",
     "facility": "체육관,강당",
-    "area": "680㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000038773&fileSn=00"
+    "area": "680㎡"
   },
   "서울상봉초등학교": {
     "address": "서울특별시 중랑구 동일로126가길 312-1",
     "facility": "체육관,강당",
-    "area": "870㎡",
-    "capacity": "1000",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026164&fileSn=00"
+    "area": "870㎡"
   },
   "서울상수초등학교": {
     "address": "서울특별시 노원구 동일로216길 755번지",
     "facility": "체육관,강당",
-    "area": "927㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023525&fileSn=00"
+    "area": "927㎡"
   },
   "서울상암초등학교": {
     "address": "서울특별시 마포구 월드컵북로 1635",
     "facility": "체육관,강당",
-    "area": "525㎡",
-    "capacity": "350",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027708&fileSn=00"
+    "area": "525㎡"
   },
   "서울상원초등학교": {
     "address": "서울특별시 노원구 한글비석로54길 645",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028351&fileSn=00"
+    "area": "540㎡"
   },
   "서울상지초등학교": {
     "address": "서울특별시 마포구 월드컵로42길 1676",
     "facility": "체육관,강당",
-    "area": "850㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026987&fileSn=00"
+    "area": "850㎡"
   },
   "서울상천초등학교": {
     "address": "서울특별시 노원구 덕릉로 덕릉로 443 (상계동)",
     "facility": "체육관,강당",
-    "area": "645㎡",
-    "capacity": "195",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022729&fileSn=00"
+    "area": "645㎡"
   },
   "서울북가좌초등학교": {
     "address": "서울특별시 서대문구 거북골로19길 376-17",
     "facility": "체육관,강당",
-    "area": "2321㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000039115&fileSn=00"
+    "area": "2321㎡"
   },
   "서울불광초등학교": {
     "address": "서울특별시 은평구 불광로 272-2",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022805&fileSn=00"
+    "area": "660㎡"
   },
   "서울불암초등학교": {
     "address": "서울특별시 노원구 중계로 366-2",
     "facility": "체육관,강당",
-    "area": "392㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021596&fileSn=00"
+    "area": "392㎡"
   },
   "서울사근초등학교": {
     "address": "서울특별시 성동구 사근동11길 291-5번지",
     "facility": "체육관,강당",
-    "area": "518㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022894&fileSn=00"
+    "area": "518㎡"
   },
   "서울사당초등학교": {
     "address": "서울특별시 관악구 남현4길 서울특별시 관악구 남현4길 51",
     "facility": "체육관,강당",
-    "area": "652㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029056&fileSn=00"
+    "area": "652㎡"
   },
   "서울산업정보학교": {
     "address": "서울특별시 관악구 신림로 228번지(신림로67)",
     "facility": "체육관,강당",
-    "area": "511㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "511㎡"
   },
   "서울삼광초등학교": {
     "address": "서울특별시 용산구 두텁바위로1나길 190-2",
     "facility": "체육관,강당",
-    "area": "856㎡",
-    "capacity": "350",
-    "photo": ""
+    "area": "856㎡"
   },
   "서울상현초등학교": {
     "address": "서울특별시 동작구 상도로58길 531-1",
     "facility": "체육관,강당",
-    "area": "760㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030221&fileSn=00"
+    "area": "760㎡"
   },
   "서울새솔초등학교": {
     "address": "서울특별시 중랑구 신내역로1길 신내역로1길 164",
     "facility": "체육관,강당",
-    "area": "635㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031718&fileSn=00"
+    "area": "635㎡"
   },
   "서울서강초등학교": {
     "address": "서울특별시 마포구 독막로 독막로 113",
     "facility": "체육관,강당",
-    "area": "599㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027753&fileSn=00"
+    "area": "599㎡"
   },
   "서울서래초등학교": {
     "address": "서울특별시 서초구 방배로 771번지 (서초구 방배로 260)",
     "facility": "체육관,강당",
-    "area": "683㎡",
-    "capacity": "455",
-    "photo": ""
+    "area": "683㎡"
   },
   "서울서신초등학교": {
     "address": "서울특별시 은평구 은평터널로 은평터널로 150",
     "facility": "체육관,강당",
-    "area": "632㎡",
-    "capacity": "900",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027045&fileSn=00"
+    "area": "632㎡"
   },
   "서울서원초등학교": {
     "address": "서울특별시 서초구 고무래로 30-8번지 서원초등학교(고무래로 63)",
     "facility": "체육관,강당",
-    "area": "459㎡",
-    "capacity": "250",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000035999&fileSn=00"
+    "area": "459㎡"
   },
   "서울서일초등학교": {
     "address": "서울특별시 서초구 남부순환로339길 1436-8번지",
     "facility": "체육관,강당",
-    "area": "113097㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000005430&fileSn=00"
+    "area": "113097㎡"
   },
   "서울삼선초등학교": {
     "address": "서울특별시 성북구 보문로29길 30-4번지(성북구 보문로29길 106)",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027474&fileSn=00"
+    "area": "720㎡"
   },
   "서울삼성초등학교": {
     "address": "서울특별시 관악구 대학7길 233-1",
     "facility": "체육관,강당",
-    "area": "705㎡",
-    "capacity": "50",
-    "photo": ""
+    "area": "705㎡"
   },
   "서울삼일초등학교": {
     "address": "서울특별시 동작구 사당로23나길 사당로23나길 27",
     "facility": "체육관,강당",
-    "area": "650㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000039940&fileSn=00"
+    "area": "650㎡"
   },
   "서울삼전초등학교": {
     "address": "서울특별시 송파구 백제고분로28길 63번지",
     "facility": "체육관,강당",
-    "area": "513㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034550&fileSn=00"
+    "area": "513㎡"
   },
   "서울삼정초등학교": {
     "address": "서울특별시 강서구 금낭화로 222",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000006786&fileSn=00"
+    "area": "540㎡"
   },
   "서울상경초등학교": {
     "address": "서울특별시 노원구 수락산로 621번지(수락산로 237)",
     "facility": "체육관,강당",
-    "area": "524㎡",
-    "capacity": "250",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047020&fileSn=00"
+    "area": "524㎡"
   },
   "서울상계초등학교": {
     "address": "서울특별시 노원구 상계로9길 상계로9길 39",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": ""
+    "area": ""
   },
   "서울상곡초등학교": {
     "address": "서울특별시 노원구 노원로38길 678",
     "facility": "체육관,강당",
-    "area": "630㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029576&fileSn=00"
+    "area": "630㎡"
   },
   "서울서정초등학교": {
     "address": "서울특별시 양천구 목동로8길 927-5번지(목동로8길19)",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027437&fileSn=00"
+    "area": "600㎡"
   },
   "서울서진학교": {
     "address": "서울특별시 강서구 양천로55길 1477",
     "facility": "체육관,강당",
-    "area": "346㎡",
-    "capacity": "50",
-    "photo": ""
+    "area": "346㎡"
   },
   "서울석계초등학교": {
     "address": "서울특별시 성북구 한천로58길 273",
     "facility": "체육관,강당",
-    "area": "488㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022402&fileSn=00"
+    "area": "488㎡"
   },
   "서울석관초등학교": {
     "address": "서울특별시 성북구 돌곶이로22길 돌곶이로 22길 21(석관동 205번지)",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029734&fileSn=00"
+    "area": "486㎡"
   },
   "서울석촌초등학교": {
     "address": "서울특별시 송파구 가락로11길 267번지",
     "facility": "체육관,강당",
-    "area": "623㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022382&fileSn=00"
+    "area": "623㎡"
   },
   "서울선사초등학교": {
     "address": "서울특별시 강동구 올림픽로 186-1번지(강동구 올림픽로837)",
     "facility": "체육관,강당",
-    "area": "741㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026839&fileSn=00"
+    "area": "741㎡"
   },
   "서울선유초등학교": {
     "address": "서울특별시 영등포구 선유로43가길 91",
     "facility": "체육관,강당",
-    "area": "567㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "567㎡"
   },
   "서울성북초등학교": {
     "address": "서울특별시 성북구 성북로 66-1",
     "facility": "체육관,강당",
-    "area": "605㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022053&fileSn=00"
+    "area": "605㎡"
   },
   "서울성산초등학교": {
     "address": "서울특별시 마포구 양화로3길 427-2번지",
     "facility": "체육관,강당",
-    "area": "753㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030214&fileSn=00"
+    "area": "753㎡"
   },
   "서울성수초등학교": {
     "address": "서울특별시 성동구 아차산로17길 277-32번지",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029302&fileSn=00"
+    "area": "720㎡"
   },
   "서울성원초등학교": {
     "address": "서울특별시 마포구 월드컵로36길 177번지(월드컵로 36길 34)",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "660㎡"
   },
   "서울성일초등학교": {
     "address": "서울특별시 강동구 성내로15길 성내로15길 33",
     "facility": "체육관,강당",
-    "area": "575㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021979&fileSn=00"
+    "area": "575㎡"
   },
   "서울세검정초등학교": {
     "address": "서울특별시 종로구 세검정로9길 219-4번지",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025934&fileSn=00"
+    "area": "486㎡"
   },
   "서울세명초등학교": {
     "address": "서울특별시 강남구 자곡로 529",
     "facility": "체육관,강당",
-    "area": "857㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027821&fileSn=00"
+    "area": "857㎡"
   },
   "서울소의초등학교": {
     "address": "서울특별시 마포구 마포대로24길 386-1",
     "facility": "체육관,강당",
-    "area": "800㎡",
-    "capacity": "800",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000035526&fileSn=00"
+    "area": "800㎡"
   },
   "서울송원초등학교": {
     "address": "서울특별시 성동구 동일로43길 72-8",
     "facility": "체육관,강당",
-    "area": "614㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026674&fileSn=00"
+    "area": "614㎡"
   },
   "서울송전초등학교": {
     "address": "서울특별시 송파구 석촌호수로 44-2",
     "facility": "체육관,강당",
-    "area": "565㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030089&fileSn=00"
+    "area": "565㎡"
   },
   "서울송정초등학교": {
     "address": "서울특별시 강서구 공항대로3길 22-16",
     "facility": "체육관,강당",
-    "area": "606㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027355&fileSn=00"
+    "area": "606㎡"
   },
   "서울송중초등학교": {
     "address": "서울특별시 강북구 오현로 94-1번지",
     "facility": "체육관,강당",
-    "area": "572㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022149&fileSn=00"
+    "area": "572㎡"
   },
   "서울송파초등학교": {
     "address": "서울특별시 송파구 백제고분로 백제고분로400",
     "facility": "체육관,강당",
-    "area": "459㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029564&fileSn=00"
+    "area": "459㎡"
   },
   "서울숭덕초등학교": {
     "address": "서울특별시 성북구 정릉로 173번지",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029990&fileSn=00"
+    "area": "450㎡"
   },
   "서울숭례초등학교": {
     "address": "서울특별시 성북구 종암로5길 22번지(종암로5길14)",
     "facility": "체육관,강당",
-    "area": "680㎡",
-    "capacity": "50",
-    "photo": ""
+    "area": "680㎡"
   },
   "서울숭신초등학교": {
     "address": "서울특별시 성동구 마장로 1068 서울숭신초등학교",
     "facility": "체육관,강당",
-    "area": "400㎡",
-    "capacity": "20",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028291&fileSn=00"
+    "area": "400㎡"
   },
   "서울숭인초등학교": {
     "address": "서울특별시 성북구 오패산로16길 222-4",
     "facility": "체육관,강당",
-    "area": "510㎡",
-    "capacity": "1500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028515&fileSn=00"
+    "area": "510㎡"
   },
   "서울시흥초등학교": {
     "address": "서울특별시 금천구 독산로23길 841-19 (도로명주소:서울시 금천구 독산로 23길 26)",
     "facility": "체육관,강당",
-    "area": "812㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030076&fileSn=00"
+    "area": "812㎡"
   },
   "서울신가초등학교": {
     "address": "서울특별시 송파구 송이로 43-1번지(송이로 75)",
     "facility": "체육관,강당",
-    "area": "858㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032475&fileSn=00"
+    "area": "858㎡"
   },
   "서울신강초등학교": {
     "address": "서울특별시 양천구 중앙로55길 448-5",
     "facility": "체육관,강당",
-    "area": "366㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029640&fileSn=00"
+    "area": "366㎡"
   },
   "서울신계초등학교": {
     "address": "서울특별시 노원구 초안산로 초안산로 29, 서울신계초등학교",
     "facility": "체육관,강당",
-    "area": "524㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027487&fileSn=00"
+    "area": "524㎡"
   },
   "서울송화초등학교": {
     "address": "서울특별시 강서구 방화대로34길 240-6번지",
     "facility": "체육관,강당",
-    "area": "824㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000019954&fileSn=00"
+    "area": "824㎡"
   },
   "서울수락초등학교": {
     "address": "서울특별시 노원구 동일로 1171-2번지",
     "facility": "체육관,강당",
-    "area": "1221㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026213&fileSn=00"
+    "area": "1221㎡"
   },
   "서울수명초등학교": {
     "address": "서울특별시 강서구 수명로1길 수명로 1길 84 서울수명초등학교",
     "facility": "체육관,강당",
-    "area": "924㎡",
-    "capacity": "80",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022584&fileSn=00"
+    "area": "924㎡"
   },
   "서울수색초등학교": {
     "address": "서울특별시 은평구 수색로16길 수색로16길 21 (수색동 129번지)",
     "facility": "체육관,강당",
-    "area": "120㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029270&fileSn=00"
+    "area": "120㎡"
   },
   "서울수송초등학교": {
     "address": "서울특별시 강북구 한천로124길 456번지(한천로 124길 14)",
     "facility": "체육관,강당",
-    "area": "551㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026722&fileSn=00"
+    "area": "551㎡"
   },
   "서울수암초등학교": {
     "address": "서울특별시 노원구 중계로12길 67번지",
     "facility": "체육관,강당",
-    "area": "843㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028430&fileSn=00"
+    "area": "843㎡"
   },
   "서울숭곡초등학교": {
     "address": "서울특별시 성북구 종암로40길 종암로40길 30 서울숭곡초등학교",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025707&fileSn=00"
+    "area": "450㎡"
   },
   "서울신구초등학교": {
     "address": "서울특별시 강남구 압구정로18길 550-11번지",
     "facility": "체육관,강당",
-    "area": "890㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "890㎡"
   },
   "서울신기초등학교": {
     "address": "서울특별시 양천구 신정로 1274번지",
     "facility": "체육관,강당",
-    "area": "400㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000041294&fileSn=00"
+    "area": "400㎡"
   },
   "서울신당초등학교": {
     "address": "서울특별시 중구 난계로 난계로 141 서울신당초등학교",
     "facility": "체육관,강당",
-    "area": "704㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022578&fileSn=00"
+    "area": "704㎡"
   },
   "서울신대림초등학교": {
     "address": "서울특별시 영등포구 대림로8길 970-1번지 (대림로8길 25)",
     "facility": "체육관,강당",
-    "area": "604㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023079&fileSn=00"
+    "area": "604㎡"
   },
   "서울신도림초등학교": {
     "address": "서울특별시 구로구 신도림로19길 서울특별시 구로구 신도림로 19길 44(신도림동)",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022055&fileSn=00"
+    "area": "486㎡"
   },
   "서울신도초등학교": {
     "address": "서울특별시 은평구 진관1로 77-23",
     "facility": "체육관,강당",
-    "area": "598㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022643&fileSn=00"
+    "area": "598㎡"
   },
   "서울신동초등학교": {
     "address": "서울특별시 서초구 나루터로 54-5번지",
     "facility": "체육관,강당",
-    "area": "653㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000037534&fileSn=00"
+    "area": "653㎡"
   },
   "서울신림초등학교": {
     "address": "서울특별시 관악구 문성로28길 418-1",
     "facility": "체육관,강당",
-    "area": "630㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000046943&fileSn=00"
+    "area": "630㎡"
   },
   "서울신명초등학교": {
     "address": "서울특별시 강동구 명일로24길 42번지",
     "facility": "체육관,강당",
-    "area": "576㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030178&fileSn=00"
+    "area": "576㎡"
   },
   "서울신목초등학교": {
     "address": "서울특별시 양천구 신목로5길 281",
     "facility": "체육관,강당",
-    "area": "944㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027473&fileSn=00"
+    "area": "944㎡"
   },
   "서울신묵초등학교": {
     "address": "서울특별시 중랑구 동일로149길 246-12",
     "facility": "체육관,강당",
-    "area": "675㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027951&fileSn=00"
+    "area": "675㎡"
   },
   "서울신미림초등학교": {
     "address": "서울특별시 구로구 신도림로 신도림로 26번지(398-28번지)",
     "facility": "체육관,강당",
-    "area": "459㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029724&fileSn=00"
+    "area": "459㎡"
   },
   "서울신방학초등학교": {
     "address": "서울특별시 도봉구 시루봉로 310번지",
     "facility": "체육관,강당",
-    "area": "871㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027231&fileSn=00"
+    "area": "871㎡"
   },
   "서울신봉초등학교": {
     "address": "서울특별시 관악구 양녕로6나길 양녕로 6나길 1",
     "facility": "체육관,강당",
-    "area": "857㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000037111&fileSn=00"
+    "area": "857㎡"
   },
   "서울신우초등학교": {
     "address": "서울특별시 관악구 호암로 315",
     "facility": "체육관,강당",
-    "area": "562㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025750&fileSn=00"
+    "area": "562㎡"
   },
   "서울신원초등학교": {
     "address": "서울특별시 양천구 남부순환로58길 202-1번지",
     "facility": "체육관,강당",
-    "area": "572㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022856&fileSn=00"
+    "area": "572㎡"
   },
   "서울신은초등학교": {
     "address": "서울특별시 양천구 신정이펜2로 781-14",
     "facility": "체육관,강당",
-    "area": "650㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028842&fileSn=00"
+    "area": "650㎡"
   },
   "서울신자초등학교": {
     "address": "서울특별시 광진구 뚝섬로46길 591번지",
     "facility": "체육관,강당",
-    "area": "345㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000010259&fileSn=00"
+    "area": "345㎡"
   },
   "서울신정초등학교": {
     "address": "서울특별시 강서구 곰달래로31가길 869-42(곰달래로 31가길 27)",
     "facility": "체육관,강당",
-    "area": "1851㎡",
-    "capacity": "350",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030381&fileSn=00"
+    "area": "1851㎡"
   },
   "서울영문초등학교": {
     "address": "서울특별시 영등포구 문래로 13번지",
     "facility": "체육관,강당",
-    "area": "703㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023171&fileSn=00"
+    "area": "703㎡"
   },
   "서울영본초등학교": {
     "address": "서울특별시 동작구 만양로12가길 441-11",
     "facility": "체육관,강당",
-    "area": "513㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028954&fileSn=00"
+    "area": "513㎡"
   },
   "서울영신초등학교": {
     "address": "서울특별시 영등포구 도신로60길 23",
     "facility": "체육관,강당",
-    "area": "387㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021986&fileSn=00"
+    "area": "387㎡"
   },
   "서울영일초등학교": {
     "address": "서울특별시 구로구 남부순환로105길 17번지 영일초등학교(남부순환로 105길 218번지)",
     "facility": "체육관,강당",
-    "area": "464㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023108&fileSn=00"
+    "area": "464㎡"
   },
   "서울영풍초등학교": {
     "address": "서울특별시 송파구 오금로57길 12번지",
     "facility": "체육관,강당",
-    "area": "504㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025318&fileSn=00"
+    "area": "504㎡"
   },
   "서울영화초등학교": {
     "address": "서울특별시 동작구 등용로8길 44-3",
     "facility": "체육관,강당",
-    "area": "856㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "856㎡"
   },
   "서울영희초등학교": {
     "address": "서울특별시 강남구 일원로 617번지",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028284&fileSn=00"
+    "area": ""
   },
   "서울양전초등학교": {
     "address": "서울특별시 강남구 개포로 서울시 강남구 개포로 513",
     "facility": "체육관,강당",
-    "area": "601㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026713&fileSn=00"
+    "area": "601㎡"
   },
   "서울양천초등학교": {
     "address": "서울특별시 강서구 양천로 272-11번지(양천로 329)",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022521&fileSn=00"
+    "area": "540㎡"
   },
   "서울양화초등학교": {
     "address": "서울특별시 양천구 목동중앙북로16길 542번지",
     "facility": "체육관,강당",
-    "area": "800㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030272&fileSn=00"
+    "area": "800㎡"
   },
   "서울언북초등학교": {
     "address": "서울특별시 강남구 삼성로135길 27번지 서울언북초등학교",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "35",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025503&fileSn=00"
+    "area": "486㎡"
   },
   "서울언주초등학교": {
     "address": "서울특별시 강남구 남부순환로363길 922번지",
     "facility": "체육관,강당",
-    "area": "698㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000006783&fileSn=00"
+    "area": "698㎡"
   },
   "서울여자고등학교": {
     "address": "서울특별시 마포구 백범로25길 34 서울여자고등학교",
     "facility": "체육관,강당",
-    "area": "990㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029534&fileSn=00"
+    "area": "990㎡"
   },
   "서울오금초등학교": {
     "address": "서울특별시 송파구 위례성대로22길 7번지",
     "facility": "체육관,강당",
-    "area": "498㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023227&fileSn=00"
+    "area": "498㎡"
   },
   "서울오륜초등학교": {
     "address": "서울특별시 송파구 양재대로 89-16번지",
     "facility": "체육관,강당",
-    "area": "733㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022684&fileSn=00"
+    "area": "733㎡"
   },
   "서울오봉초등학교": {
     "address": "서울특별시 도봉구 시루봉로 608-22번지",
     "facility": "체육관,강당",
-    "area": "558㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000010873&fileSn=00"
+    "area": "558㎡"
   },
   "서울오정초등학교": {
     "address": "서울특별시 구로구 경인로2길 108-28번지(오정길 6)",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023463&fileSn=00"
+    "area": "700㎡"
   },
   "서울옥수초등학교": {
     "address": "서울특별시 성동구 금호로1길 440-12번지",
     "facility": "체육관,강당",
-    "area": "576㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023048&fileSn=00"
+    "area": "576㎡"
   },
   "서울옥정초등학교": {
     "address": "서울특별시 성동구 한림말길 한림말길 43",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025641&fileSn=00"
+    "area": "540㎡"
   },
   "서울신북초등학교": {
     "address": "서울특별시 마포구 월드컵북로38길 42번지",
     "facility": "체육관,강당",
-    "area": "626㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "626㎡"
   },
   "서울신상계초등학교": {
     "address": "서울특별시 노원구 상계로 상계로 267",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021704&fileSn=00"
+    "area": "600㎡"
   },
   "서울신상도초등학교": {
     "address": "서울특별시 동작구 장승배기로 장승배기길 14",
     "facility": "체육관,강당",
-    "area": "520㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026818&fileSn=00"
+    "area": "520㎡"
   },
   "서울신서초등학교": {
     "address": "서울특별시 양천구 목동서로10길 312-1",
     "facility": "체육관,강당",
-    "area": "690㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030466&fileSn=00"
+    "area": "690㎡"
   },
   "서울신석초등학교": {
     "address": "서울특별시 마포구 대흥로 445-1",
     "facility": "체육관,강당",
-    "area": "693㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023366&fileSn=00"
+    "area": "693㎡"
   },
   "서울신양초등학교": {
     "address": "서울특별시 광진구 능동로 506-1번지",
     "facility": "체육관,강당",
-    "area": "672㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027323&fileSn=00"
+    "area": "672㎡"
   },
   "서울신영초등학교": {
     "address": "서울특별시 영등포구 도신로4길 781",
     "facility": "체육관,강당",
-    "area": "929㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "929㎡"
   },
   "서울안평초등학교": {
     "address": "서울특별시 동대문구 장한로14길 353-1(동대문구 장한로 14길 61)",
     "facility": "체육관,강당",
-    "area": "558㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028773&fileSn=00"
+    "area": "558㎡"
   },
   "서울압구정초등학교": {
     "address": "서울특별시 강남구 압구정로39길 461번지",
     "facility": "체육관,강당",
-    "area": "635㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029066&fileSn=00"
+    "area": "635㎡"
   },
   "서울양강초등학교": {
     "address": "서울특별시 양천구 오목로 101",
     "facility": "체육관,강당",
-    "area": "620㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027040&fileSn=00"
+    "area": "620㎡"
   },
   "서울양동초등학교": {
     "address": "서울특별시 양천구 오목로23길 941번지",
     "facility": "체육관,강당",
-    "area": "643㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000035502&fileSn=00"
+    "area": "643㎡"
   },
   "서울양명초등학교": {
     "address": "서울특별시 양천구 중앙로 310-6 양명초등학교",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047319&fileSn=00"
+    "area": "700㎡"
   },
   "서울양목초등학교": {
     "address": "서울특별시 양천구 목동로11길 1001번지",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": ""
+    "area": ""
   },
   "서울양재초등학교": {
     "address": "서울특별시 서초구 바우뫼로18길 바우뫼로 18길14",
     "facility": "체육관,강당",
-    "area": "995㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026087&fileSn=00"
+    "area": "995㎡"
   },
   "서울신학초등학교": {
     "address": "서울특별시 도봉구 방학로 460-5번지",
     "facility": "체육관,강당",
-    "area": "570㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022399&fileSn=00"
+    "area": "570㎡"
   },
   "서울신화초등학교": {
     "address": "서울특별시 도봉구 우이천로 504-33번지(우이천로 120번지)",
     "facility": "체육관,강당",
-    "area": "536㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032577&fileSn=00"
+    "area": "536㎡"
   },
   "서울신흥초등학교": {
     "address": "서울특별시 금천구 독산로36나길 산126-1",
     "facility": "체육관,강당",
-    "area": "1726㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000045008&fileSn=00"
+    "area": "1726㎡"
   },
   "서울쌍문초등학교": {
     "address": "서울특별시 도봉구 우이천로 360-4번지(우이천로 360)",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029901&fileSn=00"
+    "area": "660㎡"
   },
   "서울아현초등학교": {
     "address": "서울특별시 마포구 굴레방로 6",
     "facility": "체육관,강당",
-    "area": "636㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025406&fileSn=00"
+    "area": "636㎡"
   },
   "서울안산초등학교": {
     "address": "서울특별시 서대문구 통일로 44",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034073&fileSn=00"
+    "area": "720㎡"
   },
   "서울안암초등학교": {
     "address": "서울특별시 성북구 고려대로7가길 93",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "250",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022381&fileSn=00"
+    "area": "540㎡"
   },
   "서울안천초등학교": {
     "address": "서울특별시 금천구 한내로 1090번지",
     "facility": "체육관,강당",
-    "area": "661㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026964&fileSn=00"
+    "area": "661㎡"
   },
   "서울연광초등학교": {
     "address": "서울특별시 은평구 연서로35길 400-6",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025889&fileSn=00"
+    "area": "540㎡"
   },
   "서울연은초등학교": {
     "address": "서울특별시 은평구 백련산로2길 35",
     "facility": "체육관,강당",
-    "area": "478㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026404&fileSn=00"
+    "area": "478㎡"
   },
   "서울연지초등학교": {
     "address": "서울특별시 노원구 월계로55길 320-8 (사슴길 24 )",
     "facility": "체육관,강당",
-    "area": "510㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026886&fileSn=00"
+    "area": "510㎡"
   },
   "서울연천초등학교": {
     "address": "서울특별시 은평구 연서로34길 346-153번지",
     "facility": "체육관,강당",
-    "area": "742㎡",
-    "capacity": "80",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028232&fileSn=00"
+    "area": "742㎡"
   },
   "서울연촌초등학교": {
     "address": "서울특별시 노원구 공릉로58길 152번지",
     "facility": "체육관,강당",
-    "area": "770㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022216&fileSn=00"
+    "area": "770㎡"
   },
   "서울연희초등학교": {
     "address": "서울특별시 서대문구 연희로 88-1",
     "facility": "체육관,강당",
-    "area": "695㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022608&fileSn=00"
+    "area": "695㎡"
   },
   "서울염경초등학교": {
     "address": "서울특별시 강서구 양천로69길 79",
     "facility": "체육관,강당",
-    "area": "758㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029313&fileSn=00"
+    "area": "758㎡"
   },
   "서울염동초등학교": {
     "address": "서울특별시 강서구 양천로73길 양천로 73길 17",
     "facility": "체육관,강당",
-    "area": "515㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "515㎡"
   },
   "서울영도초등학교": {
     "address": "서울특별시 양천구 목동중앙로 서울시 양천구 목동 중앙로 70(목동) 서울영도초등학교",
     "facility": "체육관,강당",
-    "area": "868㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029084&fileSn=00"
+    "area": "868㎡"
   },
   "서울영등포초등학교": {
     "address": "서울특별시 영등포구 경인로 경인로 756번지",
     "facility": "체육관,강당",
-    "area": "710㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025625&fileSn=00"
+    "area": "710㎡"
   },
   "서울영림초등학교": {
     "address": "서울특별시 영등포구 시흥대로173길 시흥대로173길 14",
     "facility": "체육관,강당",
-    "area": "808㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029642&fileSn=00"
+    "area": "808㎡"
   },
   "서울왕북초등학교": {
     "address": "서울특별시 강남구 광평로31길 745번지",
     "facility": "체육관,강당",
-    "area": "750㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032777&fileSn=00"
+    "area": "750㎡"
   },
   "서울용곡초등학교": {
     "address": "서울특별시 광진구 용마산로22길 176-1(대원길 42번지)",
     "facility": "체육관,강당",
-    "area": "632㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025727&fileSn=00"
+    "area": "632㎡"
   },
   "서울용답초등학교": {
     "address": "서울특별시 성동구 용답25길 29번지",
     "facility": "체육관,강당",
-    "area": "394㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022465&fileSn=00"
+    "area": "394㎡"
   },
   "서울용동초등학교": {
     "address": "서울특별시 노원구 한글비석로1길 510-1번지(한글비석로1길 81-11)",
     "facility": "체육관,강당",
-    "area": "519㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026729&fileSn=00"
+    "area": "519㎡"
   },
   "서울용두초등학교": {
     "address": "서울특별시 동대문구 천호대로13길 237-1",
     "facility": "체육관,강당",
-    "area": "480㎡",
-    "capacity": "275",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032995&fileSn=00"
+    "area": "480㎡"
   },
   "서울용산초등학교": {
     "address": "서울특별시 용산구 한강대로57길 용산구 한강대로57길 33 서울용산초등학교",
     "facility": "체육관,강당",
-    "area": "962㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000043486&fileSn=00"
+    "area": "962㎡"
   },
   "서울용원초등학교": {
     "address": "서울특별시 노원구 섬밭로 709번지 (섬밭로 144)",
     "facility": "체육관,강당",
-    "area": "561㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028788&fileSn=00"
+    "area": "561㎡"
   },
   "서울우솔초등학교": {
     "address": "서울특별시 서초구 양재대로2길 양재대로 2길 74, 서울우솔초등학교",
     "facility": "체육관,강당",
-    "area": "820㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028023&fileSn=00"
+    "area": "820㎡"
   },
   "서울우신초등학교": {
     "address": "서울특별시 영등포구 신길로 210번지",
     "facility": "체육관,강당",
-    "area": "459㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023126&fileSn=00"
+    "area": "459㎡"
   },
   "서울우암초등학교": {
     "address": "서울특별시 서초구 바우뫼로7길 58번지",
     "facility": "체육관,강당",
-    "area": "631㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026439&fileSn=00"
+    "area": "631㎡"
   },
   "서울우이초등학교": {
     "address": "서울특별시 강북구 삼양로99길 409번지(삼양로 99길 36)",
     "facility": "체육관,강당",
-    "area": "606㎡",
-    "capacity": "240",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023587&fileSn=00"
+    "area": "606㎡"
   },
   "서울우장초등학교": {
     "address": "서울특별시 강서구 화곡로 18-5 (화곡로 263)",
     "facility": "체육관,강당",
-    "area": "822㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "822㎡"
   },
   "서울원광초등학교": {
     "address": "서울특별시 노원구 덕릉로76길 359번지",
     "facility": "체육관,강당",
-    "area": "684㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026221&fileSn=00"
+    "area": "684㎡"
   },
   "서울위례별초등학교": {
     "address": "서울특별시 송파구 위례광장로 886번지(위례광장로 243)",
     "facility": "체육관,강당",
-    "area": "685㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023332&fileSn=00"
+    "area": "685㎡"
   },
   "서울위례솔초등학교": {
     "address": "서울특별시 송파구 위례북로2길 서울특별시 송파구 위례북로2길 12",
     "facility": "체육관,강당",
-    "area": "553㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "553㎡"
   },
   "서울위례초등학교": {
     "address": "서울특별시 강동구 명일로 176-2번지",
     "facility": "체육관,강당",
-    "area": "522㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000011886&fileSn=00"
+    "area": "522㎡"
   },
   "서울유현초등학교": {
     "address": "서울특별시 강북구 인수봉로37길 466-52",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026680&fileSn=00"
+    "area": "540㎡"
   },
   "서울윤중초등학교": {
     "address": "서울특별시 영등포구 여의나루로2길 38번지(여의나루로2길 14)",
     "facility": "체육관,강당",
-    "area": "662㎡",
-    "capacity": "439",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000045545&fileSn=00"
+    "area": "662㎡"
   },
   "서울율현초등학교": {
     "address": "서울특별시 강남구 밤고개로21길 361-2",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023314&fileSn=00"
+    "area": "450㎡"
   },
   "서울은빛초등학교": {
     "address": "서울특별시 은평구 진관3로 41-23",
     "facility": "체육관,강당",
-    "area": "992㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000024250&fileSn=00"
+    "area": "992㎡"
   },
   "서울월계초등학교": {
     "address": "서울특별시 노원구 월계로45가길 561(안골1길 6)",
     "facility": "체육관,강당",
-    "area": "448㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000048214&fileSn=00"
+    "area": "448㎡"
   },
   "서울월곡초등학교": {
     "address": "서울특별시 성북구 장월로3길 246-194번지",
     "facility": "체육관,강당",
-    "area": "584㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022582&fileSn=00"
+    "area": "584㎡"
   },
   "서울월천초등학교": {
     "address": "서울특별시 도봉구 노해로70길 29번지",
     "facility": "체육관,강당",
-    "area": "510㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030402&fileSn=00"
+    "area": "510㎡"
   },
   "서울월촌초등학교": {
     "address": "서울특별시 양천구 목동중앙로 901-1번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021959&fileSn=00"
+    "area": "540㎡"
   },
   "서울정문학교": {
     "address": "서울특별시 관악구 난향3길 673-82(난향 3길 31)",
     "facility": "체육관,강당",
-    "area": "382㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027480&fileSn=00"
+    "area": "382㎡"
   },
   "서울정민학교": {
     "address": "서울특별시 노원구 공릉로58길 153-1번지",
     "facility": "체육관,강당",
-    "area": "765㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000040281&fileSn=00"
+    "area": "765㎡"
   },
   "서울정수초등학교": {
     "address": "서울특별시 성북구 정릉로24길 431-62번지",
     "facility": "체육관,강당",
-    "area": "570㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022672&fileSn=00"
+    "area": "570㎡"
   },
   "서울정인학교": {
     "address": "서울특별시 강북구 인수봉로 468-305번지",
     "facility": "체육관,강당",
-    "area": "826㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032864&fileSn=00"
+    "area": "826㎡"
   },
   "서울정진학교": {
     "address": "서울특별시 구로구 부일로9길 242번지",
     "facility": "체육관,강당",
-    "area": "776㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026474&fileSn=00"
+    "area": "776㎡"
   },
   "서울조원초등학교": {
     "address": "서울특별시 관악구 조원로 548-2",
     "facility": "체육관,강당",
-    "area": "699㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000041566&fileSn=00"
+    "area": "699㎡"
   },
   "서울인수초등학교": {
     "address": "서울특별시 강북구 인수봉로 551-19번지",
     "facility": "체육관,강당",
-    "area": "630㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027996&fileSn=00"
+    "area": "630㎡"
   },
   "서울인왕초등학교": {
     "address": "서울특별시 서대문구 세무서길 245-1 (세무서길 33-9)",
     "facility": "체육관,강당",
-    "area": "528㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026619&fileSn=00"
+    "area": "528㎡"
   },
   "서울인헌초등학교": {
     "address": "서울특별시 관악구 낙성대로 23",
     "facility": "체육관,강당",
-    "area": "1516㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022202&fileSn=00"
+    "area": "1516㎡"
   },
   "서울일원초등학교": {
     "address": "서울특별시 강남구 영동대로4길 691번지 신) 서울특별시 강남구 영동대로4길 20(일원동) 우06345",
     "facility": "체육관,강당",
-    "area": "290㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "290㎡"
   },
   "서울자곡초등학교": {
     "address": "서울특별시 강남구 자곡로 자곡로 150",
     "facility": "체육관,강당",
-    "area": "417㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "417㎡"
   },
   "서울자운초등학교": {
     "address": "서울특별시 도봉구 마들로13길 도봉구 마들로 13길 166(창동)",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021952&fileSn=00"
+    "area": "600㎡"
   },
   "서울잠동초등학교": {
     "address": "서울특별시 송파구 올림픽로35길 7-2(신천동길29)",
     "facility": "체육관,강당",
-    "area": "1066㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000016363&fileSn=00"
+    "area": "1066㎡"
   },
   "서울잠신초등학교": {
     "address": "서울특별시 송파구 잠실로 22-10",
     "facility": "체육관,강당",
-    "area": "518㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023257&fileSn=00"
+    "area": "518㎡"
   },
   "서울장충초등학교": {
     "address": "서울특별시 중구 청구로17길 (우편번호:0-609)서울특별시 중구 청구로 17길 40 서울장충초등학교",
     "facility": "체육관,강당",
-    "area": "559㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "559㎡"
   },
   "서울장평초등학교": {
     "address": "서울특별시 동대문구 답십리로69길 323",
     "facility": "체육관,강당",
-    "area": "546㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025448&fileSn=00"
+    "area": "546㎡"
   },
   "서울전곡초등학교": {
     "address": "서울특별시 동대문구 전농로 188",
     "facility": "체육관,강당",
-    "area": "918㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000049051&fileSn=00"
+    "area": "918㎡"
   },
   "서울전농초등학교": {
     "address": "서울특별시 동대문구 사가정로 사가정로 66",
     "facility": "체육관,강당",
-    "area": "800㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025860&fileSn=00"
+    "area": "800㎡"
   },
   "서울전동초등학교": {
     "address": "서울특별시 동대문구 전농로16길 45-41",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026006&fileSn=00"
+    "area": "700㎡"
   },
   "서울정곡초등학교": {
     "address": "서울특별시 강서구 방화대로50길 836번지",
     "facility": "체육관,강당",
-    "area": "734㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027564&fileSn=00"
+    "area": "734㎡"
   },
   "서울정덕초등학교": {
     "address": "서울특별시 성북구 아리랑로 118-1번지",
     "facility": "체육관,강당",
-    "area": "468㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047443&fileSn=00"
+    "area": "468㎡"
   },
   "서울정목초등학교": {
     "address": "서울특별시 양천구 목동중앙로3길 757번지",
     "facility": "체육관,강당",
-    "area": "616㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028580&fileSn=00"
+    "area": "616㎡"
   },
   "서울은진초등학교": {
     "address": "서울특별시 은평구 진관1로 서울시 은평구 진관1로 21-20 서울은진초등학교",
     "facility": "체육관,강당",
-    "area": "760㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022595&fileSn=00"
+    "area": "760㎡"
   },
   "서울은천초등학교": {
     "address": "서울특별시 관악구 은천로 622번지 서울은천초등학교",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000020229&fileSn=00"
+    "area": "720㎡"
   },
   "서울은평초등학교": {
     "address": "서울특별시 은평구 은평로 40-3",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000017852&fileSn=00"
+    "area": "540㎡"
   },
   "서울응봉초등학교": {
     "address": "서울특별시 성동구 독서당로62길 205-1번지(서울특별시 성동구 독서당로62길 28)",
     "facility": "체육관,강당",
-    "area": "482㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022296&fileSn=00"
+    "area": "482㎡"
   },
   "서울응암초등학교": {
     "address": "서울특별시 은평구 가좌로6길 가좌로6길 20(응암동)",
     "facility": "체육관,강당",
-    "area": "641㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027775&fileSn=00"
+    "area": "641㎡"
   },
   "서울이문초등학교": {
     "address": "서울특별시 동대문구 신이문로 164-26",
     "facility": "체육관,강당",
-    "area": "887㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032836&fileSn=00"
+    "area": "887㎡"
   },
   "서울이태원초등학교": {
     "address": "서울특별시 용산구 녹사평대로40길 406번지",
     "facility": "체육관,강당",
-    "area": "724㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027339&fileSn=00"
+    "area": "724㎡"
   },
   "서울중곡초등학교": {
     "address": "서울특별시 중랑구 면목로23길 380 [도로명주소] 우편번호 02245, 서울특별시 중랑구 면목로23길 20 (면목동)",
     "facility": "체육관,강당",
-    "area": "786㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000042142&fileSn=00"
+    "area": "786㎡"
   },
   "서울중대초등학교": {
     "address": "서울특별시 송파구 송파대로36길 191",
     "facility": "체육관,강당",
-    "area": "797㎡",
-    "capacity": "460",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029210&fileSn=00"
+    "area": "797㎡"
   },
   "서울중동초등학교": {
     "address": "서울특별시 마포구 월드컵북로 94-1",
     "facility": "체육관,강당",
-    "area": "750㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034886&fileSn=00"
+    "area": "750㎡"
   },
   "서울중랑초등학교": {
     "address": "서울특별시 중랑구 봉우재로6길 192-1번지",
     "facility": "체육관,강당",
-    "area": "1075㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022305&fileSn=00"
+    "area": "1075㎡"
   },
   "서울중원초등학교": {
     "address": "서울특별시 노원구 섬밭로 502번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025501&fileSn=00"
+    "area": "540㎡"
   },
   "서울중평초등학교": {
     "address": "서울특별시 노원구 섬밭로 241",
     "facility": "체육관,강당",
-    "area": "608㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026179&fileSn=00"
+    "area": "608㎡"
   },
   "서울중현초등학교": {
     "address": "서울특별시 노원구 섬밭로 272-2",
     "facility": "체육관,강당",
-    "area": "557㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025744&fileSn=00"
+    "area": "557㎡"
   },
   "서울잠실초등학교": {
     "address": "서울특별시 송파구 올림픽로35길 20-2",
     "facility": "체육관,강당",
-    "area": "733㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021723&fileSn=00"
+    "area": "733㎡"
   },
   "서울잠원초등학교": {
     "address": "서울특별시 서초구 신반포로16길 17번지",
     "facility": "체육관,강당",
-    "area": "893㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032822&fileSn=00"
+    "area": "893㎡"
   },
   "서울잠전초등학교": {
     "address": "서울특별시 송파구 올림픽로12길 올림픽로12길 51",
     "facility": "체육관,강당",
-    "area": "661㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022525&fileSn=00"
+    "area": "661㎡"
   },
   "서울잠현초등학교": {
     "address": "서울특별시 송파구 올림픽로37길 올림픽로 37길 109",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023135&fileSn=00"
+    "area": "660㎡"
   },
   "서울장곡초등학교": {
     "address": "서울특별시 성북구 장월로23길 235",
     "facility": "체육관,강당",
-    "area": "810㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029947&fileSn=00"
+    "area": "810㎡"
   },
   "서울장수초등학교": {
     "address": "서울특별시 양천구 신정로13가길 신정로 13가길 30",
     "facility": "체육관,강당",
-    "area": "420㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023231&fileSn=00"
+    "area": "420㎡"
   },
   "서울장안초등학교": {
     "address": "서울특별시 광진구 군자로 365번지 서울장안초등학교",
     "facility": "체육관,강당",
-    "area": "900㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028538&fileSn=00"
+    "area": "900㎡"
   },
   "서울장월초등학교": {
     "address": "서울특별시 성북구 한천로101길 316번지",
     "facility": "체육관,강당",
-    "area": "516㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025935&fileSn=00"
+    "area": "516㎡"
   },
   "서울장위초등학교": {
     "address": "서울특별시 성북구 장월로8가길 68-8번지(동심1길 35)/장월로8가길 41 서울장위초등학교",
     "facility": "체육관,강당",
-    "area": "817㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029406&fileSn=00"
+    "area": "817㎡"
   },
   "서울증산초등학교": {
     "address": "서울특별시 은평구 증산서길 212번지 (증산서길61)",
     "facility": "체육관,강당",
-    "area": "675㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027075&fileSn=00"
+    "area": "675㎡"
   },
   "서울지향초등학교": {
     "address": "서울특별시 양천구 신정로11길 1284번지",
     "facility": "체육관,강당",
-    "area": "656㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029320&fileSn=00"
+    "area": "656㎡"
   },
   "서울진관초등학교": {
     "address": "서울특별시 은평구 진관4로 서울특별시 은평구 진관4로 78-16",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021584&fileSn=00"
+    "area": "540㎡"
   },
   "서울창경초등학교": {
     "address": "서울특별시 도봉구 도봉로129길 69-3번지",
     "facility": "체육관,강당",
-    "area": "653㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028356&fileSn=00"
+    "area": "653㎡"
   },
   "서울창도초등학교": {
     "address": "서울특별시 도봉구 방학로 722(방학로 32-28)",
     "facility": "체육관,강당",
-    "area": "629㎡",
-    "capacity": "712",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022587&fileSn=00"
+    "area": "629㎡"
   },
   "서울창림초등학교": {
     "address": "서울특별시 도봉구 덕릉로63길 412-4번지",
     "facility": "체육관,강당",
-    "area": "400㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000018696&fileSn=00"
+    "area": "400㎡"
   },
   "서울창원초등학교": {
     "address": "서울특별시 도봉구 해등로 해등로 103번지",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026753&fileSn=00"
+    "area": "660㎡"
   },
   "서울창일초등학교": {
     "address": "서울특별시 도봉구 노해로66길 371번지",
     "facility": "체육관,강당",
-    "area": "593㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034615&fileSn=00"
+    "area": "593㎡"
   },
   "서울천왕초등학교": {
     "address": "서울특별시 구로구 천왕로1길 172-2 (천왕로1길 11)",
     "facility": "체육관,강당",
-    "area": "759㎡",
-    "capacity": "15",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023570&fileSn=00"
+    "area": "759㎡"
   },
   "서울천일초등학교": {
     "address": "서울특별시 강동구 구천면로 217-70번지",
     "facility": "체육관,강당",
-    "area": "270㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028483&fileSn=00"
+    "area": "270㎡"
   },
   "서울천호초등학교": {
     "address": "서울특별시 강동구 구천면로 310-11",
     "facility": "체육관,강당",
-    "area": "843㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031332&fileSn=00"
+    "area": "843㎡"
   },
   "서울청계초등학교": {
     "address": "서울특별시 노원구 공릉로 513-1번지",
     "facility": "체육관,강당",
-    "area": "514㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028542&fileSn=00"
+    "area": "514㎡"
   },
   "서울청구초등학교": {
     "address": "서울특별시 중구 다산로 330-2",
     "facility": "체육관,강당",
-    "area": "670㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026020&fileSn=00"
+    "area": "670㎡"
   },
   "서울청덕초등학교": {
     "address": "서울특별시 성북구 정릉로9라길 서울특별시 성북구 정릉로9라길 11(정릉3동 847번지) 2층 행정실",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022342&fileSn=00"
+    "area": "600㎡"
   },
   "서울청룡초등학교": {
     "address": "서울특별시 관악구 관악로5길 175-3",
     "facility": "체육관,강당",
-    "area": "368㎡",
-    "capacity": "160",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029996&fileSn=00"
+    "area": "368㎡"
   },
   "서울청운초등학교": {
     "address": "서울특별시 종로구 자하문로 123번지",
     "facility": "체육관,강당",
-    "area": "648㎡",
-    "capacity": "70",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026885&fileSn=00"
+    "area": "648㎡"
   },
   "서울청파초등학교": {
     "address": "서울특별시 용산구 효창원로 1-42번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028031&fileSn=00"
+    "area": "540㎡"
   },
   "서울체육고등학교": {
     "address": "서울특별시 송파구 강동대로 88-14번지",
     "facility": "체육관,강당",
-    "area": "2909㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "2909㎡"
   },
   "서울초당초등학교": {
     "address": "서울특별시 도봉구 해등로32길 514-2(해등로 32길 11)",
     "facility": "체육관,강당",
-    "area": "850㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029468&fileSn=00"
+    "area": "850㎡"
   },
   "서울치현초등학교": {
     "address": "서울특별시 강서구 방화대로47길 방화대로47길 43",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021749&fileSn=00"
+    "area": "600㎡"
   },
   "서울탑산초등학교": {
     "address": "서울특별시 강서구 허준로 허준로 109",
     "facility": "체육관,강당",
-    "area": "695㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027440&fileSn=00"
+    "area": "695㎡"
   },
   "서울태랑초등학교": {
     "address": "서울특별시 노원구 화랑로51나길 화랑로 51나길 31",
     "facility": "체육관,강당",
-    "area": "575㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031837&fileSn=00"
+    "area": "575㎡"
   },
   "서울토성초등학교": {
     "address": "서울특별시 송파구 풍성로20길 44",
     "facility": "체육관,강당",
-    "area": "783㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030517&fileSn=00"
+    "area": "783㎡"
   },
   "서울포이초등학교": {
     "address": "서울특별시 강남구 개포로22길 개포로22길 87(개포동)",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "70",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029030&fileSn=00"
+    "area": "540㎡"
   },
   "서울풍성초등학교": {
     "address": "서울특별시 송파구 강동대로2길 388-8",
     "facility": "체육관,강당",
-    "area": "432㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022466&fileSn=00"
+    "area": "432㎡"
   },
   "서울행당초등학교": {
     "address": "서울특별시 성동구 고산자로8길 320번지",
     "facility": "체육관,강당",
-    "area": "264㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000008516&fileSn=00"
+    "area": "264㎡"
   },
   "서울행림초등학교": {
     "address": "서울특별시 동작구 솔밭로 236-21(동작구 솔밭로 47)",
     "facility": "체육관,강당",
-    "area": "715㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022834&fileSn=00"
+    "area": "715㎡"
   },
   "서울행현초등학교": {
     "address": "서울특별시 성동구 행당로 317-18",
     "facility": "체육관,강당",
-    "area": "714㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023562&fileSn=00"
+    "area": "714㎡"
   },
   "서울혜화초등학교": {
     "address": "서울특별시 종로구 혜화로 13-1",
     "facility": "체육관,강당",
-    "area": "598㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000006030&fileSn=00"
+    "area": "598㎡"
   },
   "서울홍연초등학교": {
     "address": "서울특별시 서대문구 백련사길 305번지",
     "facility": "체육관,강당",
-    "area": "1093㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026032&fileSn=00"
+    "area": "1093㎡"
   },
   "서울하늘숲초등학교": {
     "address": "서울특별시 구로구 오리로 산13-1 서울하늘숲초등학교",
     "facility": "체육관,강당",
-    "area": "734㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "734㎡"
   },
   "서울하늘초등학교": {
     "address": "서울특별시 마포구 월드컵북로 500~799 594",
     "facility": "체육관,강당",
-    "area": "581㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "581㎡"
   },
   "서울한강초등학교": {
     "address": "서울특별시 용산구 한강대로14길 65-5",
     "facility": "체육관,강당",
-    "area": "384㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030505&fileSn=00"
+    "area": "384㎡"
   },
   "서울한산초등학교": {
     "address": "서울특별시 강동구 풍성로 149번지",
     "facility": "체육관,강당",
-    "area": "459㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026904&fileSn=00"
+    "area": "459㎡"
   },
   "서울한서초등학교": {
     "address": "서울특별시 마포구 대흥로24바길 24-140번지(대흥로24바길 27)",
     "facility": "체육관,강당",
-    "area": "576㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "576㎡"
   },
   "서울항동초등학교": {
     "address": "서울특별시 구로구 연동로 160(구로구 연동로178)",
     "facility": "체육관,강당",
-    "area": "745㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034696&fileSn=00"
+    "area": "745㎡"
   },
   "서울해누리초등학교": {
     "address": "서울특별시 송파구 송파대로37길 송파대로 37길 95, 해누리중학교",
     "facility": "체육관,강당",
-    "area": "60㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "60㎡"
   },
   "서울화계초등학교": {
     "address": "서울특별시 강북구 솔매로50가길 127-2번지(솔매로50가길 25)",
     "facility": "체육관,강당",
-    "area": "616㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026352&fileSn=00"
+    "area": "616㎡"
   },
   "서울화곡초등학교": {
     "address": "서울특별시 강서구 초록마을로 24-266번지(초록마을로 28)",
     "facility": "체육관,강당",
-    "area": "861㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031395&fileSn=00"
+    "area": "861㎡"
   },
   "서울화일초등학교": {
     "address": "서울특별시 강서구 까치산로10길 61-184 (까치산로 10길 70)",
     "facility": "체육관,강당",
-    "area": "575㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029687&fileSn=00"
+    "area": "575㎡"
   },
   "서울효제초등학교": {
     "address": "서울특별시 종로구 대학로 255-4번지(대학로 12)",
     "facility": "체육관,강당",
-    "area": "360㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030491&fileSn=00"
+    "area": "360㎡"
   },
   "서울후암초등학교": {
     "address": "서울특별시 용산구 두텁바위로 30-138",
     "facility": "체육관,강당",
-    "area": "480㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "480㎡"
   },
   "서울휘경초등학교": {
     "address": "서울특별시 동대문구 망우로6길 302-2",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032536&fileSn=00"
+    "area": "540㎡"
   },
   "서울휘봉초등학교": {
     "address": "서울특별시 동대문구 장안벚꽃로 49-27(장안벚꽃로 309",
     "facility": "체육관,강당",
-    "area": "438㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021588&fileSn=00"
+    "area": "438㎡"
   },
   "서울흥인초등학교": {
     "address": "서울특별시 중구 청구로6길 292-66",
     "facility": "체육관,강당",
-    "area": "432㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030959&fileSn=00"
+    "area": "432㎡"
   },
   "서초고등학교": {
     "address": "서울특별시 서초구 반포대로27길 반포대로27길 29 서초고등학교",
     "facility": "체육관,강당",
-    "area": "610㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028742&fileSn=00"
+    "area": "610㎡"
   },
   "석관고등학교": {
     "address": "서울특별시 성북구 한천로70길 한천로 70길 30(77-1번지)",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "720㎡"
   },
   "석관중학교": {
     "address": "서울특별시 성북구 한천로 88-2번지",
     "facility": "체육관,강당",
-    "area": "541㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029274&fileSn=00"
+    "area": "541㎡"
   },
   "석촌중학교": {
     "address": "서울특별시 송파구 송이로15길 43번지",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "660㎡"
   },
   "선린인터넷고등학교": {
     "address": "서울특별시 용산구 원효로97길 원효로97길 33-4",
     "facility": "체육관,강당",
-    "area": "637㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029261&fileSn=00"
+    "area": "637㎡"
   },
   "선사고등학교": {
     "address": "서울특별시 강동구 고덕로25길 448 선사고등학교",
     "facility": "체육관,강당",
-    "area": "684㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028889&fileSn=00"
+    "area": "684㎡"
   },
   "선유고등학교": {
     "address": "서울특별시 영등포구 선유로 10번지",
     "facility": "체육관,강당",
-    "area": "639㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000020995&fileSn=00"
+    "area": "639㎡"
   },
   "선유중학교": {
     "address": "서울특별시 영등포구 선유로 선유로 213",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029482&fileSn=00"
+    "area": "540㎡"
   },
   "성내중학교": {
     "address": "서울특별시 강동구 성안로7길 530번지",
     "facility": "체육관,강당",
-    "area": "888㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031627&fileSn=00"
+    "area": "888㎡"
   },
   "성동공업고등학교": {
     "address": "서울특별시 중구 다산로 1-1번지(다산로 290)",
     "facility": "체육관,강당",
-    "area": "450㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "450㎡"
   },
   "성산중학교": {
     "address": "서울특별시 마포구 성지1길 365-1번지(성지1길 32-13)",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029202&fileSn=00"
+    "area": ""
   },
   "성수중학교": {
     "address": "서울특별시 성동구 서울숲길 685-143",
     "facility": "체육관,강당",
-    "area": "1033㎡",
-    "capacity": "190",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030370&fileSn=00"
+    "area": "1033㎡"
   },
   "성원중학교": {
     "address": "서울특별시 성동구 성덕정9가길 333-17",
     "facility": "체육관,강당",
-    "area": "442㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027890&fileSn=00"
+    "area": "442㎡"
   },
   "성일중학교": {
     "address": "서울특별시 동대문구 왕산로23길 271-41",
     "facility": "체육관,강당",
-    "area": "560㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000017754&fileSn=00"
+    "area": "560㎡"
   },
   "성재중학교": {
     "address": "서울특별시 강서구 허준로 허준로 36(가양동) 성재중학교",
     "facility": "체육관,강당",
-    "area": "564㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030418&fileSn=00"
+    "area": "564㎡"
   },
   "세곡중학교": {
     "address": "서울특별시 강남구 자곡로 565-4",
     "facility": "체육관,강당",
-    "area": "632㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029007&fileSn=00"
+    "area": "632㎡"
   },
   "세륜중학교": {
     "address": "서울특별시 송파구 양재대로72길 7-3번지",
     "facility": "체육관,강당",
-    "area": "505㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029967&fileSn=00"
+    "area": "505㎡"
   },
   "세일중학교": {
     "address": "서울특별시 금천구 시흥대로147길 147-2",
     "facility": "체육관,강당",
-    "area": "608㎡",
-    "capacity": "40",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032695&fileSn=00"
+    "area": "608㎡"
   },
   "세현고등학교": {
     "address": "서울특별시 강서구 허준로 1491",
     "facility": "체육관,강당",
-    "area": "644.66㎡",
-    "capacity": "600",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022707&fileSn=00"
+    "area": "644.66㎡"
   },
   "솔샘고등학교": {
     "address": "서울특별시 강북구 인수봉로 837-734",
     "facility": "체육관,강당",
-    "area": "748㎡",
-    "capacity": "25",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027657&fileSn=00"
+    "area": "748㎡"
   },
   "송례중학교": {
     "address": "서울특별시 송파구 위례순환로 899번지",
     "facility": "체육관,강당",
-    "area": "777㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027733&fileSn=00"
+    "area": "777㎡"
   },
   "송정중학교": {
     "address": "서울특별시 강서구 남부순환로 121",
     "facility": "체육관,강당",
-    "area": "787㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028761&fileSn=00"
+    "area": "787㎡"
   },
   "수도여자고등학교": {
     "address": "서울특별시 동작구 여의대방로10길 470-13번지",
     "facility": "체육관,강당",
-    "area": "595㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025134&fileSn=00"
+    "area": "595㎡"
   },
   "수락고등학교": {
     "address": "서울특별시 노원구 동일로245길 1253번지",
     "facility": "체육관,강당",
-    "area": "962㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000042373&fileSn=00"
+    "area": "962㎡"
   },
   "수명고등학교": {
     "address": "서울특별시 강서구 수명로2길 758 (수명로2길 15)",
     "facility": "체육관,강당",
-    "area": "832㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026488&fileSn=00"
+    "area": "832㎡"
   },
   "수명중학교": {
     "address": "서울특별시 강서구 수명로2길 757",
     "facility": "체육관,강당",
-    "area": "736㎡",
-    "capacity": "600",
-    "photo": ""
+    "area": "736㎡"
   },
   "수서중학교": {
     "address": "서울특별시 강남구 광평로59길 서울시 강남구 광평로 59길 57",
     "facility": "체육관,강당",
-    "area": "270㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022816&fileSn=00"
+    "area": "270㎡"
   },
   "수유중학교": {
     "address": "서울특별시 강북구 인수봉로37길 491-61",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "30",
-    "photo": ""
+    "area": "700㎡"
   },
   "숭곡중학교": {
     "address": "서울특별시 성북구 종암로 성북구 종암로 208",
     "facility": "체육관,강당",
-    "area": "921㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000047390&fileSn=00"
+    "area": "921㎡"
   },
   "숭인중학교": {
     "address": "서울특별시 동대문구 천호대로47길 463-1번지",
     "facility": "체육관,강당",
-    "area": "648㎡",
-    "capacity": "600",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028921&fileSn=00"
+    "area": "648㎡"
   },
   "시흥중학교": {
     "address": "서울특별시 금천구 시흥대로38길 산24-15",
     "facility": "체육관,강당",
-    "area": "1094㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "1094㎡"
   },
   "신관중학교": {
     "address": "서울특별시 관악구 신림로48길 산168번지",
     "facility": "체육관,강당",
-    "area": "614㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000017116&fileSn=00"
+    "area": "614㎡"
   },
   "신구중학교": {
     "address": "서울특별시 강남구 압구정로36길 621번지",
     "facility": "체육관,강당",
-    "area": "732㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000045859&fileSn=00"
+    "area": "732㎡"
   },
   "신길중학교": {
     "address": "서울특별시 영등포구 신길로28길 영등포구 신길로 28길 43(신길동, 신길중학교 (07390))",
     "facility": "체육관,강당",
-    "area": "1300㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "1300㎡"
   },
   "신남중학교": {
     "address": "서울특별시 양천구 중앙로29길 610",
     "facility": "체육관,강당",
-    "area": "754㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029184&fileSn=00"
+    "area": "754㎡"
   },
   "신도고등학교": {
     "address": "서울특별시 은평구 통일로 243-1, 서울특별시 은평구 통일로 961(진관동)",
     "facility": "체육관,강당",
-    "area": "799㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025571&fileSn=00"
+    "area": "799㎡"
   },
   "신상중학교": {
     "address": "서울특별시 노원구 동일로216길 동일로216길 42",
     "facility": "체육관,강당",
-    "area": "560㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028916&fileSn=00"
+    "area": "560㎡"
   },
   "신서고등학교": {
     "address": "서울특별시 양천구 은행정로 984-1",
     "facility": "체육관,강당",
-    "area": "844㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022786&fileSn=00"
+    "area": "844㎡"
   },
   "신서중학교": {
     "address": "서울특별시 양천구 중앙로 중앙로206",
     "facility": "체육관,강당",
-    "area": "736㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028588&fileSn=00"
+    "area": "736㎡"
   },
   "신수중학교": {
     "address": "서울특별시 마포구 신수로 371-1",
     "facility": "체육관,강당",
-    "area": "573㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029737&fileSn=00"
+    "area": "573㎡"
   },
   "신암중학교": {
     "address": "서울특별시 강동구 고덕로 서울특별시 강동구 고덕로 65 (암사3동)",
     "facility": "체육관,강당",
-    "area": "830㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030093&fileSn=00"
+    "area": "830㎡"
   },
   "신연중학교": {
     "address": "서울특별시 서대문구 모래내로 1-107",
     "facility": "체육관,강당",
-    "area": "939㎡",
-    "capacity": "40",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026997&fileSn=00"
+    "area": "939㎡"
   },
   "신도림중학교": {
     "address": "서울특별시 구로구 경인로63길 311-1",
     "facility": "체육관,강당",
-    "area": "828㎡",
-    "capacity": "70",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032145&fileSn=00"
+    "area": "828㎡"
   },
   "신도봉중학교": {
     "address": "서울특별시 도봉구 도봉로115길 94-1번지",
     "facility": "체육관,강당",
-    "area": "1033㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034802&fileSn=00"
+    "area": "1033㎡"
   },
   "신도중학교": {
     "address": "서울특별시 은평구 진관1로 115번지",
     "facility": "체육관,강당",
-    "area": "581㎡",
-    "capacity": "50",
-    "photo": ""
+    "area": "581㎡"
   },
   "신림고등학교": {
     "address": "서울특별시 관악구 문성로 산197-1",
     "facility": "체육관,강당",
-    "area": "676㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027289&fileSn=00"
+    "area": "676㎡"
   },
   "신림중학교": {
     "address": "서울특별시 관악구 신림로 134번지(도로명주소: 신림로 40)",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "200",
-    "photo": ""
+    "area": "600㎡"
   },
   "신목고등학교": {
     "address": "서울특별시 양천구 안양천로 739",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029440&fileSn=00"
+    "area": "700㎡"
   },
   "신목중학교": {
     "address": "서울특별시 양천구 목동중앙로 902-1번지",
     "facility": "체육관,강당",
-    "area": "800㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029392&fileSn=00"
+    "area": "800㎡"
   },
   "안천중학교": {
     "address": "서울특별시 금천구 한내로 1089 (금천구 한내로 69-44)",
     "facility": "체육관,강당",
-    "area": "608㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025456&fileSn=00"
+    "area": "608㎡"
   },
   "압구정고등학교": {
     "address": "서울특별시 강남구 압구정로39길 서울특별시 강남구 압구정로39길 20",
     "facility": "체육관,강당",
-    "area": "911㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034336&fileSn=00"
+    "area": "911㎡"
   },
   "압구정중학교": {
     "address": "서울특별시 강남구 압구정로 471번지",
     "facility": "체육관,강당",
-    "area": "557㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "557㎡"
   },
   "양강중학교": {
     "address": "서울특별시 양천구 중앙로 319 (신월동, 양강중학교)",
     "facility": "체육관,강당",
-    "area": "676㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "676㎡"
   },
   "양동중학교": {
     "address": "서울특별시 양천구 목동중앙북로 600-6번지",
     "facility": "체육관,강당",
-    "area": "1464㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027606&fileSn=00"
+    "area": "1464㎡"
   },
   "양서중학교": {
     "address": "서울특별시 양천구 남부순환로 169-4",
     "facility": "체육관,강당",
-    "area": "776㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028871&fileSn=00"
+    "area": "776㎡"
   },
   "양진중학교": {
     "address": "서울특별시 광진구 워커힐로 414-1 ( 도로명: 서울특별시 광진구 워커힐로32 )",
     "facility": "체육관,강당",
-    "area": "628㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029278&fileSn=00"
+    "area": "628㎡"
   },
   "양천중학교": {
     "address": "서울특별시 양천구 지양로7길 948번지 (08037 서울시 양천구 지양로7길 32)",
     "facility": "체육관,강당",
-    "area": "4039㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022947&fileSn=00"
+    "area": "4039㎡"
   },
   "양화중학교": {
     "address": "서울특별시 영등포구 당산로 양화중학교*(문래동3가)",
     "facility": "체육관,강당",
-    "area": "756㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000024034&fileSn=00"
+    "area": "756㎡"
   },
   "신원중학교": {
     "address": "서울특별시 양천구 가로공원로55길 신월동 43-4번지",
     "facility": "체육관,강당",
-    "area": "544㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027039&fileSn=00"
+    "area": "544㎡"
   },
   "신월중학교": {
     "address": "서울특별시 양천구 남부순환로29길 17-6",
     "facility": "체육관,강당",
-    "area": "1037㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028987&fileSn=00"
+    "area": "1037㎡"
   },
   "신창중학교": {
     "address": "서울특별시 노원구 월계로45길 월계로45길 92",
     "facility": "체육관,강당",
-    "area": "738㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028843&fileSn=00"
+    "area": "738㎡"
   },
   "신현고등학교": {
     "address": "서울특별시 중랑구 봉화산로 서울특별시 중랑구 봉화산로 174",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "200",
-    "photo": ""
+    "area": ""
   },
   "신화중학교": {
     "address": "서울특별시 양천구 남부순환로29길 17-7번지",
     "facility": "체육관,강당",
-    "area": "740㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027368&fileSn=00"
+    "area": "740㎡"
   },
   "아주중학교": {
     "address": "서울특별시 송파구 올림픽로4길 115",
     "facility": "체육관,강당",
-    "area": "432㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026984&fileSn=00"
+    "area": "432㎡"
   },
   "아현중학교": {
     "address": "서울특별시 마포구 마포대로 267-1번지",
     "facility": "체육관,강당",
-    "area": "594㎡",
-    "capacity": "130",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000044607&fileSn=00"
+    "area": "594㎡"
   },
   "언남중학교": {
     "address": "서울특별시 서초구 동산로 310번지",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "720㎡"
   },
   "언북중학교": {
     "address": "서울특별시 강남구 도산대로38길 69",
     "facility": "체육관,강당",
-    "area": "993㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "993㎡"
   },
   "여의도고등학교": {
     "address": "서울특별시 영등포구 국제금융로7길 30-1번지",
     "facility": "체육관,강당",
-    "area": "9546㎡",
-    "capacity": "150",
-    "photo": ""
+    "area": "9546㎡"
   },
   "여의도중학교": {
     "address": "서울특별시 영등포구 국제금융로7길 40-1번지",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026655&fileSn=00"
+    "area": "660㎡"
   },
   "연북중학교": {
     "address": "서울특별시 서대문구 연희로36길 36길32(연희동)",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028045&fileSn=00"
+    "area": "600㎡"
   },
   "연서중학교": {
     "address": "서울특별시 은평구 증산서길 증산서길 125-6번지(193-21)",
     "facility": "체육관,강당",
-    "area": "567㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026889&fileSn=00"
+    "area": "567㎡"
   },
   "연신중학교": {
     "address": "서울특별시 은평구 연서로33길 16-32",
     "facility": "체육관,강당",
-    "area": "622㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025522&fileSn=00"
+    "area": "622㎡"
   },
   "연천중학교": {
     "address": "서울특별시 은평구 연서로41길 서울시 은평구 불광2동 441-1",
     "facility": "체육관,강당",
-    "area": "950㎡",
-    "capacity": "420",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029345&fileSn=00"
+    "area": "950㎡"
   },
   "염경중학교": {
     "address": "서울특별시 강서구 양천로69길 79-8",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029658&fileSn=00"
+    "area": "700㎡"
   },
   "염창중학교": {
     "address": "서울특별시 강서구 양천로67가길 83",
     "facility": "체육관,강당",
-    "area": "595㎡",
-    "capacity": "150",
-    "photo": ""
+    "area": "595㎡"
   },
   "영남중학교": {
     "address": "서울특별시 영등포구 대림로31나길 735 (대림로 31나길 17)",
     "facility": "체육관,강당",
-    "area": "699㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000042605&fileSn=00"
+    "area": "699㎡"
   },
   "영동중학교": {
     "address": "서울특별시 서초구 성촌길 680 (성촌길 14)",
     "facility": "체육관,강당",
-    "area": "500㎡",
-    "capacity": "70",
-    "photo": ""
+    "area": "500㎡"
   },
   "영등포고등학교": {
     "address": "서울특별시 동작구 등용로8길 13-2(등용로 8길 5-13)",
     "facility": "체육관,강당",
-    "area": "872㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000009498&fileSn=00"
+    "area": "872㎡"
   },
   "영등포중학교": {
     "address": "서울특별시 동작구 등용로8길 13-2",
     "facility": "체육관,강당",
-    "area": "862㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022457&fileSn=00"
+    "area": "862㎡"
   },
   "영림중학교": {
     "address": "서울특별시 구로구 가마산로27길 105-2번지(서울특별시 구로구 가마산로27길 17)",
     "facility": "체육관,강당",
-    "area": "595㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022223&fileSn=00"
+    "area": "595㎡"
   },
   "영신고등학교": {
     "address": "서울특별시 영등포구 대방천로14길 대방천로14길 18",
     "facility": "체육관,강당",
-    "area": "465㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031221&fileSn=00"
+    "area": "465㎡"
   },
   "영원중학교": {
     "address": "서울특별시 영등포구 영등포로62길 31, (구) 서울시 영등포구 영등포동 576-6",
     "facility": "체육관,강당",
-    "area": "432㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029596&fileSn=00"
+    "area": "432㎡"
   },
   "오금고등학교": {
     "address": "서울특별시 송파구 중대로 34-3번지(송파구 중대로 247)",
     "facility": "체육관,강당",
-    "area": "995㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030529&fileSn=00"
+    "area": "995㎡"
   },
   "오류중학교": {
     "address": "서울특별시 구로구 고척로27바길 243번지",
     "facility": "체육관,강당",
-    "area": "1179㎡",
-    "capacity": "100",
-    "photo": ""
+    "area": "1179㎡"
   },
   "오륜중학교": {
     "address": "서울특별시 송파구 양재대로 89-7번지",
     "facility": "체육관,강당",
-    "area": "989㎡",
-    "capacity": "900",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025039&fileSn=00"
+    "area": "989㎡"
   },
   "옥정중학교": {
     "address": "서울특별시 성동구 한림말길 227번지(한림말길 11)",
     "facility": "체육관,강당",
-    "area": "731㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000043992&fileSn=00"
+    "area": "731㎡"
   },
   "온곡중학교": {
     "address": "서울특별시 노원구 노원로 687번지",
     "facility": "체육관,강당",
-    "area": "715㎡",
-    "capacity": "700",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032482&fileSn=00"
+    "area": "715㎡"
   },
   "용곡중학교": {
     "address": "서울특별시 광진구 용마산로22길 176-77(용마산로 22길 76)",
     "facility": "체육관,강당",
-    "area": "479㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000031401&fileSn=00"
+    "area": "479㎡"
   },
   "용산고등학교": {
     "address": "서울특별시 용산구 두텁바위로 1번지",
     "facility": "체육관,강당",
-    "area": "714㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029519&fileSn=00"
+    "area": "714㎡"
   },
   "용산철도고등학교": {
     "address": "서울특별시 용산구 서빙고로 서울특별시 용산구 서빙고로 24",
     "facility": "체육관,강당",
-    "area": "820㎡",
-    "capacity": "250",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023289&fileSn=00"
+    "area": "820㎡"
   },
   "원묵고등학교": {
     "address": "서울특별시 중랑구 숙선옹주로 23",
     "facility": "체육관,강당",
-    "area": "714㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000023827&fileSn=00"
+    "area": "714㎡"
   },
   "원촌중학교": {
     "address": "서울특별시 서초구 사평대로45길 22번지",
     "facility": "체육관,강당",
-    "area": "1374㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000011948&fileSn=00"
+    "area": "1374㎡"
   },
   "월계중학교": {
     "address": "서울특별시 노원구 월계로45가길 월계로45가길 54(602-1번지)",
     "facility": "체육관,강당",
-    "area": "635㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028332&fileSn=00"
+    "area": "635㎡"
   },
   "월촌중학교": {
     "address": "서울특별시 양천구 목동서로 909 (목동서로 31)",
     "facility": "체육관,강당",
-    "area": "629㎡",
-    "capacity": "",
-    "photo": ""
+    "area": "629㎡"
   },
   "윤중중학교": {
     "address": "서울특별시 영등포구 여의동로3길 38-2번지",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "0",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029068&fileSn=00"
+    "area": ""
   },
   "은평중학교": {
     "address": "서울특별시 은평구 갈현로17나길 12-1",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021638&fileSn=00"
+    "area": "600㎡"
   },
   "인수중학교": {
     "address": "서울특별시 강북구 인수봉로75길 551번지(인수봉길 275)",
     "facility": "체육관,강당",
-    "area": "849㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026091&fileSn=00"
+    "area": "849㎡"
   },
   "인왕중학교": {
     "address": "서울특별시 서대문구 세검정로4길 세검정로4길 69(홍제3동 9-27번지)",
     "facility": "체육관,강당",
-    "area": "816㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029148&fileSn=00"
+    "area": "816㎡"
   },
   "인헌고등학교": {
     "address": "서울특별시 관악구 인헌9길 174-5",
     "facility": "체육관,강당",
-    "area": "700㎡",
-    "capacity": "150",
-    "photo": ""
+    "area": "700㎡"
   },
   "인헌중학교": {
     "address": "서울특별시 관악구 인헌9길 1647번지",
     "facility": "체육관,강당",
-    "area": "636㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000033845&fileSn=00"
+    "area": "636㎡"
   },
   "자양고등학교": {
     "address": "서울특별시 광진구 뚝섬로37길 516-2",
     "facility": "체육관,강당",
-    "area": "625㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029852&fileSn=00"
+    "area": "625㎡"
   },
   "자양중학교": {
     "address": "서울특별시 광진구 뚝섬로41길 33(자양동)",
     "facility": "체육관,강당",
-    "area": "1061㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028836&fileSn=00"
+    "area": "1061㎡"
   },
   "자운고등학교": {
     "address": "서울특별시 도봉구 노해로69길 1번지",
     "facility": "체육관,강당",
-    "area": "843㎡",
-    "capacity": "900",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029295&fileSn=00"
+    "area": "843㎡"
   },
   "잠신고등학교": {
     "address": "서울특별시 송파구 잠실로 22-2번지",
     "facility": "체육관,강당",
-    "area": "805㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "805㎡"
   },
   "잠신중학교": {
     "address": "서울특별시 송파구 잠실로 22-1",
     "facility": "체육관,강당",
-    "area": "710㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "710㎡"
   },
   "잠실고등학교": {
     "address": "서울특별시 송파구 올림픽로33길 71",
     "facility": "체육관,강당",
-    "area": "1767㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034228&fileSn=00"
+    "area": "1767㎡"
   },
   "잠실중학교": {
     "address": "서울특별시 송파구 올림픽로35길 7-1",
     "facility": "체육관,강당",
-    "area": "1089㎡",
-    "capacity": "500",
-    "photo": ""
+    "area": "1089㎡"
   },
   "잠일고등학교": {
     "address": "서울특별시 송파구 백제고분로 송파구 백제고분로 21, 잠일고등학교",
     "facility": "체육관,강당",
-    "area": "800㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028678&fileSn=00"
+    "area": "800㎡"
   },
   "장승중학교": {
     "address": "서울특별시 동작구 장승배기로10가길 175-1번지",
     "facility": "체육관,강당",
-    "area": "516㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028715&fileSn=00"
+    "area": "516㎡"
   },
   "장안중학교": {
     "address": "서울특별시 중랑구 동일로 동일로 780",
     "facility": "체육관,강당",
-    "area": "678㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000038897&fileSn=00"
+    "area": "678㎡"
   },
   "장원중학교": {
     "address": "서울특별시 중구 동호로15길 432-35번지",
     "facility": "체육관,강당",
-    "area": "592㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022430&fileSn=00"
+    "area": "592㎡"
   },
   "전농중학교": {
     "address": "서울특별시 동대문구 사가정로13길 58번지(도로명주소: 서울특별시 동대문구 사가정로13길 71)",
     "facility": "체육관,강당",
-    "area": "660㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000024890&fileSn=00"
+    "area": "660㎡"
   },
   "전동중학교": {
     "address": "서울특별시 동대문구 장안벚꽃로 장안벚꽃로 291(휘경동)",
     "facility": "체육관,강당",
-    "area": "574㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000032514&fileSn=00"
+    "area": "574㎡"
   },
   "전일중학교": {
     "address": "서울특별시 동대문구 사가정로13길 60-1",
     "facility": "체육관,강당",
-    "area": "760㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000034498&fileSn=00"
+    "area": "760㎡"
   },
   "종암중학교": {
     "address": "서울특별시 성북구 종암로5길 32-3번지",
     "facility": "체육관,강당",
-    "area": "495㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000015772&fileSn=00"
+    "area": "495㎡"
   },
   "중경고등학교": {
     "address": "서울특별시 용산구 이촌로84길 300-302번지",
     "facility": "체육관,강당",
-    "area": "491㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000024929&fileSn=00"
+    "area": "491㎡"
   },
   "중계중학교": {
     "address": "서울특별시 노원구 덕릉로76길 358-3번지",
     "facility": "체육관,강당",
-    "area": "641㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025952&fileSn=00"
+    "area": "641㎡"
   },
   "중랑중학교": {
     "address": "서울특별시 중랑구 동일로140길 276번지1호",
     "facility": "체육관,강당",
-    "area": "840㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028629&fileSn=00"
+    "area": "840㎡"
   },
   "중암중학교": {
     "address": "서울특별시 마포구 월드컵북로38길 (구 1~99 63번지) 월드컵북로 38길 25",
     "facility": "체육관,강당",
-    "area": "626㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027345&fileSn=00"
+    "area": "626㎡"
   },
   "중원중학교": {
     "address": "서울특별시 노원구 공릉로 511-3",
     "facility": "체육관,강당",
-    "area": "478㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026161&fileSn=00"
+    "area": "478㎡"
   },
   "중평중학교": {
     "address": "서울특별시 노원구 동일로203길 동일로 203길 87, 중평중학교",
     "facility": "체육관,강당",
-    "area": "940㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030055&fileSn=00"
+    "area": "940㎡"
   },
   "중화고등학교": {
     "address": "서울특별시 중랑구 봉화산로27길 서울시 중랑구 봉화산로 27길 62",
     "facility": "체육관,강당",
-    "area": "912㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030102&fileSn=00"
+    "area": "912㎡"
   },
   "중화중학교": {
     "address": "서울특별시 중랑구 용마산로 83번지중화중학교",
     "facility": "체육관,강당",
-    "area": "600㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000021843&fileSn=00"
+    "area": "600㎡"
   },
   "진관고등학교": {
     "address": "서울특별시 은평구 진관4로 진관4로 26",
     "facility": "체육관,강당",
-    "area": "811㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028075&fileSn=00"
+    "area": "811㎡"
   },
   "창덕여자고등학교": {
     "address": "서울특별시 송파구 양재대로 89-6번지",
     "facility": "체육관,강당",
-    "area": "",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000049074&fileSn=00"
+    "area": ""
   },
   "창덕여자중학교": {
     "address": "서울특별시 중구 정동길 정동길22",
     "facility": "체육관,강당",
-    "area": "470㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022933&fileSn=00"
+    "area": "470㎡"
   },
   "창동고등학교": {
     "address": "서울특별시 도봉구 노해로62길 694-10번지 창동고등학교",
     "facility": "체육관,강당",
-    "area": "712㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028575&fileSn=00"
+    "area": "712㎡"
   },
   "창동중학교": {
     "address": "서울특별시 도봉구 방학로 서울시 도봉구 방학로32",
     "facility": "체육관,강당",
-    "area": "648㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029455&fileSn=00"
+    "area": "648㎡"
   },
   "창북중학교": {
     "address": "서울특별시 도봉구 노해로62길 683-7(도봉구 노해로62길 33)",
     "facility": "체육관,강당",
-    "area": "847㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028705&fileSn=00"
+    "area": "847㎡"
   },
   "창일중학교": {
     "address": "서울특별시 도봉구 노해로66길 369번지",
     "facility": "체육관,강당",
-    "area": "778㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028188&fileSn=00"
+    "area": "778㎡"
   },
   "천왕중학교": {
     "address": "서울특별시 구로구 천왕로 166-3 (서울특별시 구로구 천왕로 63 천왕중학교)",
     "facility": "체육관,강당",
-    "area": "755㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027689&fileSn=00"
+    "area": "755㎡"
   },
   "천일중학교": {
     "address": "서울특별시 강동구 천중로 313-5 천일중학교",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000038855&fileSn=00"
+    "area": "540㎡"
   },
   "천호중학교": {
     "address": "서울특별시 강동구 상암로 153",
     "facility": "체육관,강당",
-    "area": "72216㎡",
-    "capacity": "",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025295&fileSn=00"
+    "area": "72216㎡"
   },
   "청담고등학교": {
     "address": "서울특별시 강남구 압구정로 526(압구정로 419) 청담고등학교",
     "facility": "체육관,강당",
-    "area": "1036㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000044148&fileSn=00"
+    "area": "1036㎡"
   },
   "청량고등학교": {
     "address": "서울특별시 동대문구 왕산로 7번지",
     "facility": "체육관,강당",
-    "area": "825㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000037522&fileSn=00"
+    "area": "825㎡"
   },
   "청량중학교": {
     "address": "서울특별시 동대문구 왕산로 14번지",
     "facility": "체육관,강당",
-    "area": "694㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028858&fileSn=00"
+    "area": "694㎡"
   },
   "청운중학교": {
     "address": "서울특별시 종로구 창의문로 89-143",
     "facility": "체육관,강당",
-    "area": "595㎡",
-    "capacity": "40",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000028797&fileSn=00"
+    "area": "595㎡"
   },
   "태랑중학교": {
     "address": "서울특별시 노원구 화랑로51나길 117번지",
     "facility": "체육관,강당",
-    "area": "540㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025825&fileSn=00"
+    "area": "540㎡"
   },
   "태릉중학교": {
     "address": "서울특별시 중랑구 공릉로2길 공릉로2길 60-25",
     "facility": "체육관,강당",
-    "area": "1310㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030054&fileSn=00"
+    "area": "1310㎡"
   },
   "풍납중학교": {
     "address": "서울특별시 송파구 올림픽로43길 20",
     "facility": "체육관,강당",
-    "area": "720㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022182&fileSn=00"
+    "area": "720㎡"
   },
   "풍성중학교": {
     "address": "서울특별시 송파구 강동대로2길 388-16",
     "facility": "체육관,강당",
-    "area": "592㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030727&fileSn=00"
+    "area": "592㎡"
   },
   "하계중학교": {
     "address": "서울특별시 노원구 노원로 노원로 261-8",
     "facility": "체육관,강당",
-    "area": "405㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000026296&fileSn=00"
+    "area": "405㎡"
   },
   "한강미디어고등학교": {
     "address": "서울특별시 영등포구 선유로55길 4가 315-1번지",
     "facility": "체육관,강당",
-    "area": "624㎡",
-    "capacity": "100",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000046651&fileSn=00"
+    "area": "624㎡"
   },
   "한강중학교": {
     "address": "서울특별시 용산구 녹사평대로 녹사평대로 73",
     "facility": "체육관,강당",
-    "area": "1051㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025800&fileSn=00"
+    "area": "1051㎡"
   },
   "한성과학고등학교": {
     "address": "서울특별시 서대문구 통일로 산 5번지 한성과학고등학교",
     "facility": "체육관,강당",
-    "area": "1435㎡",
-    "capacity": "400",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000027187&fileSn=00"
+    "area": "1435㎡"
   },
   "한천중학교": {
     "address": "서울특별시 노원구 공릉로 481",
     "facility": "체육관,강당",
-    "area": "608㎡",
-    "capacity": "180",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000030172&fileSn=00"
+    "area": "608㎡"
   },
   "항동중학교": {
     "address": "서울특별시 구로구 연동로 22-5",
     "facility": "체육관,강당",
-    "area": "703㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000041069&fileSn=00"
+    "area": "703㎡"
   },
   "해누리중학교": {
     "address": "서울특별시 송파구 송파대로37길 송파대로37길 95, 해누리중학교",
     "facility": "체육관,강당",
-    "area": "674㎡",
-    "capacity": "300",
-    "photo": ""
+    "area": "674㎡"
   },
   "행당중학교": {
     "address": "서울특별시 성동구 왕십리로 66-3",
     "facility": "체육관,강당",
-    "area": "738㎡",
-    "capacity": "300",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000036616&fileSn=00"
+    "area": "738㎡"
   },
   "혜화여자고등학교": {
     "address": "서울특별시 강북구 인수봉로 468-43번지",
     "facility": "체육관,강당",
-    "area": "777㎡",
-    "capacity": "200",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000025968&fileSn=00"
+    "area": "777㎡"
   },
   "홍은중학교": {
     "address": "서울특별시 서대문구 연희로41길 183번지",
     "facility": "체육관,강당",
-    "area": "586㎡",
-    "capacity": "500",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000022228&fileSn=00"
+    "area": "586㎡"
   },
   "화계중학교": {
     "address": "서울특별시 강북구 화계사길 491-28번지(화계사길 63)",
     "facility": "체육관,강당",
-    "area": "500㎡",
-    "capacity": "30",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000037856&fileSn=00"
+    "area": "500㎡"
   },
   "화원중학교": {
     "address": "서울특별시 강서구 강서로17나길 351-94",
     "facility": "체육관,강당",
-    "area": "615㎡",
-    "capacity": "60",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000029849&fileSn=00"
+    "area": "615㎡"
   },
   "휘봉고등학교": {
     "address": "서울특별시 동대문구 한천로 43-1(한천로 290)",
     "facility": "체육관,강당",
-    "area": "486㎡",
-    "capacity": "150",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000005338&fileSn=00"
+    "area": "486㎡"
   },
   "흑석고등학교": {
     "address": "서울특별시 동작구 흑석한강로 서울특별시 동작구 흑석한강로36 (흑석동, 흑석고등학교)",
     "facility": "체육관,강당",
-    "area": "630㎡",
-    "capacity": "50",
-    "photo": "https://crs.sen.go.kr/cmm/fms/getImage.do?atchFileId=FILE_000000000048555&fileSn=00"
+    "area": "630㎡"
   }
 }
