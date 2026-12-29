@@ -1,0 +1,3313 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>서울 학교 체육관 대관 지도 · 공고정리</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --c-bball: #059669;
+      --c-bball-pin: #10b981;
+      --c-bball-bg: #ecfdf5;
+      --c-bball-bd: #a7f3d0;
+
+      --c-notice: #2563eb;
+      --c-notice-bg: #eff6ff;
+      --c-notice-bd: #bfdbfe;
+
+      --c-nonotice: #d97706;
+      --c-nonotice-pin: #f59e0b;
+      --c-nonotice-bg: #fffbeb;
+      --c-nonotice-bd: #fde68a;
+
+      --c-excluded: #64748b;
+      --c-excluded-pin: #94a3b8;
+      --c-excluded-bg: #f1f5f9;
+      --c-excluded-bd: #cbd5e1;
+
+      --c-accent: #0f172a;
+
+      --sidebar-w: 376px;
+      --detail-w: 420px;
+      --radius: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.18), 0 4px 12px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* App Layout */
+    .app {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      overflow: hidden;
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      position: relative;
+      z-index: 600;
+      width: var(--sidebar-w);
+      min-width: var(--sidebar-w);
+      height: 100%;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      box-shadow: 4px 0 20px rgba(15, 23, 42, 0.06);
+      transition: margin-left 0.25s cubic-bezier(0.22, 1, 0.36, 1), transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sidebar.collapsed {
+      margin-left: calc(var(--sidebar-w) * -1);
+    }
+
+    .sidebar-toggle {
+      position: absolute;
+      top: 50%;
+      right: -26px;
+      transform: translateY(-50%);
+      width: 26px;
+      height: 58px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: none;
+      border-radius: 0 10px 10px 0;
+      box-shadow: 4px 0 12px rgba(15, 23, 42, 0.08);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      transition: color 0.15s, background 0.15s;
+      z-index: 610;
+    }
+
+    .sidebar-toggle:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .sidebar-toggle svg {
+      transition: transform 0.25s ease;
+    }
+
+    .sidebar.collapsed .sidebar-toggle svg {
+      transform: rotate(180deg);
+    }
+
+    /* Sidebar Header */
+    .sb-header {
+      padding: 15px 16px 12px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #ffffff 0%, #fafbfc 100%);
+      flex-shrink: 0;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 11px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(234, 88, 12, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .brand-meta {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .icon-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 29px;
+      padding: 0 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+
+    .icon-pill-btn:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .icon-pill-btn.loading svg {
+      animation: spin 0.9s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Search Input */
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box svg.search-ico {
+      position: absolute;
+      left: 11px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 34px 0 34px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .search-input:focus {
+      border-color: var(--c-bball);
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.12);
+    }
+
+    .search-input::placeholder {
+      color: #94a3b8;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: #e2e8f0;
+      color: #475569;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      line-height: 1;
+    }
+
+    .search-clear.visible {
+      display: flex;
+    }
+
+    .search-clear:hover {
+      background: #cbd5e1;
+      color: #0f172a;
+    }
+
+    /* Filters Block */
+    .filters {
+      padding: 10px 14px 11px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex-shrink: 0;
+    }
+
+    .filter-section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+
+    .filter-section-title {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--text-muted);
+      letter-spacing: -0.01em;
+    }
+
+    .filter-mini-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .mini-link-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 6px;
+      padding: 2px 6.5px;
+      font-family: inherit;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.12s;
+    }
+
+    .mini-link-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .mini-link-btn.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
+
+    .mini-link-btn.star-active {
+      background: #f59e0b;
+      border-color: #f59e0b;
+      color: #ffffff;
+    }
+
+    /* 4-tier Pin Status Grid (2x2) */
+    .status-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+    }
+
+    .status-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5px;
+      height: 30px;
+      padding: 0 9px;
+      border-radius: 8px;
+      border: 1.5px solid var(--st-bd, var(--border));
+      background: var(--st-bg, var(--surface));
+      color: var(--st-fg, var(--text));
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s;
+      user-select: none;
+    }
+
+    .status-toggle:hover {
+      filter: brightness(0.97);
+    }
+
+    .status-toggle.off {
+      border-color: var(--border);
+      background: var(--surface);
+      color: #94a3b8;
+      opacity: 0.62;
+    }
+
+    .status-toggle-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .status-swatch {
+      width: 11px;
+      height: 11px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 8px;
+      font-weight: 900;
+      border-radius: 50%;
+    }
+
+    .status-swatch.sw-square {
+      border-radius: 3px;
+    }
+
+    .status-toggle.off .status-swatch {
+      filter: grayscale(0.8);
+      opacity: 0.55;
+    }
+
+    .status-toggle .st-cnt {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.85;
+    }
+
+    /* 5-slot Time Grid */
+    .slot-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+    }
+
+    .slot-btn {
+      height: 29px;
+      padding: 0 2px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.13s;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .slot-btn:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .slot-btn.active {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 1px 4px rgba(37, 99, 235, 0.25);
+    }
+
+    .slot-mode-btn {
+      border: 1px solid #bfdbfe;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border-radius: 6px;
+      padding: 1.5px 6px;
+      font-family: inherit;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+    }
+
+    .slot-mode-btn.visible {
+      display: inline-block;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 27px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s;
+      user-select: none;
+    }
+
+    .chip:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+    }
+
+    .chip.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
+
+    .chip.active-green {
+      background: var(--c-bball);
+      border-color: var(--c-bball);
+      color: #ffffff;
+    }
+
+    .chip.active-blue {
+      background: var(--c-notice);
+      border-color: var(--c-notice);
+      color: #ffffff;
+    }
+
+    .chip.active-star {
+      background: #f59e0b;
+      border-color: #f59e0b;
+      color: #ffffff;
+    }
+
+    .park-toggle-btn {
+      height: 31px;
+      padding: 0 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.13s;
+    }
+
+    .park-toggle-btn:hover {
+      background: var(--surface-subtle);
+    }
+
+    .park-toggle-btn.active {
+      background: #0f172a;
+      border-color: #0f172a;
+      color: #ffffff;
+    }
+
+    .filter-select-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .select-gu {
+      flex: 1;
+      height: 31px;
+      padding: 0 26px 0 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 8px center;
+      appearance: none;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      outline: none;
+    }
+
+    .select-gu:focus {
+      border-color: var(--c-bball);
+    }
+
+    .level-group {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-subtle);
+      flex-shrink: 0;
+    }
+
+    .level-btn {
+      height: 29px;
+      padding: 0 8.5px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.12s;
+    }
+
+    .level-btn + .level-btn {
+      border-left: 1px solid var(--border);
+    }
+
+    .level-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px rgba(15,23,42,0.06);
+    }
+
+    /* List Toolbar */
+    .list-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 14px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+
+    .list-count strong {
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    .list-toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .reset-link {
+      border: none;
+      background: none;
+      color: var(--c-bball);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      padding: 2px 4px;
+    }
+
+    .reset-link.visible {
+      display: inline-block;
+    }
+
+    .reset-link:hover {
+      text-decoration: underline;
+    }
+
+    .sort-select {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* School List */
+    .school-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 10px 16px;
+      background: var(--bg);
+      overscroll-behavior: contain;
+    }
+
+    .school-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .school-list::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 99px;
+    }
+
+    .school-card {
+      position: relative;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px 10px 14px;
+      margin-bottom: 7px;
+      cursor: pointer;
+      transition: border-color 0.14s, box-shadow 0.14s, transform 0.12s;
+      overflow: hidden;
+    }
+
+    .school-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--card-accent, #2563eb);
+    }
+
+    .school-card:hover {
+      border-color: #94a3b8;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .school-card.active {
+      border-color: var(--c-notice);
+      background: #f8fbff;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.16);
+    }
+
+    .school-card.status-excluded {
+      opacity: 0.72;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .card-title-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .card-name {
+      font-size: 14px;
+      font-weight: 750;
+      color: var(--text);
+      line-height: 1.3;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .card-loc {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .star-btn {
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      cursor: pointer;
+      padding: 2px;
+      line-height: 1;
+      font-size: 16px;
+      transition: transform 0.12s, color 0.12s;
+      flex-shrink: 0;
+    }
+
+    .star-btn:hover {
+      transform: scale(1.18);
+      color: #fbbf24;
+    }
+
+    .star-btn.starred {
+      color: #f59e0b;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      margin-top: 7px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 6.5px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+
+    .badge-bball { background: var(--c-bball-bg); color: var(--c-bball); border: 1px solid var(--c-bball-bd); }
+    .badge-notice { background: var(--c-notice-bg); color: var(--c-notice); border: 1px solid var(--c-notice-bd); }
+    .badge-nonotice { background: var(--c-nonotice-bg); color: var(--c-nonotice); border: 1px solid var(--c-nonotice-bd); }
+    .badge-excluded { background: var(--c-excluded-bg); color: var(--c-excluded); border: 1px solid var(--c-excluded-bd); }
+    .badge-day { background: #f1f5f9; color: #334155; font-weight: 600; }
+    .badge-sunam { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-weight: 700; }
+    .badge-tag { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; font-weight: 700; }
+    .badge-memo { background: #ecfeff; color: #0e7490; font-weight: 700; }
+
+    .card-preview {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.42;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--text-muted);
+    }
+
+    .empty-state p {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .empty-state small {
+      font-size: 12px;
+    }
+
+    /* Map Container */
+    .map-stage {
+      position: relative;
+      flex: 1;
+      height: 100%;
+      min-width: 0;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+      background: #e5ecf4;
+    }
+
+    #map.map-clean .leaflet-tile-pane {
+      filter: saturate(0.28) brightness(1.06) contrast(0.92);
+    }
+
+    /* Map Overlay Controls */
+    .map-top-controls {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      transition: right 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .map-top-controls.shifted {
+      right: calc(var(--detail-w) + 26px);
+    }
+
+    .subway-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 33px;
+      padding: 0 11px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      box-shadow: var(--shadow-sm);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+
+    .subway-toggle-btn:hover {
+      color: var(--text);
+    }
+
+    .subway-toggle-btn.active {
+      background: #0f172a;
+      border-color: #0f172a;
+      color: #ffffff;
+    }
+
+    .map-style-bar {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      border-radius: 10px;
+      padding: 3px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Native Basemap-Integrated Subway Labels (soft muted gray ink matching the map tiles) */
+    .subway-station-wrap {
+      background: transparent !important;
+      border: none !important;
+      pointer-events: none !important;
+    }
+
+    .subway-lbl {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      white-space: nowrap;
+      transform: translate(-6px, -50%);
+      pointer-events: none;
+      user-select: none;
+      opacity: 0.76;
+    }
+
+    .subway-mini-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5px;
+      filter: saturate(0.62);
+    }
+
+    .line-mini {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 12px;
+      height: 12px;
+      padding: 0 2.5px;
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 8px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    .subway-txt {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #5c5e61;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      text-shadow:
+        -1.2px -1.2px 0 rgba(246, 244, 238, 0.88),
+         1.2px -1.2px 0 rgba(246, 244, 238, 0.88),
+        -1.2px  1.2px 0 rgba(246, 244, 238, 0.88),
+         1.2px  1.2px 0 rgba(246, 244, 238, 0.88),
+         0      0     2.5px rgba(246, 244, 238, 0.85);
+    }
+
+    .subway-lbl.compact {
+      opacity: 0.68;
+    }
+
+    .subway-lbl.compact .subway-txt {
+      font-size: 9.5px;
+      color: #66686b;
+    }
+
+    .subway-lbl.compact .line-mini {
+      min-width: 11px;
+      height: 11px;
+      font-size: 7.5px;
+      padding: 0 2px;
+    }
+
+    /* Keep line-badge class for Detail Panel near-subway chips */
+    .line-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 16px;
+      height: 16px;
+      padding: 0 3.5px;
+      border-radius: 999px;
+      color: #ffffff;
+      font-size: 9.5px;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+
+    /* Nearest Subway Chip in Detail & Card */
+    .near-subway-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      margin-top: 6px;
+    }
+
+    .near-subway-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2.5px 7px 2.5px 4px;
+      border-radius: 999px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      font-size: 11.5px;
+      font-weight: 650;
+      color: #1e293b;
+    }
+
+    .near-subway-dist {
+      color: #64748b;
+      font-weight: 500;
+      font-size: 11px;
+    }
+
+    .style-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 650;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+
+    .style-btn:hover {
+      color: var(--text);
+    }
+
+    .style-btn.active {
+      background: var(--text);
+      color: #ffffff;
+    }
+
+    /* Floating Legend */
+    .map-legend {
+      position: absolute;
+      left: 16px;
+      bottom: 20px;
+      z-index: 500;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      border-radius: 12px;
+      padding: 8px 11px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      max-width: calc(100% - 120px);
+      transition: max-width 0.25s ease;
+    }
+
+    .map-legend.shifted {
+      max-width: calc(100% - var(--detail-w) - 92px);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      padding: 2px 3px;
+      border-radius: 6px;
+      transition: background 0.12s, opacity 0.12s;
+    }
+
+    .legend-item:hover {
+      background: rgba(15, 23, 42, 0.05);
+      color: var(--text);
+    }
+
+    .legend-item.dimmed {
+      opacity: 0.38;
+    }
+
+    .legend-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1.5px solid #fff;
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.18);
+      flex-shrink: 0;
+    }
+
+    .legend-dot.leg-sq {
+      border-radius: 3px;
+    }
+
+    /* Map Utility Buttons */
+    .map-tools {
+      position: absolute;
+      right: 14px;
+      bottom: 22px;
+      z-index: 500;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      transition: right 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .map-tools.shifted {
+      right: calc(var(--detail-w) + 26px);
+    }
+
+    .map-tool-group {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-tool-btn {
+      width: 36px;
+      height: 36px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+      transition: background 0.12s, color 0.12s;
+    }
+
+    .map-tool-btn + .map-tool-btn {
+      border-top: 1px solid var(--border);
+    }
+
+    .map-tool-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .map-tool-btn.active {
+      color: var(--c-notice);
+      background: var(--c-notice-bg);
+    }
+
+    /* Custom 4-Tier Marker Pins (Distinct Color + Shape + Size) */
+    .pin-wrapper {
+      background: transparent !important;
+      border: none !important;
+    }
+
+    .pin-dot {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 7px rgba(15, 23, 42, 0.30);
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s;
+      cursor: pointer;
+    }
+
+    .pin-dot:hover {
+      transform: scale(1.24);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.38);
+    }
+
+    .pin-dot.selected {
+      transform: scale(1.36);
+      border-width: 3px;
+      box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.28), 0 5px 16px rgba(15, 23, 42, 0.40);
+    }
+
+    .pin-dot.selected::after {
+      content: "";
+      position: absolute;
+      inset: -7px;
+      border-radius: inherit;
+      border: 2px solid rgba(37, 99, 235, 0.58);
+      animation: pulse-ring 1.6s ease-out infinite;
+    }
+
+    @keyframes pulse-ring {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      100% { transform: scale(1.55); opacity: 0; }
+    }
+
+    /* 1. 농구 명시: Emerald Green, largest circle + basketball icon */
+    .pin-bball {
+      width: 26px;
+      height: 26px;
+      background: var(--c-bball-pin);
+      color: #ffffff;
+      box-shadow: 0 2px 9px rgba(5, 150, 105, 0.42);
+    }
+
+    /* 2. 공고 확인: Royal Blue, medium circle + crisp white dot */
+    .pin-notice {
+      width: 19px;
+      height: 19px;
+      background: var(--c-notice);
+      color: #ffffff;
+    }
+
+    /* 3. 공고 없음·문의: Warm Amber, rounded square + '?' mark */
+    .pin-nonotice {
+      width: 17px;
+      height: 17px;
+      border-radius: 5px;
+      border-width: 2px;
+      background: var(--c-nonotice-pin);
+      color: #ffffff;
+    }
+
+    /* 4. 불가·마감·제외: Muted Cool Gray, small translucent circle + '×' */
+    .pin-excluded {
+      width: 15px;
+      height: 15px;
+      border-width: 2px;
+      background: var(--c-excluded-pin);
+      color: #ffffff;
+      opacity: 0.78;
+    }
+
+    .pin-star-ring {
+      box-shadow: 0 0 0 2.5px #f59e0b, 0 3px 8px rgba(15, 23, 42, 0.34);
+    }
+
+    /* User location dot */
+    .user-loc-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #2563eb;
+      border: 3px solid #ffffff;
+      box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.24), 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Leaflet Tooltip & Popup Override */
+    .leaflet-tooltip.school-tip {
+      background: rgba(15, 23, 42, 0.92);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 650;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25);
+      white-space: nowrap;
+    }
+
+    .leaflet-tooltip-top.school-tip::before {
+      border-top-color: rgba(15, 23, 42, 0.92);
+    }
+
+    .school-tip .tip-sub {
+      font-weight: 500;
+      color: #cbd5e1;
+      margin-left: 5px;
+      font-size: 11px;
+    }
+
+    .leaflet-popup-content-wrapper {
+      border-radius: 13px !important;
+      padding: 0 !important;
+      box-shadow: var(--shadow-md) !important;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    .leaflet-popup-content {
+      margin: 0 !important;
+      min-width: 220px;
+      max-width: 270px;
+      font-family: inherit;
+    }
+
+    .leaflet-popup-tip {
+      box-shadow: none !important;
+    }
+
+    .mini-popup {
+      padding: 11px 13px;
+    }
+
+    .mini-popup-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .mini-popup-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.25;
+    }
+
+    .mini-popup-gu {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .mini-popup-hours {
+      font-size: 12px;
+      color: var(--text-secondary);
+      background: var(--bg);
+      border-radius: 7px;
+      padding: 6px 8px;
+      line-height: 1.4;
+      white-space: pre-line;
+      max-height: 68px;
+      overflow: hidden;
+    }
+
+    .mini-popup-foot {
+      margin-top: 7px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+    }
+
+    .mini-popup-open {
+      border: none;
+      background: none;
+      color: var(--c-bball);
+      font-family: inherit;
+      font-weight: 750;
+      font-size: 12px;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    /* Right Floating Detail Drawer */
+    .detail-panel {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      bottom: 14px;
+      width: var(--detail-w);
+      max-width: calc(100vw - 28px);
+      z-index: 650;
+      background: var(--surface);
+      border-radius: 16px;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: translateX(calc(100% + 28px));
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+    }
+
+    .detail-panel.open {
+      transform: translateX(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .detail-header {
+      padding: 15px 16px 13px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #ffffff 0%, #fafbfc 100%);
+      flex-shrink: 0;
+    }
+
+    .detail-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .detail-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .detail-top-actions {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .detail-icon-btn {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: all 0.14s;
+    }
+
+    .detail-icon-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .detail-icon-btn.starred {
+      color: #f59e0b;
+      border-color: #fde68a;
+      background: #fffbeb;
+    }
+
+    .detail-title {
+      font-size: 19px;
+      font-weight: 850;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .detail-sub {
+      margin-top: 5px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      line-height: 1.4;
+    }
+
+    .addr-copy-btn {
+      border: none;
+      background: var(--surface-subtle);
+      color: var(--text-secondary);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .addr-copy-btn:hover {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+
+    /* Quick Action Row */
+    .quick-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .qa-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 8px 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+
+    .qa-btn:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .qa-btn.qa-primary {
+      background: var(--c-bball-bg);
+      border-color: var(--c-bball-bd);
+      color: var(--c-bball);
+    }
+
+    .qa-btn.qa-primary:hover {
+      background: #ffedd5;
+    }
+
+    .qa-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .qa-naver { background: #03c75a; color: #fff; }
+    .qa-kakao { background: #fee500; color: #191919; }
+    .qa-phone { background: #eff6ff; color: #2563eb; }
+    .qa-doc { background: #ea580c; color: #fff; }
+
+    /* Detail Scrollable Body */
+    .detail-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      overscroll-behavior: contain;
+    }
+
+    .detail-body::-webkit-scrollbar {
+      width: 6px;
+    }
+    .detail-body::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 99px;
+    }
+
+    .alert-banner {
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      white-space: pre-line;
+      font-weight: 600;
+    }
+
+    .alert-warn {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+    }
+
+    .alert-danger {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #991b1b;
+    }
+
+    .alert-bball {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      color: #9a3412;
+    }
+
+    .info-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+    }
+
+    .info-card.hero-card {
+      background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+      border-color: #dbeafe;
+    }
+
+    .info-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-muted);
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .info-label-left {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .info-value {
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.58;
+      white-space: pre-line;
+      word-break: keep-all;
+    }
+
+    .info-divider {
+      height: 1px;
+      background: rgba(15, 23, 42, 0.08);
+      margin: 9px 0;
+    }
+
+    .day-pills {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .day-pill {
+      padding: 1.5px 6px;
+      border-radius: 5px;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #64748b;
+    }
+
+    .day-pill.on {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .day-pill.on-sunam {
+      background: #ea580c;
+      color: #ffffff;
+    }
+
+    .tel-link {
+      color: var(--c-notice);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .tel-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Personal Memo Box */
+    .memo-box {
+      background: #ffffff;
+      border: 1.5px dashed #cbd5e1;
+      border-radius: 11px;
+      padding: 10px 12px;
+    }
+
+    .memo-box textarea {
+      width: 100%;
+      min-height: 54px;
+      border: none;
+      resize: vertical;
+      font-family: inherit;
+      font-size: 12.5px;
+      color: var(--text);
+      line-height: 1.45;
+      outline: none;
+      background: transparent;
+      margin-top: 4px;
+    }
+
+    .memo-box textarea::placeholder {
+      color: #94a3b8;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 2000;
+      background: rgba(15, 23, 42, 0.92);
+      color: #ffffff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Mobile Floating Bar & Drawer */
+    .mobile-bar {
+      display: none;
+    }
+
+    .mobile-list-fab {
+      display: none;
+    }
+
+    .sheet-drag-handle {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .sidebar-toggle {
+        display: none;
+      }
+
+      .sidebar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: auto;
+        width: 100%;
+        min-width: 0;
+        height: 82dvh;
+        border-right: none;
+        border-top: 1px solid var(--border);
+        border-radius: 18px 18px 0 0;
+        box-shadow: 0 -10px 32px rgba(15, 23, 42, 0.18);
+        transform: translateY(105%);
+        margin-left: 0 !important;
+        z-index: 1150;
+      }
+
+      .sidebar.mobile-open {
+        transform: translateY(0);
+      }
+
+      .sheet-drag-handle {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 9px 0 3px;
+        cursor: pointer;
+      }
+
+      .sheet-drag-handle span {
+        width: 38px;
+        height: 4px;
+        border-radius: 99px;
+        background: #cbd5e1;
+      }
+
+      .mobile-bar {
+        display: flex;
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        z-index: 550;
+        flex-direction: column;
+        gap: 7px;
+        pointer-events: none;
+      }
+
+      .mobile-search-row {
+        display: flex;
+        gap: 6px;
+        pointer-events: auto;
+      }
+
+      .mobile-search-wrap {
+        flex: 1;
+        position: relative;
+        display: flex;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(10px);
+        border-radius: 12px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid rgba(15, 23, 42, 0.08);
+      }
+
+      .mobile-search-wrap svg {
+        position: absolute;
+        left: 11px;
+        color: var(--text-muted);
+      }
+
+      .mobile-search-wrap input {
+        width: 100%;
+        height: 42px;
+        border: none;
+        background: transparent;
+        padding: 0 12px 0 34px;
+        font-family: inherit;
+        font-size: 14px;
+        outline: none;
+        color: var(--text);
+      }
+
+      .mobile-chips {
+        display: flex;
+        gap: 5px;
+        overflow-x: auto;
+        padding-bottom: 2px;
+        pointer-events: auto;
+        scrollbar-width: none;
+      }
+      .mobile-chips::-webkit-scrollbar { display: none; }
+
+      .mobile-chips .chip {
+        background: rgba(255, 255, 255, 0.95);
+        box-shadow: var(--shadow-sm);
+        flex-shrink: 0;
+      }
+
+      .mobile-chips .chip.active {
+        background: var(--text);
+        color: #fff;
+      }
+      .mobile-chips .chip.active-orange {
+        background: var(--c-bball);
+        color: #fff;
+      }
+
+      .mobile-list-fab {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        position: fixed;
+        left: 50%;
+        bottom: 22px;
+        transform: translateX(-50%);
+        z-index: 560;
+        height: 42px;
+        padding: 0 18px;
+        border-radius: 999px;
+        border: none;
+        background: var(--text);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 700;
+        box-shadow: var(--shadow-lg);
+        cursor: pointer;
+      }
+
+      .map-top-controls {
+        top: 98px;
+        right: 10px !important;
+        gap: 5px;
+      }
+
+      .subway-toggle-btn {
+        height: 30px;
+        padding: 0 8px;
+        font-size: 11.5px;
+      }
+
+      .map-tools {
+        right: 10px !important;
+        bottom: 76px;
+      }
+
+      .map-legend {
+        display: none;
+      }
+
+      .detail-panel {
+        top: auto;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        max-width: 100%;
+        height: 70dvh;
+        border-radius: 18px 18px 0 0;
+        transform: translateY(105%);
+        z-index: 1200;
+      }
+
+      .detail-panel.open {
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Left Sidebar (Desktop) / Slide-up List Sheet (Mobile) -->
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar-toggle" id="sidebarToggle" title="목록 접기/펼치기" aria-label="목록 접기/펼치기">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+
+      <div class="sheet-drag-handle" id="mobileListClose" title="목록 닫기"><span></span></div>
+
+      <div class="sb-header">
+        <div class="brand-row">
+          <div class="brand">
+            <div class="brand-logo" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M4.2 14.2c3.2-1.8 5.8-4.4 7.6-7.6"></path>
+                <path d="M12.2 17.4c1.8-3.2 4.4-5.8 7.6-7.6"></path>
+                <line x1="2.2" y1="12" x2="21.8" y2="12"></line>
+                <line x1="12" y1="2.2" x2="12" y2="21.8"></line>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <h1>서울 학교 체육관 대관 지도</h1>
+              <div class="brand-meta">
+                <span id="metaSummary">공고정리 · 227개교</span>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions">
+            <button class="icon-pill-btn" id="syncBtn" title="구글 시트 공고정리 탭에서 최신 내용을 불러옵니다">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+              최신화
+            </button>
+            <a class="icon-pill-btn" id="sheetLink" target="_blank" rel="noopener" title="구글 스프레드시트 원본 열기">
+              시트 ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <svg class="search-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" class="search-input" id="searchInput" placeholder="학교명, 자치구, 지하철역, 시간 검색... (/)" autocomplete="off" />
+          <button class="search-clear" id="searchClear" aria-label="검색어 지우기">×</button>
+        </div>
+      </div>
+
+      <div class="filters">
+        <!-- 1. Clear 4-tier Pin Status Toggles -->
+        <div>
+          <div class="filter-section-head">
+            <span class="filter-section-title">핑 구분 (클릭해서 켜기/끄기)</span>
+            <div class="filter-mini-links">
+              <button class="mini-link-btn" id="presetAllBtn">전체</button>
+              <button class="mini-link-btn" id="presetCandBtn" title="농구 명시 + 공고 확인만 보기">후보만</button>
+              <button class="mini-link-btn" id="starOnlyBtn">★ 관심 <span id="starCount">0</span></button>
+            </div>
+          </div>
+          <div class="status-grid" id="statusGrid">
+            <button class="status-toggle" data-st="bball_ok" style="--st-bg:var(--c-bball-bg);--st-bd:var(--c-bball-bd);--st-fg:var(--c-bball);">
+              <span class="status-toggle-left">
+                <span class="status-swatch" style="background:var(--c-bball-pin);">●</span>
+                <span>농구 명시</span>
+              </span>
+              <span class="st-cnt" id="stCnt-bball_ok">0</span>
+            </button>
+            <button class="status-toggle" data-st="has_notice" style="--st-bg:var(--c-notice-bg);--st-bd:var(--c-notice-bd);--st-fg:var(--c-notice);">
+              <span class="status-toggle-left">
+                <span class="status-swatch" style="background:var(--c-notice);"></span>
+                <span>공고 확인</span>
+              </span>
+              <span class="st-cnt" id="stCnt-has_notice">0</span>
+            </button>
+            <button class="status-toggle" data-st="no_notice" style="--st-bg:var(--c-nonotice-bg);--st-bd:var(--c-nonotice-bd);--st-fg:var(--c-nonotice);">
+              <span class="status-toggle-left">
+                <span class="status-swatch sw-square" style="background:var(--c-nonotice-pin);">?</span>
+                <span>공고없음·문의</span>
+              </span>
+              <span class="st-cnt" id="stCnt-no_notice">0</span>
+            </button>
+            <button class="status-toggle" data-st="excluded" style="--st-bg:var(--c-excluded-bg);--st-bd:var(--c-excluded-bd);--st-fg:var(--c-excluded);">
+              <span class="status-toggle-left">
+                <span class="status-swatch" style="background:var(--c-excluded-pin);">×</span>
+                <span>불가·제외</span>
+              </span>
+              <span class="st-cnt" id="stCnt-excluded">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Concrete 5-slot Day & Time Filter -->
+        <div>
+          <div class="filter-section-head">
+            <span class="filter-section-title">요일 · 시간대</span>
+            <button class="slot-mode-btn" id="slotModeBtn" title="클릭하여 OR / AND 조건 전환">하나라도 가능 (OR)</button>
+          </div>
+          <div class="slot-grid" id="slotGrid">
+            <button class="slot-btn" data-slot="weekday">평일</button>
+            <button class="slot-btn" data-slot="satAm">토 오전</button>
+            <button class="slot-btn" data-slot="satPm">토 오후</button>
+            <button class="slot-btn" data-slot="sunAm">일 오전</button>
+            <button class="slot-btn" data-slot="sunPm">일 오후</button>
+          </div>
+        </div>
+
+        <!-- 3. District + School Level + Parking -->
+        <div class="filter-select-row">
+          <select class="select-gu" id="guSelect" aria-label="자치구 선택">
+            <option value="">전체 자치구</option>
+          </select>
+          <div class="level-group" id="levelGroup">
+            <button class="level-btn active" data-level="">전체</button>
+            <button class="level-btn" data-level="초">초</button>
+            <button class="level-btn" data-level="중">중</button>
+            <button class="level-btn" data-level="고">고</button>
+          </div>
+          <button class="park-toggle-btn" id="parkToggleBtn" title="주차 가능 안내 학교만">🚗주차</button>
+        </div>
+      </div>
+
+      <div class="list-toolbar">
+        <span class="list-count">표시 <strong id="visibleCount">0</strong> / <span id="totalCount">0</span>개교</span>
+        <div class="list-toolbar-right">
+          <button class="reset-link" id="resetFiltersBtn">필터 초기화</button>
+          <select class="sort-select" id="sortSelect" aria-label="정렬 기준">
+            <option value="default">시트순</option>
+            <option value="bball">농구명시 우선</option>
+            <option value="name">가나다순</option>
+            <option value="gu">자치구순</option>
+            <option value="dist" id="sortDistOpt" disabled>가까운 순 (내 위치)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="school-list" id="schoolList"></div>
+    </aside>
+
+    <!-- Map Canvas & Floating Overlays -->
+    <main class="map-stage">
+      <div id="map"></div>
+
+      <!-- Mobile Top Floating Search & Quick Filters -->
+      <div class="mobile-bar">
+        <div class="mobile-search-row">
+          <div class="mobile-search-wrap">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="mobileSearchInput" placeholder="학교명, 자치구, 동 검색..." autocomplete="off" />
+          </div>
+        </div>
+        <div class="mobile-chips" id="mobileQuickChips">
+          <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
+          <button class="chip" data-mpreset="bball">🟢 농구 명시</button>
+          <button class="chip" data-mslot="weekday">평일</button>
+          <button class="chip" data-mslot="satAm">토 오전</button>
+          <button class="chip" data-mslot="satPm">토 오후</button>
+          <button class="chip" data-mslot="sunAm">일 오전</button>
+          <button class="chip" data-mslot="sunPm">일 오후</button>
+          <button class="chip" data-mstar="1">★ 관심</button>
+        </div>
+      </div>
+
+      <button class="mobile-list-fab" id="mobileListFab">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+        <span id="mobileFabLabel">목록 보기 (227)</span>
+      </button>
+
+      <!-- Top-Right Map Controls (Subway Toggle + Map Style Switcher) -->
+      <div class="map-top-controls" id="mapTopControls">
+        <button class="subway-toggle-btn active" id="subwayToggleBtn" title="지하철 노선·역 표시 (확대 시 역명 자동 표시)">
+          🚇 지하철
+        </button>
+        <div class="map-style-bar" id="mapStyleBar">
+          <button class="style-btn active" data-tile="hot">기본 지도</button>
+          <button class="style-btn" data-tile="de">상세 지도</button>
+          <button class="style-btn" data-tile="sat">위성</button>
+        </div>
+      </div>
+
+      <!-- Interactive 4-Tier Legend (synced 1:1 with status toggles) -->
+      <div class="map-legend" id="mapLegend">
+        <button class="legend-item" data-status="bball_ok" title="클릭하여 농구 명시 핀 켜기/끄기">
+          <span class="legend-dot" style="background: var(--c-bball-pin);"></span>
+          농구 명시 <span id="leg-bball_ok">0</span>
+        </button>
+        <button class="legend-item" data-status="has_notice" title="클릭하여 공고 확인 핀 켜기/끄기">
+          <span class="legend-dot" style="background: var(--c-notice);"></span>
+          공고 확인 <span id="leg-has_notice">0</span>
+        </button>
+        <button class="legend-item" data-status="no_notice" title="클릭하여 공고없음·문의(시트 주황행) 핀 켜기/끄기">
+          <span class="legend-dot leg-sq" style="background: var(--c-nonotice-pin);"></span>
+          공고없음·문의 <span id="leg-no_notice">0</span>
+        </button>
+        <button class="legend-item" data-status="excluded" title="클릭하여 불가·마감·제외(시트 빨강행) 핀 켜기/끄기">
+          <span class="legend-dot" style="background: var(--c-excluded-pin);"></span>
+          불가·제외 <span id="leg-excluded">0</span>
+        </button>
+      </div>
+
+      <!-- Bottom-Right Map Tools -->
+      <div class="map-tools" id="mapTools">
+        <div class="map-tool-group">
+          <button class="map-tool-btn" id="btnLocate" title="내 위치 찾기">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3"></path><circle cx="12" cy="12" r="8"></circle></svg>
+          </button>
+          <button class="map-tool-btn" id="btnFitVisible" title="표시된 학교에 지도 맞추기">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
+          </button>
+          <button class="map-tool-btn" id="btnResetView" title="서울 전체 보기">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+          </button>
+        </div>
+        <div class="map-tool-group">
+          <button class="map-tool-btn" id="btnZoomIn" title="확대">+</button>
+          <button class="map-tool-btn" id="btnZoomOut" title="축소">−</button>
+        </div>
+      </div>
+
+      <!-- Right Floating Detail Panel (Desktop) / Bottom Sheet (Mobile) -->
+      <section class="detail-panel" id="detailPanel" aria-label="학교 대관 상세 정보">
+        <div class="sheet-drag-handle" id="mobileDetailClose" title="상세 닫기"><span></span></div>
+        <div class="detail-header" id="detailHeader"></div>
+        <div class="detail-body" id="detailBody"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    // Embedded verified dataset from Google Sheet '공고정리'
+    const EMBEDDED_DATA = __EMBEDDED_DATA_JSON__;
+
+    const STATUS_META = {
+      bball_ok:    { label: '농구 명시', color: '#ea580c', badgeClass: 'badge-bball', pinClass: 'pin-bball' },
+      has_notice:  { label: '공고 확인', color: '#2563eb', badgeClass: 'badge-notice', pinClass: 'pin-notice' },
+      no_notice:   { label: '공고 없음(문의)', color: '#64748b', badgeClass: 'badge-nonotice', pinClass: 'pin-nonotice' },
+      closed:      { label: '접수 마감', color: '#d97706', badgeClass: 'badge-closed', pinClass: 'pin-closed' },
+      unavailable: { label: '농구 불가·폐교', color: '#dc2626', badgeClass: 'badge-unavail', pinClass: 'pin-unavail' }
+    };
+
+    const SUBWAY_COLORS = {
+      '1': '#0052A4', '2': '#00A84D', '3': '#EF7C1C', '4': '#00A5DE',
+      '5': '#996CAC', '6': '#CD7C2F', '7': '#747F00', '8': '#E6186C', '9': '#BDB092',
+      '신분당': '#D4003B', '경의': '#77C4A3', '수인': '#F5A200', '공항': '#0090D2',
+      '경춘': '#0C8E72', '우이': '#B7C452', '신림': '#6789CA', '서해': '#81A914',
+      '김포': '#AD8605', 'GTX': '#9A6292'
+    };
+
+    const SUBWAY_SHORT = {
+      '신분당': '신분', '경의': '경의', '수인': '수인', '공항': '공항',
+      '경춘': '경춘', '우이': '우이', '신림': '신림', '서해': '서해',
+      '김포': '김포', 'GTX': 'GTX'
+    };
+
+    const SUBWAY_DATA = EMBEDDED_DATA.subway || { stations: [], tracks: [] };
+
+    const SEOUL_CENTER = [37.558, 126.986];
+    const SEOUL_ZOOM = 12;
+
+    // App State
+    let schools = EMBEDDED_DATA.schools;
+    const sunAmSet = new Set(EMBEDDED_DATA.sunAmList || []);
+    const coordsLookup = new Map();
+    const openMetaLookup = new Map();
+    schools.forEach(s => {
+      const k = normName(s.baseName);
+      if (s.lat != null && s.lng != null) coordsLookup.set(k, { lat: s.lat, lng: s.lng });
+      openMetaLookup.set(k, { address: s.address, gymArea: s.gymArea, nearSubway: s.nearSubway || [] });
+    });
+
+    const state = {
+      query: '',
+      mode: 'all',          // all | playable | bball_ok | with_notice | starred
+      statusOnly: null,     // optional legend filter
+      conds: new Set(),     // weekday | sat | sun | sunAm | parking
+      gu: '',
+      level: '',
+      sort: 'default',
+      selectedId: null,
+      userLoc: null,
+      showSubway: true
+    };
+
+    // LocalStorage persistence (stars + personal memos)
+    const LS_STARS = 'seoul_bball_map_stars_v1';
+    const LS_MEMOS = 'seoul_bball_map_memos_v1';
+    let starredSet = new Set(loadJson(LS_STARS, []));
+    let memoMap = loadJson(LS_MEMOS, {});
+
+    function loadJson(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch { return fallback; }
+    }
+    function saveStars() {
+      try { localStorage.setItem(LS_STARS, JSON.stringify([...starredSet])); } catch {}
+    }
+    function saveMemos() {
+      try { localStorage.setItem(LS_MEMOS, JSON.stringify(memoMap)); } catch {}
+    }
+
+    function normName(s) {
+      return (s || '').replace(/\s*\([^)]*\)\s*/g, '').replace(/\s+/g, '').trim();
+    }
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function distKm(lat1, lng1, lat2, lng2) {
+      const R = 6371;
+      const dLat = (lat2 - lat1) * Math.PI / 180;
+      const dLng = (lng2 - lng1) * Math.PI / 180;
+      const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLng/2)**2;
+      return 2 * R * Math.asin(Math.sqrt(a));
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    async function copyText(text, label) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(`${label} 복사됨: ${text}`);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast(`${label} 복사됨: ${text}`);
+      }
+    }
+
+    // ==================== MAP INIT ====================
+    const map = L.map('map', {
+      center: SEOUL_CENTER,
+      zoom: SEOUL_ZOOM,
+      zoomControl: false,
+      minZoom: 10,
+      maxZoom: 19
+    });
+
+    const tileLayers = {
+      hot: L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {
+        subdomains: 'abc',
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors, Tiles by HOT'
+      }),
+      de: L.tileLayer('https://tile.openstreetmap.de/{z}/{x}/{y}.png', {
+        maxZoom: 18,
+        attribution: '&copy; OpenStreetMap contributors (DE)'
+      }),
+      sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        maxZoom: 19,
+        attribution: '&copy; Esri World Imagery'
+      })
+    };
+
+    let currentTileKey = 'hot';
+    tileLayers.hot.addTo(map);
+
+    const markersLayer = L.layerGroup().addTo(map);
+    const markerById = new Map();
+    let userLocMarker = null;
+
+    // Dedicated panes so subway tracks/stations blend softly into the basemap under school pins
+    map.createPane('subwayTrackPane');
+    map.getPane('subwayTrackPane').style.zIndex = 360;
+    map.getPane('subwayTrackPane').style.pointerEvents = 'none';
+    map.getPane('subwayTrackPane').style.filter = 'saturate(0.58)';
+
+    map.createPane('subwayStationPane');
+    map.getPane('subwayStationPane').style.zIndex = 390;
+    map.getPane('subwayStationPane').style.pointerEvents = 'none';
+
+    const subwayTrackLayer = L.layerGroup().addTo(map);
+    const subwayStationLayer = L.layerGroup().addTo(map);
+    const trackPolylines = [];
+
+    function renderSubwayTracks() {
+      subwayTrackLayer.clearLayers();
+      trackPolylines.length = 0;
+      if (!state.showSubway) return;
+      const z = map.getZoom();
+      const weight = z >= 15 ? 2.5 : z >= 14 ? 2.2 : z >= 13 ? 1.9 : 1.5;
+      const opacity = z >= 14 ? 0.38 : z >= 13 ? 0.32 : 0.22;
+
+      SUBWAY_DATA.tracks.forEach(t => {
+        const col = SUBWAY_COLORS[t.l] || '#64748b';
+        const pl = L.polyline(t.p, {
+          color: col,
+          weight,
+          opacity,
+          lineCap: 'round',
+          lineJoin: 'round',
+          interactive: false,
+          pane: 'subwayTrackPane'
+        });
+        pl.addTo(subwayTrackLayer);
+        trackPolylines.push(pl);
+      });
+    }
+
+    function lineBadgesHtml(lines, maxCount = 4, cls = 'line-badge') {
+      return lines.slice(0, maxCount).map(l => {
+        const col = SUBWAY_COLORS[l] || '#475569';
+        const txt = SUBWAY_SHORT[l] || l;
+        return `<span class="${cls}" style="background:${col};">${esc(txt)}</span>`;
+      }).join('');
+    }
+
+    function renderSubwayStations() {
+      subwayStationLayer.clearLayers();
+      if (!state.showSubway) return;
+      const z = map.getZoom();
+      if (z < 13) return;
+
+      const bounds = map.getBounds().pad(0.15);
+      const compact = (z === 13);
+
+      SUBWAY_DATA.stations.forEach(st => {
+        if (!bounds.contains([st.la, st.ln])) return;
+        if (z === 13 && st.l.length < 2) return;
+
+        const label = st.n === '서울역' ? '서울역' : st.n + (z >= 15 ? '역' : '');
+        const html = `
+          <div class="subway-lbl${compact ? ' compact' : ''}">
+            <span class="subway-mini-badges">${lineBadgesHtml(st.l, z >= 14 ? 3 : 2, 'line-mini')}</span>
+            <span class="subway-txt">${esc(label)}</span>
+          </div>`;
+
+        L.marker([st.la, st.ln], {
+          icon: L.divIcon({
+            className: 'subway-station-wrap',
+            html,
+            iconSize: [0, 0],
+            iconAnchor: [0, 0]
+          }),
+          interactive: false,
+          pane: 'subwayStationPane'
+        }).addTo(subwayStationLayer);
+      });
+    }
+
+    function updateSubwayZoomStyle() {
+      if (!state.showSubway) return;
+      const z = map.getZoom();
+      const weight = z >= 15 ? 2.5 : z >= 14 ? 2.2 : z >= 13 ? 1.9 : 1.5;
+      const opacity = z >= 14 ? 0.38 : z >= 13 ? 0.32 : 0.22;
+      trackPolylines.forEach(pl => pl.setStyle({ weight, opacity }));
+      renderSubwayStations();
+    }
+
+    map.on('zoomend moveend', () => {
+      updateSubwayZoomStyle();
+    });
+
+    function buildPinIcon(school, isSelected) {
+      const m = STATUS_META[school.status] || STATUS_META.has_notice;
+      const isStarred = starredSet.has(school.baseName);
+      const size = school.status === 'bball_ok' ? 24 : school.status === 'no_notice' ? 15 : school.status === 'unavailable' ? 18 : 20;
+      let inner = '';
+      if (school.status === 'bball_ok') {
+        inner = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9"/><path d="M5 14c2.8-1.5 5-3.7 6.5-6.5M12.5 16.5c1.5-2.8 3.7-5 6.5-6.5"/></svg>`;
+      } else if (school.status === 'unavailable') {
+        inner = `<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
+      } else if (school.status === 'closed') {
+        inner = `<span style="font-size:10px;font-weight:900;line-height:1;">!</span>`;
+      } else if (school.status === 'has_notice') {
+        inner = `<span style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.92);display:block;"></span>`;
+      }
+      const cls = `pin-dot ${m.pinClass}${isSelected ? ' selected' : ''}${isStarred ? ' pin-star-ring' : ''}`;
+      return L.divIcon({
+        className: 'pin-wrapper',
+        html: `<div class="${cls}">${inner}</div>`,
+        iconSize: [size, size],
+        iconAnchor: [size / 2, size / 2],
+        popupAnchor: [0, -(size / 2 + 4)]
+      });
+    }
+
+    function buildMiniPopupHtml(s) {
+      const m = STATUS_META[s.status] || STATUS_META.has_notice;
+      const preview = (s.hours || '대관 시간 확인 필요').split('\n').slice(0, 2).join('\n');
+      return `
+        <div class="mini-popup">
+          <div class="mini-popup-head">
+            <span class="badge ${m.badgeClass}">${m.label}</span>
+            ${s.days.sunAm ? '<span class="badge badge-sunam">일 오전</span>' : ''}
+          </div>
+          <div class="mini-popup-title">${esc(s.baseName)}</div>
+          <div class="mini-popup-gu">${esc(s.gu)} ${esc(s.dong)}${s.tag ? ' · ' + esc(s.tag) : ''}</div>
+          <div class="mini-popup-hours">${esc(preview)}</div>
+          <div class="mini-popup-foot">
+            <span style="color:#64748b;">${esc(s.phone || '전화 문의')}</span>
+            <button class="mini-popup-open" onclick="window.__openDetail(${s.id})">상세 정보 보기 →</button>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== FILTERING & SORTING ====================
+    function getFilteredSchools() {
+      const q = state.query.trim().toLowerCase();
+      return schools.filter(s => {
+        if (state.statusOnly && s.status !== state.statusOnly) return false;
+        if (state.mode === 'playable' && (s.status === 'unavailable' || s.status === 'closed')) return false;
+        if (state.mode === 'bball_ok' && !s.bballExplicit) return false;
+        if (state.mode === 'with_notice' && (s.status === 'no_notice' || s.status === 'unavailable')) return false;
+        if (state.mode === 'starred' && !starredSet.has(s.baseName)) return false;
+
+        if (state.conds.has('weekday') && !s.days.weekday) return false;
+        if (state.conds.has('sat') && !s.days.sat) return false;
+        if (state.conds.has('sun') && !s.days.sun) return false;
+        if (state.conds.has('sunAm') && !s.days.sunAm) return false;
+        if (state.conds.has('parking') && s.parkCat !== 'ok') return false;
+
+        if (state.gu && s.gu !== state.gu) return false;
+        if (state.level && s.level !== state.level) return false;
+
+        if (q) {
+          const memo = memoMap[s.baseName] || '';
+          const subwayStr = (s.nearSubway || []).map(st => st.n + '역 ' + st.l.map(l => /^\d+$/.test(l) ? l + '호선' : l).join(' ')).join(' ');
+          const hay = [
+            s.name, s.gu, s.dong, s.address, s.hours, s.period,
+            s.fee, s.elig, s.prio, s.apply, s.contact, s.parking, s.note, memo, subwayStr
+          ].join(' ').toLowerCase();
+          const tokens = q.split(/\s+/).filter(Boolean);
+          if (!tokens.every(t => hay.includes(t))) return false;
+        }
+        return true;
+      });
+    }
+
+    function sortSchools(list) {
+      const arr = [...list];
+      if (state.sort === 'name') {
+        arr.sort((a, b) => a.baseName.localeCompare(b.baseName, 'ko'));
+      } else if (state.sort === 'gu') {
+        arr.sort((a, b) => a.gu.localeCompare(b.gu, 'ko') || a.baseName.localeCompare(b.baseName, 'ko'));
+      } else if (state.sort === 'bball') {
+        const rank = { bball_ok: 0, has_notice: 1, closed: 2, no_notice: 3, unavailable: 4 };
+        arr.sort((a, b) => (rank[a.status] - rank[b.status]) || (a.id - b.id));
+      } else if (state.sort === 'dist' && state.userLoc) {
+        arr.sort((a, b) => {
+          const da = a.lat != null ? distKm(state.userLoc.lat, state.userLoc.lng, a.lat, a.lng) : 9999;
+          const db = b.lat != null ? distKm(state.userLoc.lat, state.userLoc.lng, b.lat, b.lng) : 9999;
+          return da - db;
+        });
+      } else {
+        arr.sort((a, b) => a.id - b.id);
+      }
+      return arr;
+    }
+
+    // ==================== RENDERING ====================
+    function populateDistrictSelect() {
+      const sel = document.getElementById('guSelect');
+      const prev = sel.value;
+      const counts = {};
+      schools.forEach(s => { if (s.gu) counts[s.gu] = (counts[s.gu] || 0) + 1; });
+      const gus = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b, 'ko'));
+      sel.innerHTML = `<option value="">전체 자치구 (${schools.length})</option>` +
+        gus.map(g => `<option value="${esc(g)}">${esc(g)} (${counts[g]})</option>`).join('');
+      sel.value = prev;
+    }
+
+    function updateLegendCounts(filtered) {
+      const counts = { bball_ok: 0, has_notice: 0, no_notice: 0, closed: 0, unavailable: 0 };
+      filtered.forEach(s => { if (counts[s.status] != null) counts[s.status]++; });
+      Object.keys(counts).forEach(k => {
+        const el = document.getElementById(`leg-${k}`);
+        if (el) el.textContent = counts[k];
+      });
+      document.querySelectorAll('#mapLegend .legend-item').forEach(btn => {
+        const st = btn.dataset.status;
+        btn.classList.toggle('dimmed', state.statusOnly && state.statusOnly !== st);
+      });
+    }
+
+    function hasActiveFilters() {
+      return !!(state.query.trim() || state.mode !== 'all' || state.statusOnly || state.conds.size > 0 || state.gu || state.level);
+    }
+
+    function renderAll() {
+      const filtered = sortSchools(getFilteredSchools());
+
+      document.getElementById('visibleCount').textContent = filtered.length;
+      document.getElementById('totalCount').textContent = schools.length;
+      document.getElementById('starCount').textContent = starredSet.size;
+      document.getElementById('mobileFabLabel').textContent = `목록 보기 (${filtered.length})`;
+      document.getElementById('resetFiltersBtn').classList.toggle('visible', hasActiveFilters());
+      document.getElementById('searchClear').classList.toggle('visible', !!state.query);
+      updateLegendCounts(filtered);
+
+      // Render Markers
+      markersLayer.clearLayers();
+      markerById.clear();
+
+      // Draw lower-priority statuses first so bball_ok & has_notice sit on top!
+      const drawOrder = { unavailable: 0, no_notice: 1, closed: 2, has_notice: 3, bball_ok: 4 };
+      const toDraw = [...filtered].sort((a, b) => (drawOrder[a.status] - drawOrder[b.status]));
+
+      toDraw.forEach(s => {
+        if (s.lat == null || s.lng == null) return;
+        const isSel = s.id === state.selectedId;
+        const zOff = isSel ? 1200 : (drawOrder[s.status] || 0) * 100;
+        const marker = L.marker([s.lat, s.lng], {
+          icon: buildPinIcon(s, isSel),
+          zIndexOffset: zOff
+        });
+
+        marker.bindTooltip(
+          `${esc(s.baseName)}<span class="tip-sub">${esc(s.gu)} ${esc(s.dong)}</span>`,
+          { direction: 'top', offset: [0, -10], className: 'school-tip', opacity: 0.96 }
+        );
+        marker.bindPopup(buildMiniPopupHtml(s), { closeButton: false, autoPan: false, offset: [0, -2] });
+
+        marker.on('click', () => {
+          selectSchool(s.id, { pan: true, openPopup: true, fromMap: true });
+        });
+
+        marker.addTo(markersLayer);
+        markerById.set(s.id, marker);
+      });
+
+      // Render Sidebar List
+      const listEl = document.getElementById('schoolList');
+      if (filtered.length === 0) {
+        listEl.innerHTML = `
+          <div class="empty-state">
+            <p>조건에 맞는 학교가 없습니다</p>
+            <small>필터를 조금 완화하거나 검색어를 바꿔보세요.</small>
+          </div>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach(s => {
+        const m = STATUS_META[s.status] || STATUS_META.has_notice;
+        const isStarred = starredSet.has(s.baseName);
+        const hasMemo = !!(memoMap[s.baseName] && memoMap[s.baseName].trim());
+        const distBadge = (state.userLoc && s.lat != null)
+          ? `<span>· ${distKm(state.userLoc.lat, state.userLoc.lng, s.lat, s.lng).toFixed(1)}km</span>`
+          : '';
+        const previewLine = s.status === 'no_notice'
+          ? '장기 모집 공고 없음 · 행정실 전화 문의'
+          : (s.hours || '').replace(/\n/g, ' · ');
+
+        const card = document.createElement('div');
+        card.className = `school-card status-${s.status}${s.id === state.selectedId ? ' active' : ''}`;
+        card.dataset.id = s.id;
+        card.style.setProperty('--card-accent', m.color);
+        card.innerHTML = `
+          <div class="card-top">
+            <div class="card-title-wrap">
+              <div class="card-name">
+                <span>${esc(s.baseName)}</span>
+                ${s.tag ? `<span class="badge badge-tag">${esc(s.tag)}</span>` : ''}
+              </div>
+              <div class="card-loc">
+                <span>${esc(s.gu)} ${esc(s.dong)}</span>
+                <span>· ${esc(s.level)}</span>
+                ${s.gymArea ? `<span>· ${esc(s.gymArea)}</span>` : ''}
+                ${s.nearSubway && s.nearSubway[0] ? `<span>· 🚇${esc(s.nearSubway[0].n)} ${s.nearSubway[0].d >= 1000 ? (s.nearSubway[0].d/1000).toFixed(1)+'km' : s.nearSubway[0].d+'m'}</span>` : ''}
+                ${distBadge}
+              </div>
+            </div>
+            <button class="star-btn${isStarred ? ' starred' : ''}" data-star="${esc(s.baseName)}" title="관심 학교 저장" aria-label="관심 학교 저장">${isStarred ? '★' : '☆'}</button>
+          </div>
+          <div class="badge-row">
+            <span class="badge ${m.badgeClass}">${m.label}</span>
+            ${s.days.weekday ? '<span class="badge badge-day">평일</span>' : ''}
+            ${s.days.sat ? '<span class="badge badge-day">토</span>' : ''}
+            ${s.days.sunAm ? '<span class="badge badge-sunam">일 오전</span>' : (s.days.sun ? '<span class="badge badge-day">일</span>' : '')}
+            ${s.parkCat === 'ok' ? '<span class="badge badge-day">주차</span>' : ''}
+            ${hasMemo ? '<span class="badge badge-memo">메모</span>' : ''}
+          </div>
+          <div class="card-preview">${esc(previewLine)}</div>
+        `;
+
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('.star-btn')) return;
+          selectSchool(s.id, { pan: true, openPopup: true, fromList: true });
+          // On mobile, close list sheet so user sees detail + map
+          if (window.innerWidth <= 900) {
+            document.getElementById('sidebar').classList.remove('mobile-open');
+          }
+        });
+
+        card.querySelector('.star-btn').addEventListener('click', (e) => {
+          e.stopPropagation();
+          toggleStar(s.baseName);
+        });
+
+        frag.appendChild(card);
+      });
+      listEl.innerHTML = '';
+      listEl.appendChild(frag);
+    }
+
+    function toggleStar(baseName) {
+      if (starredSet.has(baseName)) {
+        starredSet.delete(baseName);
+        showToast(`관심 학교 해제: ${baseName}`);
+      } else {
+        starredSet.add(baseName);
+        showToast(`관심 학교 저장: ${baseName}`);
+      }
+      saveStars();
+      renderAll();
+      if (state.selectedId != null) {
+        const cur = schools.find(x => x.id === state.selectedId);
+        if (cur) renderDetailPanel(cur);
+      }
+    }
+
+    // ==================== SELECT SCHOOL & DETAIL PANEL ====================
+    function smartPanTo(lat, lng, zoomIfNeeded) {
+      const currentZoom = map.getZoom();
+      const targetZoom = zoomIfNeeded ? Math.max(currentZoom, 15) : currentZoom;
+      const isDesktop = window.innerWidth > 900;
+
+      if (isDesktop) {
+        // Offset horizontally so the pin lands neatly centered between sidebar and open right detail card
+        const detailOffsetPx = 210; // half of 420px right panel
+        const pt = map.project([lat, lng], targetZoom);
+        const shiftedLatLng = map.unproject(L.point(pt.x + detailOffsetPx, pt.y), targetZoom);
+        map.setView(shiftedLatLng, targetZoom, { animate: true, duration: 0.45 });
+      } else {
+        const pt = map.project([lat, lng], targetZoom);
+        const shiftedLatLng = map.unproject(L.point(pt.x, pt.y + 150), targetZoom);
+        map.setView(shiftedLatLng, targetZoom, { animate: true, duration: 0.45 });
+      }
+    }
+
+    function selectSchool(id, opts = {}) {
+      const school = schools.find(s => s.id === id);
+      if (!school) return;
+
+      const prevId = state.selectedId;
+      state.selectedId = id;
+
+      // Update previous and new marker visuals cleanly without full redraw
+      if (prevId != null && prevId !== id) {
+        const prevS = schools.find(s => s.id === prevId);
+        const prevM = markerById.get(prevId);
+        if (prevS && prevM) {
+          prevM.setIcon(buildPinIcon(prevS, false));
+          prevM.setZIndexOffset(0);
+        }
+      }
+      const mk = markerById.get(id);
+      if (mk) {
+        mk.setIcon(buildPinIcon(school, true));
+        mk.setZIndexOffset(1200);
+        if (opts.openPopup && window.innerWidth > 900) {
+          mk.openPopup();
+        } else {
+          map.closePopup();
+        }
+      }
+
+      // Highlight & scroll list card
+      document.querySelectorAll('.school-card.active').forEach(el => el.classList.remove('active'));
+      const activeCard = document.querySelector(`.school-card[data-id="${id}"]`);
+      if (activeCard) {
+        activeCard.classList.add('active');
+        if (opts.fromMap) {
+          activeCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
+
+      renderDetailPanel(school);
+      openDetailPanel();
+
+      if (opts.pan && school.lat != null && school.lng != null) {
+        smartPanTo(school.lat, school.lng, !!opts.fromList);
+      }
+    }
+
+    window.__openDetail = (id) => {
+      const s = schools.find(x => x.id === id);
+      if (s) {
+        renderDetailPanel(s);
+        openDetailPanel();
+      }
+    };
+
+    function openDetailPanel() {
+      document.getElementById('detailPanel').classList.add('open');
+      document.getElementById('mapTopControls').classList.add('shifted');
+      document.getElementById('mapTools').classList.add('shifted');
+      document.getElementById('mapLegend').classList.add('shifted');
+    }
+
+    function closeDetailPanel() {
+      document.getElementById('detailPanel').classList.remove('open');
+      document.getElementById('mapTopControls').classList.remove('shifted');
+      document.getElementById('mapTools').classList.remove('shifted');
+      document.getElementById('mapLegend').classList.remove('shifted');
+    }
+
+    function linkifyPhone(text) {
+      const escaped = esc(text);
+      return escaped.replace(/(0\d{1,2}-\d{3,4}-\d{4})/g, '<a class="tel-link" href="tel:$1">$1</a>');
+    }
+
+    function renderDetailPanel(s) {
+      const m = STATUS_META[s.status] || STATUS_META.has_notice;
+      const isStarred = starredSet.has(s.baseName);
+      const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent('서울 ' + s.gu + ' ' + s.baseName)}`;
+      const kakaoUrl = (s.lat != null && s.lng != null)
+        ? `https://map.kakao.com/link/map/${encodeURIComponent(s.baseName)},${s.lat},${s.lng}`
+        : `https://map.kakao.com/link/search/${encodeURIComponent('서울 ' + s.baseName)}`;
+
+      const levelLabel = ({ '초': '초등학교', '중': '중학교', '고': '고등학교' })[s.level] || '학교';
+
+      // Header
+      document.getElementById('detailHeader').innerHTML = `
+        <div class="detail-top-bar">
+          <div class="detail-badges">
+            <span class="badge ${m.badgeClass}">${m.label}</span>
+            ${s.is2027 ? '<span class="badge badge-closed">2027학년도</span>' : ''}
+            ${s.days.sunAm ? '<span class="badge badge-sunam">☀️ 일요일 오전</span>' : ''}
+            ${s.tag ? `<span class="badge badge-tag">${esc(s.tag)}</span>` : ''}
+          </div>
+          <div class="detail-top-actions">
+            <button class="detail-icon-btn${isStarred ? ' starred' : ''}" id="detailStarBtn" title="관심 학교 저장">${isStarred ? '★' : '☆'}</button>
+            <button class="detail-icon-btn" id="detailCloseBtn" title="닫기 (Esc)">×</button>
+          </div>
+        </div>
+        <div class="detail-title">${esc(s.baseName)}</div>
+        <div class="detail-sub">
+          <span>${esc(s.gu)} ${esc(s.dong)} · ${levelLabel}</span>
+          ${s.gymArea ? `<span>· 체육관 ${esc(s.gymArea)}</span>` : ''}
+          ${s.address ? `<button class="addr-copy-btn" id="copyAddrBtn" title="도로명 주소 복사">📍 ${esc(s.address)} ❐</button>` : ''}
+        </div>
+        ${(s.nearSubway && s.nearSubway.length) ? `
+          <div class="near-subway-row">
+            ${s.nearSubway.map(st => {
+              const walkMin = Math.max(1, Math.round(st.d / 75));
+              const dTxt = st.d >= 1000 ? `${(st.d/1000).toFixed(1)}km` : `${st.d}m`;
+              return `<span class="near-subway-chip">${lineBadgesHtml(st.l, 3)}<span>${esc(st.n === '서울역' ? '서울역' : st.n + '역')}</span><span class="near-subway-dist">${dTxt} · 도보 약 ${walkMin}분</span></span>`;
+            }).join('')}
+          </div>` : ''}
+        <div class="quick-actions">
+          <a class="qa-btn qa-primary" href="${esc(s.url)}" target="_blank" rel="noopener">
+            <span class="qa-dot qa-doc">📄</span>
+            공고 원문
+          </a>
+          <a class="qa-btn" href="${naverUrl}" target="_blank" rel="noopener">
+            <span class="qa-dot qa-naver">N</span>
+            네이버지도
+          </a>
+          <a class="qa-btn" href="${kakaoUrl}" target="_blank" rel="noopener">
+            <span class="qa-dot qa-kakao">K</span>
+            카카오맵
+          </a>
+          <button class="qa-btn" id="copyPhoneBtn">
+            <span class="qa-dot qa-phone">📞</span>
+            ${s.phone ? '번호 복사' : '문의 확인'}
+          </button>
+        </div>
+      `;
+
+      document.getElementById('detailStarBtn').addEventListener('click', () => toggleStar(s.baseName));
+      document.getElementById('detailCloseBtn').addEventListener('click', closeDetailPanel);
+      const copyAddrBtn = document.getElementById('copyAddrBtn');
+      if (copyAddrBtn) copyAddrBtn.addEventListener('click', () => copyText(s.address, '주소'));
+      document.getElementById('copyPhoneBtn').addEventListener('click', () => {
+        if (s.phone) copyText(s.phone, '전화번호');
+        else showToast('전화번호 정보가 없습니다.');
+      });
+
+      // Extract warning / highlight banner if applicable
+      let alertHtml = '';
+      if (s.status === 'unavailable') {
+        alertHtml = `<div class="alert-banner alert-danger">⛔ ${esc(s.tag || '농구 대관 불가/제외 학교')} — 대관 조건을 꼭 확인하세요.</div>`;
+      } else if (s.status === 'closed') {
+        alertHtml = `<div class="alert-banner alert-warn">⏳ ${esc(s.tag || '접수 마감')} — 현재 공고 기준으로 마감 표기된 학교입니다.</div>`;
+      } else {
+        const keyLines = (s.note || '').split('\n').filter(ln => ln.includes('⚠') || ln.includes('★'));
+        if (keyLines.length > 0) {
+          const isStarAlert = keyLines.some(l => l.includes('★')) && !keyLines.some(l => l.includes('⚠'));
+          alertHtml = `<div class="alert-banner ${isStarAlert ? 'alert-bball' : 'alert-warn'}">${esc(keyLines.join('\n'))}</div>`;
+        }
+      }
+
+      const parkBadge = s.parkCat === 'ok'
+        ? '<span class="badge" style="background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0;">주차 가능/안내</span>'
+        : s.parkCat === 'no'
+          ? '<span class="badge badge-unavail">주차 불가</span>'
+          : '<span class="badge badge-nonotice">문의 필요</span>';
+
+      const memoVal = memoMap[s.baseName] || '';
+
+      document.getElementById('detailBody').innerHTML = `
+        ${alertHtml}
+
+        <div class="info-card hero-card">
+          <div class="info-label">
+            <span class="info-label-left">🕒 대관 시간</span>
+            <div class="day-pills">
+              <span class="day-pill${s.days.weekday ? ' on' : ''}">평일</span>
+              <span class="day-pill${s.days.sat ? ' on' : ''}">토</span>
+              <span class="day-pill${s.days.sun ? ' on' : ''}">일</span>
+              ${s.days.sunAm ? '<span class="day-pill on-sunam">일 오전</span>' : ''}
+            </div>
+          </div>
+          <div class="info-value">${esc(s.hours || '정보 없음')}</div>
+          <div class="info-divider"></div>
+          <div class="info-label"><span class="info-label-left">📅 사용 기간</span></div>
+          <div class="info-value">${esc(s.period || '정보 없음')}</div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-label"><span class="info-label-left">💰 사용료 · 감면</span></div>
+          <div class="info-value">${esc(s.fee || '정보 없음')}</div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-label"><span class="info-label-left">📝 접수 · 서류</span></div>
+          <div class="info-value">${esc(s.apply || '정보 없음')}</div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-label"><span class="info-label-left">🏆 우선순위 · 선정</span></div>
+          <div class="info-value">${esc(s.prio || '정보 없음')}</div>
+          <div class="info-divider"></div>
+          <div class="info-label"><span class="info-label-left">✅ 신청 자격</span></div>
+          <div class="info-value">${esc(s.elig || '정보 없음')}</div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-label">
+            <span class="info-label-left">🚗 주차</span>
+            ${parkBadge}
+          </div>
+          <div class="info-value">${esc(s.parking || '정보 없음')}</div>
+          <div class="info-divider"></div>
+          <div class="info-label"><span class="info-label-left">📞 문의</span></div>
+          <div class="info-value">${linkifyPhone(s.contact || '정보 없음')}</div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-label"><span class="info-label-left">📌 비고</span></div>
+          <div class="info-value">${esc(s.note || '없음')}</div>
+        </div>
+
+        <div class="memo-box">
+          <div class="info-label" style="margin-bottom:0;">
+            <span class="info-label-left">✏️ 내 메모 (브라우저 자동 저장)</span>
+            <span id="memoSavedHint" style="font-size:11px;font-weight:600;color:#16a34a;"></span>
+          </div>
+          <textarea id="schoolMemoInput" placeholder="예: 1/15 행정실 전화 완료, 일요일 오전 대관 가능 여부 확인 필요...">${esc(memoVal)}</textarea>
+        </div>
+      `;
+
+      const memoEl = document.getElementById('schoolMemoInput');
+      const hintEl = document.getElementById('memoSavedHint');
+      let memoDebounce = null;
+      memoEl.addEventListener('input', () => {
+        clearTimeout(memoDebounce);
+        memoDebounce = setTimeout(() => {
+          const val = memoEl.value.trim();
+          if (val) memoMap[s.baseName] = val;
+          else delete memoMap[s.baseName];
+          saveMemos();
+          hintEl.textContent = '저장됨 ✓';
+          setTimeout(() => { if (hintEl) hintEl.textContent = ''; }, 1400);
+          // Refresh card memo badge lightly
+          const card = document.querySelector(`.school-card[data-id="${s.id}"]`);
+          if (card) renderAll();
+        }, 350);
+      });
+
+      document.getElementById('detailBody').scrollTop = 0;
+    }
+
+    // ==================== LIVE GOOGLE SHEET SYNC (JSONP) ====================
+    function parseSheetRowJS(idx, r) {
+      const cells = Array.from({ length: 12 }, (_, i) => (r[i] || '').trim());
+      const [nameRaw, guRaw, hours, period, url, fee, elig, prio, applyInfo, contact, parking, note] = cells;
+      const nameClean = nameRaw.replace(/\s*\n\s*/g, ' ').trim();
+      const baseName = nameClean.replace(/\s*\([^)]*\)\s*/g, '').trim();
+      const tagMatch = nameClean.match(/\(([^)]+)\)/);
+      const nameTag = tagMatch ? tagMatch[1].trim() : '';
+
+      const guParts = guRaw.split('\n').map(x => x.trim()).filter(Boolean);
+      const gu = guParts[0] || '';
+      const dong = guParts[1] || '';
+
+      let level = '기타';
+      if (baseName.endsWith('초등학교')) level = '초';
+      else if (baseName.endsWith('중학교')) level = '중';
+      else if (baseName.endsWith('고등학교')) level = '고';
+
+      const cn = normName(baseName);
+      const coord = coordsLookup.get(cn) || null;
+      const openMeta = openMetaLookup.get(cn) || { address: '', gymArea: '' };
+      const phoneM = contact.match(/0\d{1,2}-\d{3,4}-\d{4}/);
+      const phone = phoneM ? phoneM[0] : '';
+
+      const full = `${nameClean}\n${hours}\n${period}\n${elig}\n${note}`;
+      const fullNf = full.replace(/농구\s*(?:금지|제한)\s*언급\s*없음/g, '');
+
+      const isClosedSchool = nameClean.includes('폐교') || period.includes('폐교');
+      const isNoGym = nameClean.includes('체육관 대관 없음') || period.includes('체육관 대관 없음');
+      const isDeadlineClosed = nameClean.includes('접수마감') || nameTag.includes('마감');
+      const isNoNotice = period.includes('장기 모집 공고 없음') || period.includes('모집 공고 없음') || (hours === '확인 필요' && note.includes('공고 못 찾음'));
+      const is2027 = /(?:^|\n)2027\./.test(period) || note.includes('2027학년도 접수') || note.includes('접수 중');
+
+      const noBballPats = [
+        /배드민턴\s*전용/, /배드민턴·배구만/, /배구·배드민턴만/, /배드민턴만\s*\(농구/,
+        /배드민턴\s*외\s*다른\s*종목\s*사용\s*금지/, /배드민턴\s*외.*금지/,
+        /농구[·,\s/]*배구\s*불가/, /농구\s*불가/, /농구\s*골대\s*없음/,
+        /농구[·,\s/]*배구\s*종목\s*제외/, /농구\s*제외/, /농구\s*금지/,
+        /체육관\s*대관\s*없음/, /2027년\s*폐교/
+      ];
+      const bballBanned = isClosedSchool || isNoGym || noBballPats.some(p => p.test(fullNf));
+
+      const bballExpPats = [
+        /농구단체만/, /농구단체\s*전용/, /농구\s*가능(?!\s*여부)/, /허가종목[:\s]*농구/,
+        /종목에\s*농구\s*명시/, /농구\s*사용\s*명시/, /농구\s*주\d회/,
+        /농구\s*1면/, /농구[:\s]+토/, /농구는\s*토/, /농구는\s*하프코트/,
+        /배드민턴[·,\s]+농구/, /농구[·,\s]+배드민턴/, /농구는\s*림/, /농구는\s*회원/,
+        /농구\s*대관\s*가능/
+      ];
+      const bballExplicit = !bballBanned && bballExpPats.some(p => p.test(fullNf));
+
+      let status = 'has_notice';
+      if (bballBanned) status = 'unavailable';
+      else if (isDeadlineClosed) status = 'closed';
+      else if (isNoNotice) status = 'no_notice';
+      else if (bballExplicit) status = 'bball_ok';
+
+      let weekday = false, sat = false, sun = false;
+      const hLines = hours.split('\n').map(l => l.trim()).filter(Boolean);
+      for (const ln of hLines) {
+        let lnEval = ln;
+        if (/(확인\s*필요|확인\s*안\s*됨|대관\s*없음|불가|미개방|비어\s*있음|없음|제외|휴관)/.test(ln)) {
+          let lnPos = ln.replace(/\([^)]*(?:제외|불가|미개방|없음|휴관)[^)]*\)/g, '');
+          if (/(?:불가|미개방|비어\s*있음|없음|제외|휴관|확인\s*안\s*됨|확인\s*필요)/.test(lnPos)) {
+            lnPos = lnPos.split(/[,/]|(?:\s+-\s+)/).filter(p => !/(?:불가|미개방|비어|없음|제외|휴관|확인\s*안\s*됨|확인\s*필요)/.test(p)).join(' ');
+          }
+          lnEval = lnPos;
+        }
+        if (/평일|월~금|월~목|월~토|월·수|화·목|월요일|화요일|수요일|목요일|금요일|월\s*\d|화\s*\d|수\s*\d|목\s*\d|금\s*\d/.test(lnEval)) weekday = true;
+        if (/토|주말|월~토/.test(lnEval)) sat = true;
+        if (/일요일|주말|토·일|토,일|토\/일|토~일|(?:^|[\s,(·/])일(?:\s|:|~|·|,|\d|요일)/.test(lnEval)) sun = true;
+      }
+
+      let sunAm = sunAmSet.has(cn);
+      if (!sunAm && sun) {
+        for (const ln of hLines) {
+          if (/일요일|주말|토·일|토,일|토\/일|토~일|(?:^|[\s,(·/])일(?:\s|:|~|·|,|\d|요일)/.test(ln) && !/일[·\s]*공휴일.*불가|일요일.*제외|일.*미개방|일.*없음/.test(ln)) {
+            const matches = [...ln.matchAll(/(\d{1,2})\s*(?::\d{2}|시|~)/g)];
+            if (matches.some(x => { const h = parseInt(x[1], 10); return h >= 5 && h <= 11; })) sunAm = true;
+          }
+        }
+      }
+
+      let parkCat = 'unknown';
+      const noPark = ['주차 불가', '주차장 사용 불가', '주차 금지', '차량 출입 금지', '불가', '해당 없음', '차량 이용 금지', '주차장 미개방'];
+      const unkPark = ['안내 없음', '언급 없음', '확인 안 됨', '명시 없음'];
+      const okPark = ['가능', '무료', '유료', '주차장 이용', '허용', '사전 등록', '15면'];
+      if (noPark.some(k => parking.includes(k))) {
+        if (unkPark.some(k => parking.includes(k))) parkCat = 'unknown';
+        else if (parking.includes('정문 주위 주차 금지') && parking.includes('주차장 이용')) parkCat = 'ok';
+        else parkCat = 'no';
+      } else if (okPark.some(k => parking.includes(k))) {
+        parkCat = 'ok';
+      }
+
+      return {
+        id: idx + 1, name: nameClean, baseName, tag: nameTag, gu, dong, level,
+        lat: coord ? coord.lat : null, lng: coord ? coord.lng : null,
+        address: openMeta.address, gymArea: openMeta.gymArea, nearSubway: openMeta.nearSubway || [],
+        hours, period, url, fee, elig, prio, apply: applyInfo, contact, phone, parking, note,
+        status, bballExplicit, bballBanned, is2027,
+        days: { weekday, sat, sun, sunAm }, parkCat
+      };
+    }
+
+    function syncFromGoogleSheet() {
+      const btn = document.getElementById('syncBtn');
+      if (btn.classList.contains('loading')) return;
+      btn.classList.add('loading');
+
+      const cbName = '__gvizCb_' + Date.now();
+      const script = document.createElement('script');
+      let finished = false;
+
+      const cleanup = () => {
+        finished = true;
+        btn.classList.remove('loading');
+        delete window[cbName];
+        script.remove();
+      };
+
+      const timeout = setTimeout(() => {
+        if (!finished) {
+          cleanup();
+          showToast('시트 불러오기 시간 초과 — 내장 데이터 사용 중');
+        }
+      }, 10000);
+
+      window[cbName] = (resp) => {
+        clearTimeout(timeout);
+        try {
+          if (!resp || resp.status !== 'ok' || !resp.table || !resp.table.rows) {
+            throw new Error('Invalid gviz response');
+          }
+          const rawRows = resp.table.rows.map(r => (r.c || []).map(c => (c && c.v != null) ? String(c.v) : ''));
+          // Skip header row if first cell is '학교명'
+          const dataRows = (rawRows[0] && rawRows[0][0] === '학교명') ? rawRows.slice(1) : rawRows;
+          const validRows = dataRows.filter(r => r[0] && r[0].trim());
+          const updated = validRows.map((r, i) => parseSheetRowJS(i, r));
+          const noCoordCount = updated.filter(s => s.lat == null).length;
+
+          schools = updated;
+          populateDistrictSelect();
+          renderAll();
+
+          const now = new Date();
+          const hh = String(now.getHours()).padStart(2, '0');
+          const mm = String(now.getMinutes()).padStart(2, '0');
+          document.getElementById('metaSummary').textContent = `공고정리 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
+
+          if (state.selectedId != null) {
+            const cur = schools.find(s => s.id === state.selectedId);
+            if (cur) renderDetailPanel(cur);
+          }
+
+          showToast(noCoordCount > 0
+            ? `시트 최신화 완료 (${schools.length}개교 · 신규 좌표 미등록 ${noCoordCount}곳)`
+            : `구글 시트 최신화 완료 (${schools.length}개교)`);
+        } catch (err) {
+          console.error(err);
+          showToast('시트 파싱 중 오류가 발생했습니다.');
+        } finally {
+          cleanup();
+        }
+      };
+
+      script.onerror = () => {
+        clearTimeout(timeout);
+        cleanup();
+        showToast('구글 시트에 연결할 수 없습니다 (오프라인 상태)');
+      };
+
+      const { sheetId, gid } = EMBEDDED_DATA.meta;
+      script.src = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?gid=${gid}&tqx=responseHandler:${cbName}&_=${Date.now()}`;
+      document.head.appendChild(script);
+    }
+
+    // ==================== EVENT WIRING ====================
+    function syncChipVisuals() {
+      document.querySelectorAll('#modeChips .chip').forEach(btn => {
+        const m = btn.dataset.mode;
+        btn.classList.remove('active', 'active-orange', 'active-star');
+        if (state.mode === m && !state.statusOnly) {
+          if (m === 'bball_ok') btn.classList.add('active-orange');
+          else if (m === 'starred') btn.classList.add('active-star');
+          else btn.classList.add('active');
+        }
+      });
+
+      document.querySelectorAll('#condChips .chip').forEach(btn => {
+        const c = btn.dataset.cond;
+        btn.classList.toggle('active-blue', state.conds.has(c));
+      });
+
+      document.querySelectorAll('#mobileQuickChips .chip').forEach(btn => {
+        const mm = btn.dataset.mmode;
+        const mc = btn.dataset.mcond;
+        btn.classList.remove('active', 'active-orange');
+        if (mm && state.mode === mm && !state.statusOnly) {
+          btn.classList.add(mm === 'bball_ok' ? 'active-orange' : 'active');
+        }
+        if (mc && state.conds.has(mc)) {
+          btn.classList.add('active-orange');
+        }
+      });
+
+      document.querySelectorAll('#levelGroup .level-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.level === state.level);
+      });
+    }
+
+    function fitToFiltered() {
+      const pts = getFilteredSchools().filter(s => s.lat != null && s.lng != null).map(s => [s.lat, s.lng]);
+      if (pts.length === 0) return;
+      if (pts.length === 1) {
+        map.setView(pts[0], 15, { animate: true });
+      } else {
+        const padRight = document.getElementById('detailPanel').classList.contains('open') && window.innerWidth > 900 ? 440 : 40;
+        map.fitBounds(L.latLngBounds(pts), { paddingTopLeft: [40, 50], paddingBottomRight: [padRight, 60], maxZoom: 15, animate: true });
+      }
+    }
+
+    // Search inputs (desktop + mobile synced)
+    const searchInput = document.getElementById('searchInput');
+    const mobileSearchInput = document.getElementById('mobileSearchInput');
+    const onSearch = (val) => {
+      state.query = val;
+      if (searchInput.value !== val) searchInput.value = val;
+      if (mobileSearchInput.value !== val) mobileSearchInput.value = val;
+      renderAll();
+    };
+    searchInput.addEventListener('input', e => onSearch(e.target.value));
+    mobileSearchInput.addEventListener('input', e => onSearch(e.target.value));
+    document.getElementById('searchClear').addEventListener('click', () => {
+      onSearch('');
+      searchInput.focus();
+    });
+
+    // Mode chips
+    document.getElementById('modeChips').addEventListener('click', e => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      state.mode = btn.dataset.mode;
+      state.statusOnly = null;
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // Condition chips
+    document.getElementById('condChips').addEventListener('click', e => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      const c = btn.dataset.cond;
+      if (state.conds.has(c)) state.conds.delete(c);
+      else state.conds.add(c);
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // Mobile quick chips
+    document.getElementById('mobileQuickChips').addEventListener('click', e => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      if (btn.dataset.mmode) {
+        state.mode = btn.dataset.mmode;
+        state.statusOnly = null;
+      } else if (btn.dataset.mcond) {
+        const c = btn.dataset.mcond;
+        if (state.conds.has(c)) state.conds.delete(c);
+        else state.conds.add(c);
+      }
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // District dropdown
+    document.getElementById('guSelect').addEventListener('change', e => {
+      state.gu = e.target.value;
+      renderAll();
+      if (state.gu) fitToFiltered();
+    });
+
+    // School level segmented buttons
+    document.getElementById('levelGroup').addEventListener('click', e => {
+      const btn = e.target.closest('.level-btn');
+      if (!btn) return;
+      state.level = btn.dataset.level;
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // Sort select
+    document.getElementById('sortSelect').addEventListener('change', e => {
+      state.sort = e.target.value;
+      renderAll();
+    });
+
+    // Reset filters
+    document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+      state.query = '';
+      state.mode = 'all';
+      state.statusOnly = null;
+      state.conds.clear();
+      state.gu = '';
+      state.level = '';
+      searchInput.value = '';
+      mobileSearchInput.value = '';
+      document.getElementById('guSelect').value = '';
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // Interactive Legend Filter
+    document.getElementById('mapLegend').addEventListener('click', e => {
+      const btn = e.target.closest('.legend-item');
+      if (!btn) return;
+      const st = btn.dataset.status;
+      state.statusOnly = (state.statusOnly === st) ? null : st;
+      if (state.statusOnly) state.mode = 'all';
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // Sidebar collapse toggle
+    document.getElementById('sidebarToggle').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.toggle('collapsed');
+      setTimeout(() => map.invalidateSize(), 260);
+    });
+
+    // Mobile sheets
+    document.getElementById('mobileListFab').addEventListener('click', () => {
+      closeDetailPanel();
+      document.getElementById('sidebar').classList.add('mobile-open');
+    });
+    document.getElementById('mobileListClose').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.remove('mobile-open');
+    });
+    document.getElementById('mobileDetailClose').addEventListener('click', closeDetailPanel);
+
+    // Subway overlay toggle
+    document.getElementById('subwayToggleBtn').addEventListener('click', () => {
+      state.showSubway = !state.showSubway;
+      document.getElementById('subwayToggleBtn').classList.toggle('active', state.showSubway);
+      if (state.showSubway) {
+        renderSubwayTracks();
+        renderSubwayStations();
+      } else {
+        subwayTrackLayer.clearLayers();
+        subwayStationLayer.clearLayers();
+      }
+    });
+
+    // Map Style Switcher
+    document.getElementById('mapStyleBar').addEventListener('click', e => {
+      const btn = e.target.closest('.style-btn');
+      if (!btn) return;
+      const key = btn.dataset.tile;
+      if (key === currentTileKey || !tileLayers[key]) return;
+      map.removeLayer(tileLayers[currentTileKey]);
+      tileLayers[key].addTo(map);
+      currentTileKey = key;
+      document.querySelectorAll('#mapStyleBar .style-btn').forEach(b => b.classList.toggle('active', b.dataset.tile === key));
+    });
+
+    // Map utility controls
+    document.getElementById('btnZoomIn').addEventListener('click', () => map.zoomIn());
+    document.getElementById('btnZoomOut').addEventListener('click', () => map.zoomOut());
+    document.getElementById('btnResetView').addEventListener('click', () => map.setView(SEOUL_CENTER, SEOUL_ZOOM, { animate: true }));
+    document.getElementById('btnFitVisible').addEventListener('click', fitToFiltered);
+
+    document.getElementById('btnLocate').addEventListener('click', () => {
+      if (!navigator.geolocation) {
+        showToast('이 브라우저에서는 위치 기능을 지원하지 않습니다.');
+        return;
+      }
+      const btn = document.getElementById('btnLocate');
+      btn.classList.add('active');
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          const { latitude: lat, longitude: lng } = pos.coords;
+          state.userLoc = { lat, lng };
+          if (userLocMarker) map.removeLayer(userLocMarker);
+          userLocMarker = L.marker([lat, lng], {
+            icon: L.divIcon({ className: 'pin-wrapper', html: '<div class="user-loc-dot"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }),
+            zIndexOffset: 2000
+          }).addTo(map).bindTooltip('내 위치', { direction: 'top', className: 'school-tip' });
+
+          document.getElementById('sortDistOpt').disabled = false;
+          map.setView([lat, lng], 14, { animate: true });
+          renderAll();
+          showToast('내 위치 기준으로 거리를 표시합니다.');
+        },
+        () => {
+          btn.classList.remove('active');
+          showToast('위치 권한을 허용해 주세요.');
+        },
+        { enableHighAccuracy: true, timeout: 8000 }
+      );
+    });
+
+    // Sync button & sheet link
+    document.getElementById('syncBtn').addEventListener('click', syncFromGoogleSheet);
+    document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=${EMBEDDED_DATA.meta.gid}#gid=${EMBEDDED_DATA.meta.gid}`;
+    document.getElementById('metaSummary').textContent = `공고정리 · ${schools.length}개교`;
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeDetailPanel();
+        map.closePopup();
+      } else if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        e.preventDefault();
+        searchInput.focus();
+      }
+    });
+
+    // Initial boot
+    populateDistrictSelect();
+    syncChipVisuals();
+    renderAll();
+    renderSubwayTracks();
+    renderSubwayStations();
+  </script>
+</body>
+</html>
