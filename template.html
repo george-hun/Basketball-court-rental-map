@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>서울·안양·과천 학교 체육관 대관 지도</title>
+  <title>서울·과천 학교 체육관 대관 지도</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -576,7 +576,7 @@
 
     .region-tabs {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 4px;
       margin-bottom: 5px;
     }
@@ -2087,9 +2087,9 @@
               </svg>
             </div>
             <div class="brand-text">
-              <h1>서울·안양·과천 체육관 지도</h1>
+              <h1>서울·과천 체육관 대관 지도</h1>
               <div class="brand-meta">
-                <span id="metaSummary">서울 · 안양 · 과천 · 325개교</span>
+                <span id="metaSummary">서울·과천 · 239개교</span>
               </div>
             </div>
           </div>
@@ -2188,7 +2188,6 @@
           <div class="region-tabs" id="regionTabs">
             <button class="region-btn active" data-region="">전체 <span class="rcnt" id="rcnt-all"></span></button>
             <button class="region-btn" data-region="서울">서울 <span class="rcnt" id="rcnt-서울"></span></button>
-            <button class="region-btn" data-region="안양시">안양 <span class="rcnt" id="rcnt-안양시"></span></button>
             <button class="region-btn" data-region="과천시">과천 <span class="rcnt" id="rcnt-과천시"></span></button>
           </div>
           <div class="filter-select-row">
@@ -2238,9 +2237,8 @@
         </div>
         <div class="mobile-chips" id="mobileQuickChips">
           <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
-          <button class="chip" data-mregion="안양시">안양시</button>
-          <button class="chip" data-mregion="과천시">과천시</button>
           <button class="chip" data-mregion="서울">서울</button>
+          <button class="chip" data-mregion="과천시">과천시</button>
           <button class="chip" data-mslot="weekday">평일</button>
           <button class="chip" data-mslot="satAm">토 오전</button>
           <button class="chip" data-mslot="sunAm">일 오전</button>
@@ -2294,7 +2292,7 @@
           <button class="map-tool-btn" id="btnFitVisible" title="표시된 학교에 지도 맞추기">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
           </button>
-          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·안양·과천)">
+          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·과천)">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
           </button>
         </div>
@@ -2352,7 +2350,7 @@
 
     const SUBWAY_DATA = EMBEDDED_DATA.subway || { stations: [], tracks: [] };
 
-    const SEOUL_CENTER = [37.515, 126.975];
+    const SEOUL_CENTER = [37.542, 126.985];
     const SEOUL_ZOOM = 11;
 
     // App State
@@ -2702,7 +2700,7 @@
       const prev = sel.value;
 
       // Update region counts
-      const regCounts = { '서울': 0, '안양시': 0, '과천시': 0 };
+      const regCounts = { '서울': 0, '과천시': 0 };
       schools.forEach(s => { if (regCounts[s.region] != null) regCounts[s.region]++; });
       document.getElementById('rcnt-all').textContent = schools.length;
       Object.keys(regCounts).forEach(r => {
@@ -2711,7 +2709,7 @@
       });
 
       const targetSchools = state.region ? schools.filter(s => s.region === state.region) : schools;
-      const byReg = { '서울': {}, '안양시': {}, '과천시': {} };
+      const byReg = { '서울': {}, '과천시': {} };
       targetSchools.forEach(s => {
         if (s.gu && byReg[s.region]) byReg[s.region][s.gu] = (byReg[s.region][s.gu] || 0) + 1;
       });
@@ -2721,10 +2719,9 @@
         .map(g => `<option value="${esc(g)}">${esc(g)} (${obj[g]})</option>`)
         .join('');
 
-      let html = `<option value="">${state.region ? state.region + ' 전체' : '전체 지역·자치구'} (${targetSchools.length})</option>`;
+      let html = `<option value="">${state.region ? state.region + ' 전체' : '전체 자치구·시'} (${targetSchools.length})</option>`;
       if (!state.region) {
-        const gg = { ...byReg['안양시'], ...byReg['과천시'] };
-        if (Object.keys(gg).length) html += `<optgroup label="경기도 (안양·과천)">${makeOpts(gg)}</optgroup>`;
+        if (Object.keys(byReg['과천시']).length) html += `<optgroup label="경기도">${makeOpts(byReg['과천시'])}</optgroup>`;
         if (Object.keys(byReg['서울']).length) html += `<optgroup label="서울특별시">${makeOpts(byReg['서울'])}</optgroup>`;
       } else {
         html += makeOpts(byReg[state.region] || {});
@@ -3490,7 +3487,7 @@
         const now = new Date();
         const hh = String(now.getHours()).padStart(2, '0');
         const mm = String(now.getMinutes()).padStart(2, '0');
-        document.getElementById('metaSummary').textContent = `서울·안양·과천 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
+        document.getElementById('metaSummary').textContent = `서울·과천 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
 
         if (state.selectedId != null) {
           const cur = schools.find(s => s.id === state.selectedId);
@@ -3499,7 +3496,7 @@
 
         showToast(noCoordCount > 0
           ? `시트 최신화 완료 (${schools.length}개교 · 신규 좌표 미등록 ${noCoordCount}곳)`
-          : `구글 시트 3개 탭 최신화 완료 (${schools.length}개교)`);
+          : `구글 시트 최신화 완료 (${schools.length}개교)`);
       } catch (err) {
         console.error(err);
         showToast('구글 시트에 연결할 수 없습니다 (오프라인 상태)');
@@ -3819,7 +3816,7 @@
     // Sync button & sheet link
     document.getElementById('syncBtn').addEventListener('click', syncFromGoogleSheet);
     document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=685776717#gid=685776717`;
-    document.getElementById('metaSummary').textContent = `서울·안양·과천 · ${schools.length}개교`;
+    document.getElementById('metaSummary').textContent = `서울·과천 · ${schools.length}개교`;
 
     // Keyboard shortcuts
     document.addEventListener('keydown', e => {

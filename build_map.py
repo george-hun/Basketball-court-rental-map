@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-수도권(서울·안양·과천) 학교 체육관 대관 지도 빌더
-(구글 시트 공고정리 + 안양시 + 과천시 -> 단일 self-contained index.html)
+서울·과천 학교 체육관 대관 지도 빌더
+(구글 시트 공고정리 + 과천시 -> 단일 self-contained index.html)
 
 사용법:
-  python3 build_map.py              # 캐시된 좌표 + 최신 구글 시트 3개 탭 데이터로 index.html 재생성
+  python3 build_map.py              # 캐시된 좌표 + 최신 구글 시트 2개 탭 데이터로 index.html 재생성
   python3 build_map.py --offline    # 로컬 data/ 캐시로 index.html 재생성
 """
 import csv
@@ -22,7 +22,6 @@ from datetime import datetime
 SHEET_ID = "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM"
 SHEET_TABS = [
     {"key": "seoul",    "region": "서울",   "name": "공고정리", "gid": "685776717"},
-    {"key": "anyang",   "region": "안양시", "name": "안양시",   "gid": "2060100177"},
     {"key": "gwacheon", "region": "과천시", "name": "과천시",   "gid": "642505990"},
 ]
 GID_SUN_AM = "1013604381"    # 일요일 오전 정리
