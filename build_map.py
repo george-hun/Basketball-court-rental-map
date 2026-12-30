@@ -61,6 +61,15 @@ MANUAL_COORDS = {
     "의왕정음학교": (37.392760, 126.988405),    # 의왕시 벌모루길 74 (특수학교)
 }
 
+# 직접 전화 확인 등으로 시트보다 우선 적용할 상태/메모 오버라이드
+MANUAL_STATUS_OVERRIDES = {
+    "서울양재초등학교": {
+        "status": "excluded",
+        "excludeReason": "4월말까지 공사",
+        "notePrefix": "⚠ 전화 확인(26.12.30): 4월 말까지 공사로 공고 예정 없음",
+    },
+}
+
 MANUAL_ADDRESSES = {
     "서일중학교": "서울특별시 서초구 서운로 204",
     "중동중학교": "서울특별시 강남구 일원로 7",
@@ -559,6 +568,16 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             exclude_reason = "접수 마감"
         elif sheet_color == "#ff0000":
             exclude_reason = "시트 제외(빨강)"
+
+    # Apply manual call-verified status overrides (takes priority over sheet default)
+    ov = MANUAL_STATUS_OVERRIDES.get(cn)
+    if ov:
+        if ov.get("status"):
+            status = ov["status"]
+        if ov.get("excludeReason"):
+            exclude_reason = ov["excludeReason"]
+        if ov.get("notePrefix") and ov["notePrefix"] not in note:
+            note = f"{ov['notePrefix']}\n{note}" if note else ov["notePrefix"]
 
     slots = parse_time_slots(hours, base_name, sun_am_names)
     schedule = parse_schedule_dates(hours, period, apply_info, note, status)
