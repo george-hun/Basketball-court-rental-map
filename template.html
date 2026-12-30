@@ -1080,14 +1080,14 @@
       transform: translate(-6px, -50%);
       pointer-events: none;
       user-select: none;
-      opacity: 0.76;
+      opacity: 0.86;
     }
 
     .subway-mini-badges {
       display: inline-flex;
       align-items: center;
       gap: 1.5px;
-      filter: saturate(0.62);
+      filter: saturate(0.84);
     }
 
     .line-mini {
@@ -2561,11 +2561,11 @@
     const markerById = new Map();
     let userLocMarker = null;
 
-    // Dedicated panes so subway tracks/stations blend softly into the basemap under school pins
+    // Dedicated panes so subway tracks/stations sit cleanly under school pins
     map.createPane('subwayTrackPane');
     map.getPane('subwayTrackPane').style.zIndex = 360;
     map.getPane('subwayTrackPane').style.pointerEvents = 'none';
-    map.getPane('subwayTrackPane').style.filter = 'saturate(0.58)';
+    map.getPane('subwayTrackPane').style.filter = 'saturate(0.90)';
 
     map.createPane('subwayStationPane');
     map.getPane('subwayStationPane').style.zIndex = 390;
@@ -2574,21 +2574,42 @@
     const subwayTrackLayer = L.layerGroup().addTo(map);
     const subwayStationLayer = L.layerGroup().addTo(map);
     const trackPolylines = [];
+    const trackCasings = [];
+
+    function getSubwayTrackMetrics(z) {
+      const weight = z >= 15 ? 4.2 : z >= 14 ? 3.5 : z >= 13 ? 2.9 : 2.3;
+      const opacity = z >= 15 ? 0.74 : z >= 14 ? 0.68 : z >= 13 ? 0.60 : 0.48;
+      return { weight, opacity, casingWeight: weight + 2.2, casingOpacity: z >= 13 ? 0.68 : 0.50 };
+    }
 
     function renderSubwayTracks() {
       subwayTrackLayer.clearLayers();
       trackPolylines.length = 0;
+      trackCasings.length = 0;
       if (!state.showSubway) return;
-      const z = map.getZoom();
-      const weight = z >= 15 ? 2.5 : z >= 14 ? 2.2 : z >= 13 ? 1.9 : 1.5;
-      const opacity = z >= 14 ? 0.38 : z >= 13 ? 0.32 : 0.22;
+      const m = getSubwayTrackMetrics(map.getZoom());
+
+      // Draw subtle white casings first so colored lines stay crisp over roads
+      SUBWAY_DATA.tracks.forEach(t => {
+        const casing = L.polyline(t.p, {
+          color: '#ffffff',
+          weight: m.casingWeight,
+          opacity: m.casingOpacity,
+          lineCap: 'round',
+          lineJoin: 'round',
+          interactive: false,
+          pane: 'subwayTrackPane'
+        });
+        casing.addTo(subwayTrackLayer);
+        trackCasings.push(casing);
+      });
 
       SUBWAY_DATA.tracks.forEach(t => {
         const col = SUBWAY_COLORS[t.l] || '#64748b';
         const pl = L.polyline(t.p, {
           color: col,
-          weight,
-          opacity,
+          weight: m.weight,
+          opacity: m.opacity,
           lineCap: 'round',
           lineJoin: 'round',
           interactive: false,
@@ -2642,10 +2663,9 @@
 
     function updateSubwayZoomStyle() {
       if (!state.showSubway) return;
-      const z = map.getZoom();
-      const weight = z >= 15 ? 2.5 : z >= 14 ? 2.2 : z >= 13 ? 1.9 : 1.5;
-      const opacity = z >= 14 ? 0.38 : z >= 13 ? 0.32 : 0.22;
-      trackPolylines.forEach(pl => pl.setStyle({ weight, opacity }));
+      const m = getSubwayTrackMetrics(map.getZoom());
+      trackCasings.forEach(c => c.setStyle({ weight: m.casingWeight, opacity: m.casingOpacity }));
+      trackPolylines.forEach(pl => pl.setStyle({ weight: m.weight, opacity: m.opacity }));
       renderSubwayStations();
     }
 
