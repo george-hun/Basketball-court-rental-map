@@ -3411,7 +3411,7 @@
       if (status === 'excluded') {
         if (nameTag) excludeReason = nameTag;
         else if (hours.includes('체육관 미개방') || note.includes('체육관 미개방')) excludeReason = '체육관 미개방';
-        else if (hours.includes('체육관 장기 모집 없음') || hours.includes('체육관 개방 시간 없음')) excludeReason = '체육관 대관 없음';
+        else if (hours.includes('체육관 대관 없음') || hours.includes('체육관 장기 모집 없음') || hours.includes('체육관 개방 시간 없음')) excludeReason = '체육관 대관 없음';
         else if (note.includes('장기대여 불가')) excludeReason = '장기대여 불가';
         else if (/농구\s*용도\s*(?:신청|사용)\s*불가/.test(fullNf)) excludeReason = '농구 불가';
         else if (sheetColor === '#ff0000') excludeReason = '시트 제외(빨강)';

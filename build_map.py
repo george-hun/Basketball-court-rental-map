@@ -490,7 +490,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             exclude_reason = name_tag
         elif "체육관 미개방" in hours or "체육관 미개방" in note:
             exclude_reason = "체육관 미개방"
-        elif "체육관 장기 모집 없음" in hours or "체육관 개방 시간 없음" in hours:
+        elif "체육관 대관 없음" in hours or "체육관 장기 모집 없음" in hours or "체육관 개방 시간 없음" in hours:
             exclude_reason = "체육관 대관 없음"
         elif "장기대여 불가" in note:
             exclude_reason = "장기대여 불가"
