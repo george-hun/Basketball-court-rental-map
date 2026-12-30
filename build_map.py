@@ -429,7 +429,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
 
     cn = norm_name(base_name)
     coord = coords_cache.get(cn)
-    oi = open_info.get(base_name, {})
+    oi = open_info.get(base_name, {}) if region == "서울" else {}
     address = oi.get("address") or MANUAL_ADDRESSES.get(base_name, "")
     gym_area = oi.get("area", "")
     sheet_color = sheet_colors.get(f"{region}:{cn}") or sheet_colors.get(cn, "#ffffff")

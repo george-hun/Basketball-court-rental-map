@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30 12:06",
+    "updatedAt": "2026-12-30 12:08",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -17440,8 +17440,8 @@
       "level": "중",
       "lat": 37.390583,
       "lng": 126.989928,
-      "address": "서울특별시 도봉구 도봉로129길 68-2번지",
-      "gymArea": "672㎡",
+      "address": "",
+      "gymArea": "",
       "hours": "토·일 09:00~12:00\n(12:30까지 퇴실)",
       "period": "시범사업 2026.7.25~2027.2.21",
       "url": "https://www.goegu.kr/baekunjung/na/ntt/selectNttInfo.do?mi=3737&bbsId=2441&nttSn=513215",
