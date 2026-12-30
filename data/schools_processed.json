@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30 09:50",
+    "updatedAt": "2026-12-30 12:06",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -14,9 +14,21 @@
         "region": "과천시",
         "name": "과천시",
         "gid": "642505990"
+      },
+      {
+        "key": "gunpo",
+        "region": "군포시",
+        "name": "군포시",
+        "gid": "506684470"
+      },
+      {
+        "key": "uiwang",
+        "region": "의왕시",
+        "name": "의왕시",
+        "gid": "1104939608"
       }
     ],
-    "total": 239
+    "total": 312
   },
   "schools": [
     {
@@ -189,7 +201,7 @@
         "applyMethod": "방문·온라인",
         "bucket": "12",
         "sortKey": 121,
-        "nextHint": "2027학년도 접수 중: 12/30(수) 16시 마감"
+        "nextHint": ""
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -823,7 +835,7 @@
         "applyMethod": "방문 접수만",
         "bucket": "other",
         "sortKey": 591,
-        "nextHint": "2027년 2월 전후 확인 필요"
+        "nextHint": "다음 공고는 2027년 2월 전후 확인 필요"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2406,7 +2418,7 @@
         "applyMethod": "이메일 접수",
         "bucket": "1_late",
         "sortKey": 221,
-        "nextHint": ""
+        "nextHint": "다음 공고 확인 필요"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8007,7 +8019,7 @@
         "applyMethod": "방문 접수만",
         "bucket": "other",
         "sortKey": 509,
-        "nextHint": ""
+        "nextHint": "다음 공고는 2027년 3월 예상"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -8728,7 +8740,7 @@
         "applyMethod": "이메일 접수",
         "bucket": "1_late",
         "sortKey": 228,
-        "nextHint": ""
+        "nextHint": "2027년 1월 말 공고 예상"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -14570,6 +14582,4194 @@
             "4"
           ],
           "d": 490
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "region": "군포시",
+      "name": "군포신기초등학교",
+      "baseName": "군포신기초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "부곡동",
+      "level": "초",
+      "lat": 37.338597,
+      "lng": 126.932901,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~21:00\n토·공휴일 09:00~16:00\n(일 제외)",
+      "period": "2026.9.1~2027.2.28\n(6개월 단위)",
+      "url": "https://gunposingicho.goegu.kr/gunposingicho/na/ntt/selectNttList.do?mi=1715&bbsId=1351",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산\n(1팀 최대 3시간)",
+      "elig": "받은 공고에 별도 자격 제한 문구 없음\n신청서 작성 필수",
+      "prio": "1팀이면 확정\n다수면 추첨\n(기존 사용자 우선 없음)",
+      "apply": "2026.8.18~8.21 (마감)\n인편 또는 팩스",
+      "contact": "031-348-8506",
+      "phone": "031-348-8506",
+      "parking": "불가\n(공고: 교내 주차 금지)",
+      "note": "2027 모집 전\n2027년 2월 초 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.8.18~8.21",
+        "applyMethod": "",
+        "bucket": "other",
+        "sortKey": 666,
+        "nextHint": "2027년 2월 초 확인"
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 1413
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "region": "군포시",
+      "name": "군포화산초등학교",
+      "baseName": "군포화산초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "초",
+      "lat": 37.353143,
+      "lng": 126.934227,
+      "address": "",
+      "gymArea": "",
+      "hours": "월·수·금 17:30~21:30\n(2025 4분기 공고)",
+      "period": "2025.12.1~2026.2.28\n(분기별)",
+      "url": "https://gunpohwasancho.goegu.kr/gunpohwasancho/na/ntt/selectNttList.do?mi=3163&bbsId=2126",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "경기도 거주·소재 개인/단체\n1일 최대 50명\n영업·강습·종교활동 불가",
+      "prio": "신청서 사전 심사\n경합 시 추첨",
+      "apply": "2025.11.17~11.24 (마감)\n방문 접수",
+      "contact": "031-391-3834",
+      "phone": "031-391-3834",
+      "parking": "일 가능",
+      "note": "2027 모집 전\n2026년 새 모집 공고는 게시판에 없음 → 전화 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "25.11.17~11.24",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 758,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 522
+        },
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 863
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "region": "군포시",
+      "name": "능내초등학교",
+      "baseName": "능내초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.354623,
+      "lng": 126.921162,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:00",
+      "period": "2026.9.1~12.23\n(겨울방학 공사)",
+      "url": "https://www.goegu.kr/neungnaecho/na/ntt/selectNttList.do?mi=5033&bbsId=3159",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "군포시민 비영리 생활체육 단체·개인\n영리(전대·강습) 불가",
+      "prio": "경합 시 공개 추첨\n(불참 시 기권)",
+      "apply": "2026.8.7~8.13 (마감)\n방문 또는 팩스\n신청서·회원명단·동의서·서약서",
+      "contact": "031-391-4494",
+      "phone": "031-391-4494",
+      "parking": "평 17~19, 일 17~19",
+      "note": "2027 모집 전\n샤워실 사용 불가\n2027년 2월 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.8.7~8.13",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 655,
+        "nextHint": "2027년 2월 확인"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 652
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "region": "군포시",
+      "name": "도장초등학교",
+      "baseName": "도장초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.348571,
+      "lng": 126.92399,
+      "address": "",
+      "gymArea": "",
+      "hours": "일 12:00~18:00",
+      "period": "2026.3.1~2027.2.28",
+      "url": "https://www.goegu.kr/dojangcho/na/ntt/selectNttList.do?mi=3177&bbsId=2133",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산\n(냉난방 사용 금지, 가산 없음)",
+      "elig": "대표+회원 과반이 군포·의왕 주민\n특정종교·영리 불가",
+      "prio": "중복 시간대 신청 시 전부 취소\n경합 시 공개 추첨",
+      "apply": "2026.1.29~2.5 (마감)\n방문 접수만\n신청서·서약서·회원명부",
+      "contact": "031-391-2253",
+      "phone": "031-391-2253",
+      "parking": "일 가능\n(차량 교내 진입 원칙적 금지)",
+      "note": "2027 모집 전\n체육관 이름: 꿈빛관\n2027년 1월 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.1.29~2.5",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 229,
+        "nextHint": "2027년 1월 확인"
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 187
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "region": "군포시",
+      "name": "둔전초등학교",
+      "baseName": "둔전초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.361304,
+      "lng": 126.924117,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:30~21:30\n토 08:00~12:30\n공휴일 17:00~21:30\n(사용 규칙 기준)",
+      "period": "연중\n(6개월 단위 여부 확인)",
+      "url": "https://www.goegu.kr/dunjeoncho/na/ntt/selectNttList.do?mi=4617&bbsId=2930",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "영리 목적 불가\n(회비로 운영하는 동호회는 가능)",
+      "prio": "경합 시 추첨 또는 선착순",
+      "apply": "접수 기한은 받은 파일에 없음\n(상반기 선정 완료)",
+      "contact": "031-391-4631",
+      "phone": "031-391-4631",
+      "parking": "불가\n(규칙: 주차장 미개방)",
+      "note": "2027 모집 전\n받은 파일은 2026 사용 규칙\n모집 시기 전화 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 825
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "region": "군포시",
+      "name": "산본초등학교",
+      "baseName": "산본초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.368503,
+      "lng": 126.934353,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:30\n공휴일 09:00~17:00\n토·일 미개방",
+      "period": "2026.9.1~2027.2.28",
+      "url": "https://www.goegu.kr/sanboncho/na/ntt/selectNttList.do?mi=6367&bbsId=3910",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "영리 목적 불가\n(세부 자격은 공고에 없음)",
+      "prio": "1팀이면 확정\n다수면 추첨\n(기존 사용자 우선 없음)",
+      "apply": "2026.8.5~8.10 (마감)\n인편 접수",
+      "contact": "031-394-6511",
+      "phone": "031-394-6511",
+      "parking": "평 19~21:30",
+      "note": "2027 모집 전\n혹서기(7~8월) 제한 가능\n2027년 2월 초 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.8.5~8.10",
+        "applyMethod": "",
+        "bucket": "other",
+        "sortKey": 653,
+        "nextHint": "2027년 2월 초 확인"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 909
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "region": "군포시",
+      "name": "송안초등학교",
+      "baseName": "송안초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "도마교동",
+      "level": "초",
+      "lat": 37.317839,
+      "lng": 126.921342,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 18:00~21:30\n일 09:00~21:30\n토 미개방",
+      "period": "2026.9.1~2027.2.28",
+      "url": "https://www.goegu.kr/songancho/na/ntt/selectNttList.do?mi=6751&bbsId=4167",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "영리 목적 불가\n(세부 자격은 공고에 없음)",
+      "prio": "1팀이면 확정\n다수면 추첨\n(기존 사용자 우선 없음)",
+      "apply": "2026.8.4~8.10 (마감)\n인편 또는 이메일",
+      "contact": "031-687-3773",
+      "phone": "031-687-3773",
+      "parking": "평·일 가능\n(공고: 교내 주차 금지, 확인 필요)",
+      "note": "2027 모집 전\n2027년 2월 초 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.8.4~8.10",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 652,
+        "nextHint": "2027년 2월 초 확인"
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "대야미",
+          "l": [
+            "4"
+          ],
+          "d": 1135
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "region": "군포시",
+      "name": "신흥초등학교",
+      "baseName": "신흥초등학교",
+      "tag": "",
+      "excludeReason": "농구 불가",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.356213,
+      "lng": 126.926605,
+      "address": "",
+      "gymArea": "",
+      "hours": "화·목 18:00~21:00",
+      "period": "2026.5.1~11.30",
+      "url": "https://www.goegu.kr/sinheungcho/na/ntt/selectNttList.do?mi=3430&bbsId=2268",
+      "fee": "학교 규정에 따름\n(받은 파일에 금액 없음)",
+      "elig": "특정종교 집회·영리 불가\n※체육활동은 배드민턴·생활댄스로 한정",
+      "prio": "단독 신청이면 확정\n경합 시 공개 추첨",
+      "apply": "2026.4.13~4.20 14:00 (마감)\n방문 접수만",
+      "contact": "031-395-0124",
+      "phone": "031-395-0124",
+      "parking": "평 16:30~21:00\n(차량 교내 진입 원칙적 금지)",
+      "note": "농구 불가 (배드민턴·생활댄스만)",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": true,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.4.13~4.20",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 537,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 513
+        },
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 719
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "region": "군포시",
+      "name": "곡란중학교",
+      "baseName": "곡란중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "중",
+      "lat": 37.37263,
+      "lng": 126.9296,
+      "address": "",
+      "gymArea": "",
+      "hours": "월·수 19:00~22:00\n화·목 19:00~22:00\n(두 묶음 중 선택)",
+      "period": "2026.3.1~2027.2.28",
+      "url": "https://www.goegu.kr/gokranjung/na/ntt/selectNttList.do?mi=6127&bbsId=3811",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "특정종교 집회·영리 불가\n※배구 제외",
+      "prio": "단독 신청이면 확정\n경합 시 공개 추첨",
+      "apply": "2026.1.30~2.5 12:00 (마감)\n방문 접수만",
+      "contact": "031-463-8205",
+      "phone": "031-463-8205",
+      "parking": "불가\n(차량 교내 진입 원칙적 금지)",
+      "note": "2027 모집 전\n2027년 1월 말 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.1.30~2.5",
+        "applyMethod": "방문 접수만",
+        "bucket": "1_late",
+        "sortKey": 230,
+        "nextHint": "2027년 1월 말 확인"
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 1268
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "region": "군포시",
+      "name": "군포중학교",
+      "baseName": "군포중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "중",
+      "lat": 37.357498,
+      "lng": 126.944712,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:00\n(2시간 원칙)\n토·일·공휴일 미개방",
+      "period": "상반기 3~8월\n하반기 9~2월",
+      "url": "https://www.goegu.kr/gunpojung/na/ntt/selectNttList.do?mi=5814&bbsId=3622",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "군포시 체육협회 소속팀\n군포 거주자 20명 이상 팀\n총 20명 이상 일반 단체\n(대표는 군포 거주)",
+      "prio": "① 체육협회 소속팀\n② 관내 팀\n③ 일반 단체\n같은 순위끼리 추첨(ZOOM)",
+      "apply": "상반기 2.6~2.13 / 하반기 8.4~8.10 (마감)\n이메일 제출(PDF 1개)",
+      "contact": "행정실 031-412-3802\n체육부 031-412-3860",
+      "phone": "031-412-3802",
+      "parking": "가능 (축구부 사용)",
+      "note": "2027 모집 전\n체육관 이름: 청운관\n2027년 2월 초 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "2.6~2.13",
+        "applyMethod": "이메일 접수",
+        "bucket": "2",
+        "sortKey": 306,
+        "nextHint": "2027년 2월 초 확인"
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 568
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "region": "군포시",
+      "name": "궁내중학교",
+      "baseName": "궁내중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "중",
+      "lat": 37.363706,
+      "lng": 126.919272,
+      "address": "",
+      "gymArea": "",
+      "hours": "화·수·목 18:30~21:30",
+      "period": "2026.9.1~2027.2.28",
+      "url": "https://www.goegu.kr/gungnaejung/na/ntt/selectNttList.do?mi=5248&bbsId=3287",
+      "fee": "학교 규정에 따름\n(받은 파일에 금액 없음)",
+      "elig": "홈페이지 회원가입 필요\n(공고: 학부모로 가입)\n동호회 가능 여부 전화 확인",
+      "prio": "홈페이지 선착순",
+      "apply": "2026.8.24 10:00부터 선착순\n(마감일 표기 없음)\n홈페이지 신청",
+      "contact": "031-389-8007",
+      "phone": "031-389-8007",
+      "parking": "불가",
+      "note": "2027 모집 전\n빈 시간 여부 전화 확인\n2027년 2월 초 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": "2027년 2월 초 확인"
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1329
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "region": "군포시",
+      "name": "금정중학교",
+      "baseName": "금정중학교",
+      "tag": "",
+      "excludeReason": "접수 마감",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "중",
+      "lat": 37.357023,
+      "lng": 126.93875,
+      "address": "",
+      "gymArea": "",
+      "hours": "평일 19:00~21:00 (요일별)\n일 09:00~18:00\n(09~12·12~15·15~18 시간별)\n토 미개방",
+      "period": "2027.1.1~6.30",
+      "url": "https://www.goegu.kr/geumjeongjung/na/ntt/selectNttList.do?mi=2218&bbsId=1606",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "비영리 목적 (특정종교 집회 불가)\n중복 회원은 회원 불인정\n지역주민 확인 신분증 지참",
+      "prio": "시간대별 1팀이면 확정\n경합 시 공개 추첨\n(불참 시 자동 탈락)",
+      "apply": "2026.12.14~12.18 14:00 (마감)\n방문 접수만\n신청서·서약서·회원명부",
+      "contact": "행정실 031-688-4175",
+      "phone": "031-688-4175",
+      "parking": "교내 진입 원칙적 금지\n(필요 시 최소 차량)",
+      "note": "2027 상반기 접수 마감 (12.18)\n하반기는 2027년 6월 확인 (올해 6.15 게시)",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": true,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "2026.6.15",
+        "applyRange": "26.12.14~12.18",
+        "applyMethod": "방문 접수만",
+        "bucket": "12",
+        "sortKey": 114,
+        "nextHint": "2027 상반기 접수 마감"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 585
+        },
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 958
+        }
+      ]
+    },
+    {
+      "id": 252,
+      "region": "군포시",
+      "name": "당동중학교",
+      "baseName": "당동중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "중",
+      "lat": 37.345254,
+      "lng": 126.937335,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:30\n토·일·공휴일 미개방",
+      "period": "2026.9.1~2027.2.26",
+      "url": "https://www.goegu.kr/dangdongjung/na/ntt/selectNttList.do?mi=6988&bbsId=4298",
+      "fee": "학교 시설 사용 규칙 별표1\n(받은 파일에 금액 없음)",
+      "elig": "경기도 거주·소재 개인/단체\n1일 최대 50명\n영업·강습·종교활동 불가",
+      "prio": "신청서 사전 심사\n경합 시 추첨",
+      "apply": "2026.8.18~8.21 (마감)\n방문 접수",
+      "contact": "031-470-7900",
+      "phone": "031-470-7900",
+      "parking": "가능 (군포도시공사 위탁)",
+      "note": "2027 모집 전\n체육관 이름: 솔향관\n2027년 2월 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.8.18~8.21",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 666,
+        "nextHint": "2027년 2월 확인"
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 1030
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "region": "군포시",
+      "name": "도장중학교",
+      "baseName": "도장중학교",
+      "tag": "",
+      "excludeReason": "농구 불가",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "중",
+      "lat": 37.355157,
+      "lng": 126.926842,
+      "address": "",
+      "gymArea": "",
+      "hours": "화·목 17:30~21:30",
+      "period": "2026.3.1~2027.2.28",
+      "url": "https://www.goegu.kr/dojangjung/na/ntt/selectNttList.do?mi=6289&bbsId=3862",
+      "fee": "학교 규정에 따름\n(받은 파일에 금액 없음)",
+      "elig": "경기도 거주·소재\n20인 이상 개인·단체",
+      "prio": "선착순\n※체육관은 배드민턴만",
+      "apply": "2026.2.23 10:00부터 선착순\n(마감일 표기 없음)\n방문 접수",
+      "contact": "031-5183-2300",
+      "phone": "031-5183-2300",
+      "parking": "불가",
+      "note": "농구 불가 (배드민턴만)",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": true,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "방문 접수만",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 540
+        },
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 607
+        }
+      ]
+    },
+    {
+      "id": 254,
+      "region": "군포시",
+      "name": "산본중학교",
+      "baseName": "산본중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "중",
+      "lat": 37.369216,
+      "lng": 126.927302,
+      "address": "",
+      "gymArea": "",
+      "hours": "일 09:00~12:00\n일 13:00~16:00",
+      "period": "2026.9.1~2027.2.28",
+      "url": "https://www.goegu.kr/sanbonjung/na/ntt/selectNttList.do?mi=4632&bbsId=2937",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "군포시 주소면 생활체육 요금\n홈페이지 일반회원 가입 필수\n종목: 배드민턴·농구",
+      "prio": "홈페이지 게시글 작성순 선착순\n1회만 신청",
+      "apply": "2026.8.13 10:00~8.14 16:00 (마감)\n홈페이지 신청",
+      "contact": "031-393-7703",
+      "phone": "031-393-7703",
+      "parking": "신청에 따라 개방",
+      "note": "2027 모집 전\n2027년 2월 초 확인",
+      "status": "bball_ok",
+      "bballExplicit": true,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.8.13~8.14",
+        "applyMethod": "",
+        "bucket": "other",
+        "sortKey": 661,
+        "nextHint": "2027년 2월 초 확인"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1367
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "region": "군포시",
+      "name": "수리중학교",
+      "baseName": "수리중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "중",
+      "lat": 37.360915,
+      "lng": 126.918433,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~22:00\n토 13:00~18:00\n일·공휴일 09:00~18:00",
+      "period": "2026.7.1~11.30\n(12~2월 공사로 불가)",
+      "url": "https://www.goegu.kr/surijung/na/ntt/selectNttList.do?mi=5705&bbsId=3558",
+      "fee": "받은 공고에 금액 없음",
+      "elig": "우선계약: 재학생 동호회,\n경기 거주·소재 20인 이상\n(회원명부·주민등록초본)",
+      "prio": "우선 대상 먼저\n희망 1팀이면 계약\n다수면 추첨",
+      "apply": "2026.6.22~6.24 16:00 (마감)\n행정실 인편 제출",
+      "contact": "031-390-4204",
+      "phone": "031-390-4204",
+      "parking": "가능",
+      "note": "2027 모집 전\n토 오전 불가\n모집 시기 전화 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.6.22~6.24",
+        "applyMethod": "",
+        "bucket": "other",
+        "sortKey": 608,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1270
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "region": "군포시",
+      "name": "용호중학교",
+      "baseName": "용호중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "중",
+      "lat": 37.342724,
+      "lng": 126.944286,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~22:00\n공휴일 16:00~20:00\n수·토 미개방",
+      "period": "2026.3.1~2027.2.28\n※2026.12.11부터 석면공사로 제외",
+      "url": "https://www.goegu.kr/yonghojung/na/ntt/selectNttList.do?mi=6093&bbsId=3793",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "경합 시 우선순위 적용\n(다음 칸 참고)",
+      "prio": "① 본교 학생 행사\n② 동창회·공공기관\n③ 군포시민 단체\n조율 안 되면 추첨",
+      "apply": "2026.2.9~2.13 16:00 (마감)\n방문 또는 팩스\n신청서·서약서",
+      "contact": "031-398-4361",
+      "phone": "031-398-4361",
+      "parking": "불가",
+      "note": "2027 모집 전\n2026.12.11~2027.2.28 석면공사로 제외\n2027년 2월 확인",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "26.2.9~2.13",
+        "applyMethod": "방문 접수만",
+        "bucket": "2",
+        "sortKey": 309,
+        "nextHint": "2027년 2월 확인"
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 368
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "region": "군포시",
+      "name": "곡란초등학교",
+      "baseName": "곡란초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.373884,
+      "lng": 126.933849,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 18:00~21:00\n토 09:00~21:00\n일 09:00~17:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/gokrancho/na/ntt/selectNttList.do?mi=1496&bbsId=1240",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-395-0107",
+      "phone": "031-395-0107",
+      "parking": "평 18~22, 토·일 가능",
+      "note": "장기대관 공고 확인 안 됨\n2026.5 협약 때 운동장 우선 개방 학교\n체육관 장기대관 여부 전화 확인",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 924
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "region": "군포시",
+      "name": "관모초등학교",
+      "baseName": "관모초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.376009,
+      "lng": 126.93819,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~22:00\n일 09:00~18:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/gwanmocho/na/ntt/selectNttList.do?mi=1537&bbsId=1261",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-397-0235",
+      "phone": "031-397-0235",
+      "parking": "평 19~22, 일 09~18",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 실적·규칙만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 705
+        },
+        {
+          "n": "명학",
+          "l": [
+            "1"
+          ],
+          "d": 882
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "region": "군포시",
+      "name": "군포대야초등학교",
+      "baseName": "군포대야초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "대야미동",
+      "level": "초",
+      "lat": 37.329336,
+      "lng": 126.915247,
+      "address": "",
+      "gymArea": "",
+      "hours": "토 09:00~18:00\n일 09:00~18:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://gunpodaeyacho.goegu.kr/gunpodaeyacho/na/ntt/selectNttList.do?mi=6878&bbsId=4231",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-501-3776",
+      "phone": "031-501-3776",
+      "parking": "불가",
+      "note": "장기대관 공고 확인 안 됨\n체육관 3층",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "대야미",
+          "l": [
+            "4"
+          ],
+          "d": 253
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "region": "군포시",
+      "name": "군포양정초등학교",
+      "baseName": "군포양정초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "초",
+      "lat": 37.359465,
+      "lng": 126.940406,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:00\n일 09:00~15:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/gunpoyangjeongcho/na/ntt/selectNttList.do?mi=1791&bbsId=1390",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-396-5986",
+      "phone": "031-396-5986",
+      "parking": "평 17~19, 일 09~18",
+      "note": "장기대관 공고 확인 안 됨\n2026.2.27 학교시설 개방 안내 게시 → 내용 확인",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 760
+        },
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 987
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "region": "군포시",
+      "name": "군포초등학교",
+      "baseName": "군포초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "초",
+      "lat": 37.347988,
+      "lng": 126.942618,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~21:00\n일 09:00~19:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/gunpocho/na/ntt/selectNttList.do?mi=2695&bbsId=1868",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-398-4239",
+      "phone": "031-398-4239",
+      "parking": "가능",
+      "note": "장기대관 공고 확인 안 됨\n2026.12.2 개방가능 일수 게시, 신청서 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 803
+        },
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 804
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "region": "군포시",
+      "name": "궁내초등학교",
+      "baseName": "궁내초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.364473,
+      "lng": 126.920269,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 18:00~21:30\n일 09:00~21:30\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/gungnaecho/na/ntt/selectNttList.do?mi=4374&bbsId=2789",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-396-0072",
+      "phone": "031-396-0072",
+      "parking": "불가",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 규정 개정만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1303
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "region": "군포시",
+      "name": "금정초등학교",
+      "baseName": "금정초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "초",
+      "lat": 37.36678,
+      "lng": 126.940848,
+      "address": "",
+      "gymArea": "",
+      "hours": "일 15:00~18:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/geumjeongcho/na/ntt/selectNttList.do?mi=5345&bbsId=3353",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-452-0457",
+      "phone": "031-452-0457",
+      "parking": "불가",
+      "note": "장기대관 공고 확인 안 됨\n일요일 오후만 개방",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 597
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "region": "군포시",
+      "name": "당동초등학교",
+      "baseName": "당동초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "초",
+      "lat": 37.345798,
+      "lng": 126.939641,
+      "address": "",
+      "gymArea": "",
+      "hours": "토 09:00~16:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/dangdongcho/na/ntt/selectNttList.do?mi=2158&bbsId=1578",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-399-8051",
+      "phone": "031-399-8051",
+      "parking": "토 09~16",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 규정만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 862
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "region": "군포시",
+      "name": "당정초등학교",
+      "baseName": "당정초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "당정동",
+      "level": "초",
+      "lat": 37.346463,
+      "lng": 126.954791,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 20:00~22:00\n일 09:00~14:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/dangjeongcho/na/ntt/selectNttList.do?mi=2623&bbsId=1825",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-455-5703",
+      "phone": "031-455-5703",
+      "parking": "명절 연휴만 개방",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 실적·규정만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 717
+        },
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 948
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "region": "군포시",
+      "name": "둔대초등학교",
+      "baseName": "둔대초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "둔대동",
+      "level": "초",
+      "lat": 37.326971,
+      "lng": 126.911408,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:00\n토·일 09:00~17:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/dundaecho/na/ntt/selectNttList.do?mi=3516&bbsId=2428",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-438-0009",
+      "phone": "031-438-0009",
+      "parking": "가능",
+      "note": "장기대관 공고 확인 안 됨\n2026.5 협약 때 운동장 우선 개방 학교",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "대야미",
+          "l": [
+            "4"
+          ],
+          "d": 433
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "region": "군포시",
+      "name": "부곡중앙초등학교",
+      "baseName": "부곡중앙초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "부곡동",
+      "level": "초",
+      "lat": 37.322781,
+      "lng": 126.940996,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~18:00\n토 13:00~18:00\n일 08:00~18:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://bgjacho.goegu.kr/bgjacho/na/ntt/selectNttList.do?mi=6937&bbsId=4260",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-462-0651",
+      "phone": "031-462-0651",
+      "parking": "평 17~18, 토 13~18, 일 08~18",
+      "note": "장기대관 공고 확인 안 됨\n2026.3.11 사용료·개방시간 안내(신청서 포함) 게시 → 확인",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 747
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "region": "군포시",
+      "name": "수리초등학교",
+      "baseName": "수리초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.360162,
+      "lng": 126.917986,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~20:00\n토 08:00~10:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/suricho/na/ntt/selectNttList.do?mi=6287&bbsId=3861",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-395-0092",
+      "phone": "031-395-0092",
+      "parking": "불가",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 개방현황·규칙만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1286
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "region": "군포시",
+      "name": "오금초등학교",
+      "baseName": "오금초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.347726,
+      "lng": 126.925896,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~21:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/ogeumcho/na/ntt/selectNttList.do?mi=4074&bbsId=2646",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-394-8222",
+      "phone": "031-394-8222",
+      "parking": "불가",
+      "note": "장기대관 공고 확인 안 됨\n개방현황에 개방실적 없음으로 표기",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 237
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "region": "군포시",
+      "name": "당정중학교",
+      "baseName": "당정중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "당정동",
+      "level": "중",
+      "lat": 37.348427,
+      "lng": 126.958733,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~21:00\n일 10:00~16:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/dangjeongjung/na/ntt/selectNttList.do?mi=3426&bbsId=2265",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-459-7617",
+      "phone": "031-459-7617",
+      "parking": "평 18시 전후, 토·일 가능",
+      "note": "장기대관 공고 확인 안 됨\n민원 게시판이 비어 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 1054
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "region": "군포시",
+      "name": "부곡중앙중학교",
+      "baseName": "부곡중앙중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "부곡동",
+      "level": "중",
+      "lat": 37.323372,
+      "lng": 126.938753,
+      "address": "",
+      "gymArea": "",
+      "hours": "평·토·일 개방 (시간 표기 없음)\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/bugokjungangjung/na/ntt/selectNttList.do?mi=4057&bbsId=2639",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-462-7671",
+      "phone": "031-462-7671",
+      "parking": "평·토·일 가능",
+      "note": "장기대관 공고 확인 안 됨\n2026.10.8 개방시간·사용료 안내 개정 → 확인",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 952
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "region": "군포시",
+      "name": "군포고등학교",
+      "baseName": "군포고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "고",
+      "lat": 37.357828,
+      "lng": 126.939998,
+      "address": "",
+      "gymArea": "",
+      "hours": "토·일 09:00~18:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.gunpo.hs.kr",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-395-8001",
+      "phone": "031-395-8001",
+      "parking": "불가",
+      "note": "장기대관 공고 확인 안 됨\n시설 게시판은 실명인증이 필요해 확인 못 함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 693
+        },
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 904
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "region": "군포시",
+      "name": "군포중앙고등학교",
+      "baseName": "군포중앙고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "부곡동",
+      "level": "고",
+      "lat": 37.323769,
+      "lng": 126.937223,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~19:00\n토·일 09:00~18:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://gpjago.goegu.kr/gpjago/na/ntt/selectNttList.do?mi=2814&bbsId=1930",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-340-6480",
+      "phone": "031-340-6480",
+      "parking": "개방 시간과 동일",
+      "note": "장기대관 공고 확인 안 됨\n기숙사 때문에 평일·일 19시 이후 미개방",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 1093
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "region": "군포시",
+      "name": "산본고등학교",
+      "baseName": "산본고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "고",
+      "lat": 37.370377,
+      "lng": 126.925803,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 18:00~21:00\n토·일 09:00~21:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/sanbongo/na/ntt/selectNttList.do?mi=3715&bbsId=2429",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-390-8331",
+      "phone": "031-390-8331",
+      "parking": "개방 시간과 동일",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 개방현황만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1534
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "region": "군포시",
+      "name": "흥진고등학교",
+      "baseName": "흥진고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "고",
+      "lat": 37.352374,
+      "lng": 126.929203,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 18:00~21:00\n토 09:00~16:00\n일 17:00~21:00\n(개방현황 9.30 기준)",
+      "period": "확인 안 됨",
+      "url": "https://www.goegu.kr/heungjingo/na/ntt/selectNttList.do?mi=3643&bbsId=2384",
+      "fee": "확인 안 됨",
+      "elig": "확인 안 됨",
+      "prio": "확인 안 됨",
+      "apply": "확인 안 됨",
+      "contact": "031-390-4109",
+      "phone": "031-390-4109",
+      "parking": "평 20~07:30, 토·일 가능",
+      "note": "장기대관 공고 확인 안 됨\n게시판에 월별 개방현황만 있음",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 440
+        },
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 631
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "region": "군포시",
+      "name": "군포옥천초등학교",
+      "baseName": "군포옥천초등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "초",
+      "lat": 37.343605,
+      "lng": 126.945017,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://www.goegu.kr/gunpookcheoncho/na/ntt/selectNttList.do?mi=1861&bbsId=1428",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-390-4303",
+      "phone": "031-390-4303",
+      "parking": "불가",
+      "note": "보안·안전사고 우려",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 329
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "region": "군포시",
+      "name": "태을초등학교",
+      "baseName": "태을초등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.371685,
+      "lng": 126.92628,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://taeeulcho.goegu.kr",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-310-9955",
+      "phone": "031-310-9955",
+      "parking": "불가",
+      "note": "관리자 부재",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 1556
+        }
+      ]
+    },
+    {
+      "id": 278,
+      "region": "군포시",
+      "name": "한얼초등학교",
+      "baseName": "한얼초등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "초",
+      "lat": 37.366045,
+      "lng": 126.935557,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://www.goegu.kr/haneolcho/na/ntt/selectNttList.do?mi=5865&bbsId=3652",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-397-8712",
+      "phone": "031-397-8712",
+      "parking": "불가",
+      "note": "교사동 강당 미개방\n게시판은 운동장 공고만",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 959
+        },
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 992
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "region": "군포시",
+      "name": "흥진초등학교",
+      "baseName": "흥진초등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "초",
+      "lat": 37.353887,
+      "lng": 126.928595,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://heungjincho.goegu.kr",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-391-0166",
+      "phone": "031-391-0166",
+      "parking": "가능 (주차 협약교)",
+      "note": "교사동 강당 미개방",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 514
+        },
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 533
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "region": "군포시",
+      "name": "흥진중학교",
+      "baseName": "흥진중학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "금정동",
+      "level": "중",
+      "lat": 37.352838,
+      "lng": 126.928795,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://www.goegu.kr/heungjinjung/na/ntt/selectNttList.do?mi=5126&bbsId=3217",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-390-5142",
+      "phone": "031-390-5142",
+      "parking": "평 07~16",
+      "note": "당직원 부재로 체육관 개방 시간 없음\n게시판은 운동장 공고만",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 450
+        },
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 602
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "region": "군포시",
+      "name": "경기폴리텍고등학교",
+      "baseName": "경기폴리텍고등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "고",
+      "lat": 37.359875,
+      "lng": 126.92394,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://g-polytechgo.goegu.kr",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-390-4514",
+      "phone": "031-390-4514",
+      "parking": "평 17~19, 토·일 09~18",
+      "note": "시설구조상 부적절",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 772
+        }
+      ]
+    },
+    {
+      "id": 282,
+      "region": "군포시",
+      "name": "군포e비즈니스고등학교",
+      "baseName": "군포e비즈니스고등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "고",
+      "lat": 37.362872,
+      "lng": 126.918686,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://gp-ebizgo.goegu.kr",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-390-5322",
+      "phone": "031-390-5322",
+      "parking": "평 17~19, 일 09~19",
+      "note": "시설구조상 부적절",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "산본",
+          "l": [
+            "4"
+          ],
+          "d": 1330
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "region": "군포시",
+      "name": "수리고등학교",
+      "baseName": "수리고등학교",
+      "tag": "",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "산본동",
+      "level": "고",
+      "lat": 37.355109,
+      "lng": 126.920013,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://surigo.goegu.kr",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-397-2818",
+      "phone": "031-397-2818",
+      "parking": "불가",
+      "note": "교사동 강당 미개방",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "수리산",
+          "l": [
+            "4"
+          ],
+          "d": 757
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "region": "군포시",
+      "name": "용호고등학교",
+      "baseName": "용호고등학교",
+      "tag": "",
+      "excludeReason": "체육관 미개방",
+      "sheetColor": "#ff0000",
+      "gu": "군포시",
+      "dong": "당동",
+      "level": "고",
+      "lat": 37.342139,
+      "lng": 126.939247,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 개방 안 함",
+      "period": "-",
+      "url": "https://www.goegu.kr/yonghogo/na/ntt/selectNttList.do?mi=4717&bbsId=2986",
+      "fee": "-",
+      "elig": "-",
+      "prio": "-",
+      "apply": "-",
+      "contact": "031-390-4464",
+      "phone": "031-390-4464",
+      "parking": "불가",
+      "note": "체육관 미개방 (시설구조)\n개방현황에 토·일 09~18 표기가 있으나 게시판은 운동장 공고만",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 813
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "region": "의왕시",
+      "name": "내동초등학교",
+      "baseName": "내동초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "초",
+      "lat": 37.389256,
+      "lng": 126.979886,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 18:00~21:00\n(월~금 주5일 팀만)",
+      "period": "2026.9.1~2027.2.26\n(6개월 단위)",
+      "url": "https://www.goegu.kr/naedongcho/na/ntt/selectNttInfo.do?mi=3778&bbsId=2469&nttSn=517325",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "의왕시 거주 개인·의왕시민 비영리 생활체육 단체\n※일부 요일만 쓰는 팀은 신청 불가",
+      "prio": "경합 시 공개 추첨\n(선착순 아님)",
+      "apply": "이메일 제출(naedonges@korea.kr)\n신청서·회원명단·동의서·서약서\n지난 접수 8.10~14",
+      "contact": "031-422-9703",
+      "phone": "031-422-9703",
+      "parking": "평 17~21\n일 16:40~19:00",
+      "note": "2027 모집 전 (다음 공고 2월 예상)\n주5일 전부 써야 해서 주1~2회 팀은 불가",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "8.10~8.14",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 658,
+        "nextHint": "2027 모집 전 (다음 공고 2월 예상"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 1370
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "region": "의왕시",
+      "name": "백운호수초등학교",
+      "baseName": "백운호수초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "의왕시",
+      "dong": "학의동",
+      "level": "초",
+      "lat": 37.370903,
+      "lng": 127.007306,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 17:00~21:30\n일 09~13, 14~18\n(2026 하반기 추가분은 화요일만)",
+      "period": "2026.10.1~2027.2.28\n(상·하반기 모집)",
+      "url": "https://www.goegu.kr/baekunhosucho/main.do",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산\n(일시납, 계좌이체)",
+      "elig": "주민·각종 단체\n영리(전대·강습) 불가",
+      "prio": "단독 신청이면 확정\n복수면 직접 추첨",
+      "apply": "이메일로 신청서 제출\n참여마당→학교시설물개방민원창구\n지난 추가접수 9.15~22",
+      "contact": "031-340-0402",
+      "phone": "031-340-0402",
+      "parking": "미개방 (시설공사)",
+      "note": "2027 모집 전 (다음 공고 2월 예상)\n공고에 종목 제한 없음",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "9.15~9.22",
+        "applyMethod": "이메일 접수",
+        "bucket": "other",
+        "sortKey": 694,
+        "nextHint": "2027 모집 전 (다음 공고 2월 예상"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 4318
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "region": "의왕시",
+      "name": "갈뫼중학교",
+      "baseName": "갈뫼중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "중",
+      "lat": 37.377468,
+      "lng": 126.974708,
+      "address": "",
+      "gymArea": "",
+      "hours": "주말 시범: 일 14~17만\n(배드민턴 전용)\n평일 개방현황: 19~21:30",
+      "period": "시범사업 2026.7.19~2027.2.21",
+      "url": "https://www.goegu.kr/galmoejung/main.do",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "경기도 거주·소재 개인/단체 (주말 시범)",
+      "prio": "경합 시 추첨",
+      "apply": "평일: 개방신청 게시판 안내 (로그인 필요)\n주말: 군포의왕교육지원청 접수",
+      "contact": "031-400-9014",
+      "phone": "031-400-9014",
+      "parking": "평 19~21:30\n일 09~17",
+      "note": "주말 시범개방은 배드민턴만 가능\n평일 농구 가능 여부는 전화 확인",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": true,
+        "sunAm": false,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "평촌",
+          "l": [
+            "4"
+          ],
+          "d": 2099
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "region": "의왕시",
+      "name": "고천중학교",
+      "baseName": "고천중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "의왕시",
+      "dong": "오전동",
+      "level": "중",
+      "lat": 37.352705,
+      "lng": 126.98263,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 평 18:00~21:00\n토·일 미개방\n(팀당 주1회)",
+      "period": "2026.9.1~2027.2.28\n(6개월 단위)",
+      "url": "https://www.goegu.kr/gocheonjung/na/ntt/selectNttInfo.do?mi=6534&bbsId=4020&nttSn=517404",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "경기도 거주·소재 개인/단체\n초청 팀원 사용 금지",
+      "prio": "시간 중복 시 조율, 안 되면 추첨",
+      "apply": "교육행정실 방문 접수만\n신청서(명단 첨부)\n지난 접수 8.11~18",
+      "contact": "031-458-8626",
+      "phone": "031-458-8626",
+      "parking": "미개방",
+      "note": "2027 모집 전 (다음 공고 1월 말~2월 예상, 2026 상반기는 1.30 공고)\n가장 먼저 확인 추천",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "2026.1.30",
+        "applyRange": "8.11~8.18",
+        "applyMethod": "방문 접수만",
+        "bucket": "other",
+        "sortKey": 659,
+        "nextHint": "2027 모집 전 (다음 공고 1월 말~2월 예상"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 3009
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "region": "의왕시",
+      "name": "백운중학교",
+      "baseName": "백운중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "의왕시",
+      "dong": "포일동",
+      "level": "중",
+      "lat": 37.390583,
+      "lng": 126.989928,
+      "address": "서울특별시 도봉구 도봉로129길 68-2번지",
+      "gymArea": "672㎡",
+      "hours": "토·일 09:00~12:00\n(12:30까지 퇴실)",
+      "period": "시범사업 2026.7.25~2027.2.21",
+      "url": "https://www.goegu.kr/baekunjung/na/ntt/selectNttInfo.do?mi=3737&bbsId=2441&nttSn=513215",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "경기도 거주·소재 개인/단체",
+      "prio": "3지망 신청(최대 2개 허가)\n경합 시 추첨 (기존 사용 무관)",
+      "apply": "군포의왕교육지원청 방문·우편·메일\n지난 접수 6.15~24\n사전설명회 참석 필수",
+      "contact": "031-8040-7505\n교육지원청 031-389-4424",
+      "phone": "031-8040-7505",
+      "parking": "미개방 (무인경비)",
+      "note": "2027 모집 전\n농구 가능 (배구·배드민턴 불가)\n주말 시범사업",
+      "status": "bball_ok",
+      "bballExplicit": true,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": true,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "6.15~6.24",
+        "applyMethod": "방문·온라인",
+        "bucket": "other",
+        "sortKey": 601,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 1656
+        }
+      ]
+    },
+    {
+      "id": 290,
+      "region": "의왕시",
+      "name": "의왕부곡중학교",
+      "baseName": "의왕부곡중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ffffff",
+      "gu": "의왕시",
+      "dong": "월암동",
+      "level": "중",
+      "lat": 37.31453,
+      "lng": 126.956816,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 일 09~18\n1~2월은 오후팀만\n(평·토 미개방)",
+      "period": "분기별\n2027.1.1~2.28",
+      "url": "https://www.goegu.kr/uiwangbugokjung/na/ntt/selectNttInfo.do?mi=5698&bbsId=3554&nttSn=524532",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "의왕시 거주자\n영리 불가",
+      "prio": "선착순\n팀당 대표 1명만 신청",
+      "apply": "홈페이지 회원가입 후 시설물개방신청\n1~2월분 접수 11.20부터",
+      "contact": "031-461-3604",
+      "phone": "031-461-3604",
+      "parking": "일 09~18",
+      "note": "1~2월 일요일 오후는 선착순 접수 중이었음(마감 여부 전화 확인)\n3~5월분 공고 2월 초 예상",
+      "status": "has_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": true,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "11.20~",
+        "applyMethod": "",
+        "bucket": "other",
+        "sortKey": 761,
+        "nextHint": "3~5월분 공고 2월 초 예상"
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 928
+        }
+      ]
+    },
+    {
+      "id": 291,
+      "region": "의왕시",
+      "name": "갈뫼초등학교",
+      "baseName": "갈뫼초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "초",
+      "lat": 37.376711,
+      "lng": 126.972265,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 19~21\n토·일 미개방",
+      "period": "",
+      "url": "https://www.goegu.kr/galmoecho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-426-6704",
+      "phone": "031-426-6704",
+      "parking": "평 17~21\n일 17~20",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "평촌",
+          "l": [
+            "4"
+          ],
+          "d": 2088
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "region": "의왕시",
+      "name": "내손초등학교",
+      "baseName": "내손초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "초",
+      "lat": 37.388515,
+      "lng": 126.981964,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 토·일 09~18\n(체육관 보수·평일 공사)",
+      "period": "",
+      "url": "https://www.goegu.kr/naesoncho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-425-5681",
+      "phone": "031-425-5681",
+      "parking": "미개방",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 1494
+        }
+      ]
+    },
+    {
+      "id": 293,
+      "region": "의왕시",
+      "name": "덕장초등학교",
+      "baseName": "덕장초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "청계동",
+      "level": "초",
+      "lat": 37.392153,
+      "lng": 126.997311,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 17:30~21\n토 08~18\n일 08~17",
+      "period": "",
+      "url": "https://www.goegu.kr/deokjangcho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-422-0092",
+      "phone": "031-422-0092",
+      "parking": "평 17~18\n토·일 07~18",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 2067
+        }
+      ]
+    },
+    {
+      "id": 294,
+      "region": "의왕시",
+      "name": "모락초등학교",
+      "baseName": "모락초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "오전동",
+      "level": "초",
+      "lat": 37.358462,
+      "lng": 126.973111,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 19~21\n토·일 09~19",
+      "period": "",
+      "url": "https://www.goegu.kr/morakcho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-459-9733",
+      "phone": "031-459-9733",
+      "parking": "가능 (일몰까지)",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 2238
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "region": "의왕시",
+      "name": "오전초등학교",
+      "baseName": "오전초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "오전동",
+      "level": "초",
+      "lat": 37.354558,
+      "lng": 126.972409,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 17~22",
+      "period": "",
+      "url": "https://www.goegu.kr/ojeoncho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-459-0373",
+      "phone": "031-459-0373",
+      "parking": "평 18~\n토·일 종일",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 2108
+        }
+      ]
+    },
+    {
+      "id": 296,
+      "region": "의왕시",
+      "name": "왕곡초등학교",
+      "baseName": "왕곡초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "왕곡동",
+      "level": "초",
+      "lat": 37.345347,
+      "lng": 126.980586,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 17~19\n(무인경비)",
+      "period": "",
+      "url": "https://www.goegu.kr/wanggokcho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-459-2156",
+      "phone": "031-459-2156",
+      "parking": "평 17~18",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 2860
+        }
+      ]
+    },
+    {
+      "id": 297,
+      "region": "의왕시",
+      "name": "의왕덕성초등학교",
+      "baseName": "의왕덕성초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "삼동",
+      "level": "초",
+      "lat": 37.321356,
+      "lng": 126.958391,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 18~일몰\n토·일 09~일몰",
+      "period": "",
+      "url": "https://www.goegu.kr/uiwangdeokseongcho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-462-9315",
+      "phone": "031-462-9315",
+      "parking": "명절만 개방",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 919
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "region": "의왕시",
+      "name": "의왕부곡초등학교",
+      "baseName": "의왕부곡초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "삼동",
+      "level": "초",
+      "lat": 37.315923,
+      "lng": 126.950032,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 19~21\n일 09~19",
+      "period": "",
+      "url": "https://www.goegu.kr/uiwangbugokcho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-8084-6990",
+      "phone": "031-8084-6990",
+      "parking": "평 18~21\n일 11:40~19",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 416
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "region": "의왕시",
+      "name": "의왕푸른초등학교",
+      "baseName": "의왕푸른초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "고천동",
+      "level": "초",
+      "lat": 37.346322,
+      "lng": 126.969546,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 18~21\n토·일 09~17",
+      "period": "",
+      "url": "https://www.goegu.kr/uiwangpureuncho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-360-2912",
+      "phone": "031-360-2912",
+      "parking": "평 18~21\n토·일 08~17 (사전 접수)",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 1915
+        }
+      ]
+    },
+    {
+      "id": 300,
+      "region": "의왕시",
+      "name": "포일초등학교",
+      "baseName": "포일초등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "포일동",
+      "level": "초",
+      "lat": 37.399355,
+      "lng": 126.985734,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 19~21:30\n일 09~21:30",
+      "period": "",
+      "url": "https://www.goegu.kr/poilcho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "",
+      "phone": "",
+      "parking": "미개방",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 804
+        }
+      ]
+    },
+    {
+      "id": 301,
+      "region": "의왕시",
+      "name": "덕장중학교",
+      "baseName": "덕장중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "청계동",
+      "level": "중",
+      "lat": 37.392928,
+      "lng": 126.998497,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 일 09~18",
+      "period": "",
+      "url": "https://www.goegu.kr/deokjangjung/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-421-2103",
+      "phone": "031-421-2103",
+      "parking": "일 09~18",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 2119
+        }
+      ]
+    },
+    {
+      "id": 302,
+      "region": "의왕시",
+      "name": "백운호수중학교",
+      "baseName": "백운호수중학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "학의동",
+      "level": "중",
+      "lat": 37.370748,
+      "lng": 127.006371,
+      "address": "경기도 의왕시 백운중앙로 61",
+      "gymArea": "",
+      "hours": "2026.3 개교\n개방 시간 정보 없음",
+      "period": "",
+      "url": "",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "",
+      "phone": "",
+      "parking": "",
+      "note": "2026년 신설교. 홈페이지를 확인하지 못함 (전화 문의 필요)",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 4281
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "region": "의왕시",
+      "name": "내손중·고등학교",
+      "baseName": "내손중·고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "고",
+      "lat": 37.384777,
+      "lng": 126.978411,
+      "address": "경기도 의왕시 내손순환로 51",
+      "gymArea": "",
+      "hours": "개방현황: 평 18~21\n토 07~18\n일 07~18",
+      "period": "",
+      "url": "",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "",
+      "phone": "",
+      "parking": "미개방",
+      "note": "학교 게시판 확인 못함 (전화 문의 필요)",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "평촌",
+          "l": [
+            "4"
+          ],
+          "d": 1661
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "region": "의왕시",
+      "name": "경기외국어고등학교",
+      "baseName": "경기외국어고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "고천동",
+      "level": "고",
+      "lat": 37.347353,
+      "lng": 126.959528,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 제한적 개방\n(학생활동 우선)",
+      "period": "",
+      "url": "",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-361-0500",
+      "phone": "031-361-0500",
+      "parking": "토·일 가능",
+      "note": "학교 게시판 확인 못함 (전화 문의 필요)",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "당정",
+          "l": [
+            "1"
+          ],
+          "d": 1122
+        }
+      ]
+    },
+    {
+      "id": 305,
+      "region": "의왕시",
+      "name": "모락고등학교",
+      "baseName": "모락고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "오전동",
+      "level": "고",
+      "lat": 37.369939,
+      "lng": 126.96687,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 신청 승인 후 개방",
+      "period": "",
+      "url": "https://www.goegu.kr/morakgo/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-428-2200",
+      "phone": "031-428-2200",
+      "parking": "평 17~21\n토·일 09~18",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 2039
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "region": "의왕시",
+      "name": "우성고등학교",
+      "baseName": "우성고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "고천동",
+      "level": "고",
+      "lat": 37.348786,
+      "lng": 126.97986,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 토·일 09~18",
+      "period": "",
+      "url": "https://www.goegu.kr/woosunggo/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-361-9100",
+      "phone": "031-361-9100",
+      "parking": "미개방",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 2811
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "region": "의왕시",
+      "name": "의왕고등학교",
+      "baseName": "의왕고등학교",
+      "tag": "",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "삼동",
+      "level": "고",
+      "lat": 37.322348,
+      "lng": 126.958325,
+      "address": "",
+      "gymArea": "",
+      "hours": "개방현황: 평 17~19\n토·일 08~21",
+      "period": "",
+      "url": "https://www.goegu.kr/uiwanggo/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-462-9773",
+      "phone": "031-462-9773",
+      "parking": "평 17~19\n토·일 종일",
+      "note": "홈페이지에서 모집 공고를 찾지 못함",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": true,
+        "satPm": true,
+        "sunAm": true,
+        "sunPm": true
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "의왕",
+          "l": [
+            "1"
+          ],
+          "d": 946
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "region": "의왕시",
+      "name": "의왕정음학교 (특수)",
+      "baseName": "의왕정음학교",
+      "tag": "특수",
+      "excludeReason": "",
+      "sheetColor": "#ff9900",
+      "gu": "의왕시",
+      "dong": "포일동",
+      "level": "특수",
+      "lat": 37.39276,
+      "lng": 126.988405,
+      "address": "경기도 의왕시 벌모루길 74",
+      "gymArea": "",
+      "hours": "개방현황: 평 17~19\n토·일 개방",
+      "period": "",
+      "url": "",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "",
+      "phone": "",
+      "parking": "평 17~19\n일 가능",
+      "note": "학교 게시판 확인 못함 (전화 문의 필요)",
+      "status": "no_notice",
+      "bballExplicit": false,
+      "bballBanned": false,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 1390
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "region": "의왕시",
+      "name": "백운초등학교",
+      "baseName": "백운초등학교",
+      "tag": "",
+      "excludeReason": "농구 불가",
+      "sheetColor": "#ff0000",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "초",
+      "lat": 37.385867,
+      "lng": 126.974794,
+      "address": "",
+      "gymArea": "",
+      "hours": "평 19:00~21:50",
+      "period": "2026.9.1~2027.2.28",
+      "url": "https://www.goegu.kr/baekwooncho/na/ntt/selectNttInfo.do?mi=2373&bbsId=1687&nttSn=517356",
+      "fee": "체육관 (생활체육)\n2시간까지 20,000원\n2~4시간 30,000원\n4~8시간 40,000원\n냉난방 시 20% 가산",
+      "elig": "의왕시민 비영리 생활체육 단체·개인",
+      "prio": "경합 시 공개 추첨",
+      "apply": "교육행정실 방문 접수",
+      "contact": "031-421-3719",
+      "phone": "031-421-3719",
+      "parking": "학교 내 주차 불가",
+      "note": "※농구·배구 사용허가 불가",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": true,
+      "is2027": false,
+      "slots": {
+        "weekday": true,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "방문 접수만",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "no",
+      "nearSubway": [
+        {
+          "n": "평촌",
+          "l": [
+            "4"
+          ],
+          "d": 1342
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "region": "의왕시",
+      "name": "고천초등학교",
+      "baseName": "고천초등학교",
+      "tag": "",
+      "excludeReason": "체육관 미개방",
+      "sheetColor": "#ff0000",
+      "gu": "의왕시",
+      "dong": "고천동",
+      "level": "초",
+      "lat": 37.348567,
+      "lng": 126.975294,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 미개방\n(하자보수)",
+      "period": "",
+      "url": "https://www.goegu.kr/gocheoncho/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-457-1984",
+      "phone": "031-457-1984",
+      "parking": "미개방",
+      "note": "개방현황상 체육관 미개방",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": true,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "군포",
+          "l": [
+            "1"
+          ],
+          "d": 2421
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "region": "의왕시",
+      "name": "모락중학교",
+      "baseName": "모락중학교",
+      "tag": "",
+      "excludeReason": "체육관 미개방",
+      "sheetColor": "#ff0000",
+      "gu": "의왕시",
+      "dong": "오전동",
+      "level": "중",
+      "lat": 37.368026,
+      "lng": 126.967569,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 미개방",
+      "period": "",
+      "url": "https://www.goegu.kr/morakjung/main.do",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-477-7091",
+      "phone": "031-477-7091",
+      "parking": "가능",
+      "note": "개방현황상 체육관 미개방 (시설구조상)",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": true,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "ok",
+      "nearSubway": [
+        {
+          "n": "금정",
+          "l": [
+            "1",
+            "4"
+          ],
+          "d": 2129
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "region": "의왕시",
+      "name": "백운고등학교",
+      "baseName": "백운고등학교",
+      "tag": "",
+      "excludeReason": "체육관 미개방",
+      "sheetColor": "#ff0000",
+      "gu": "의왕시",
+      "dong": "내손동",
+      "level": "고",
+      "lat": 37.387072,
+      "lng": 126.986354,
+      "address": "",
+      "gymArea": "",
+      "hours": "체육관 미개방",
+      "period": "",
+      "url": "",
+      "fee": "",
+      "elig": "",
+      "prio": "",
+      "apply": "",
+      "contact": "031-423-2333",
+      "phone": "031-423-2333",
+      "parking": "미개방",
+      "note": "개방현황상 체육관 미개방",
+      "status": "excluded",
+      "bballExplicit": false,
+      "bballBanned": true,
+      "is2027": false,
+      "slots": {
+        "weekday": false,
+        "satAm": false,
+        "satPm": false,
+        "sunAm": false,
+        "sunPm": false
+      },
+      "schedule": {
+        "postDate": "",
+        "applyRange": "",
+        "applyMethod": "",
+        "bucket": "none",
+        "sortKey": 9999,
+        "nextHint": ""
+      },
+      "parkCat": "unknown",
+      "nearSubway": [
+        {
+          "n": "인덕원",
+          "l": [
+            "4"
+          ],
+          "d": 1791
         }
       ]
     }
