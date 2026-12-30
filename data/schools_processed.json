@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30 12:12",
+    "updatedAt": "2026-12-30 12:24",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -63,6 +63,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -131,6 +132,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -198,6 +200,7 @@
       "is2027": true,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": false,
@@ -265,6 +268,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -333,6 +337,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -400,6 +405,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -468,6 +474,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -536,6 +543,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -603,6 +611,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -670,6 +679,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -738,6 +748,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -805,6 +816,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -872,6 +884,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -932,6 +945,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -999,6 +1013,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": false,
@@ -1066,6 +1081,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1128,6 +1144,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -1188,6 +1205,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -1249,6 +1267,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -1316,6 +1335,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -1376,6 +1396,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -1444,6 +1465,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -1504,6 +1526,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1571,6 +1594,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1638,6 +1662,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1705,6 +1730,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1773,6 +1799,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1840,6 +1867,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1908,6 +1936,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -1976,6 +2005,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2043,6 +2073,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -2110,6 +2141,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -2177,6 +2209,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -2244,6 +2277,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -2305,6 +2339,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2365,6 +2400,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2432,6 +2468,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2499,6 +2536,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2559,6 +2597,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -2619,6 +2658,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -2679,6 +2719,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -2739,6 +2780,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2799,6 +2841,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -2859,6 +2902,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2919,6 +2963,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -2979,6 +3024,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3039,6 +3085,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3105,7 +3152,8 @@
       "bballBanned": false,
       "is2027": false,
       "slots": {
-        "weekday": false,
+        "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3173,6 +3221,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3241,6 +3290,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3309,6 +3359,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -3377,6 +3428,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -3445,6 +3497,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -3512,7 +3565,8 @@
       "bballBanned": false,
       "is2027": false,
       "slots": {
-        "weekday": false,
+        "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -3574,6 +3628,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -3641,6 +3696,7 @@
       "is2027": true,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -3709,6 +3765,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -3777,6 +3834,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3844,6 +3902,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -3911,6 +3970,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -3978,6 +4038,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4038,6 +4099,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4106,6 +4168,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4173,6 +4236,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4240,6 +4304,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4300,6 +4365,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4367,6 +4433,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4434,6 +4501,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4501,6 +4569,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4570,6 +4639,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4637,6 +4707,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -4703,7 +4774,8 @@
       "bballBanned": false,
       "is2027": false,
       "slots": {
-        "weekday": false,
+        "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4772,6 +4844,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -4840,6 +4913,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4908,6 +4982,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -4975,6 +5050,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5035,6 +5111,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5103,6 +5180,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5171,6 +5249,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -5238,6 +5317,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -5304,7 +5384,8 @@
       "bballBanned": false,
       "is2027": false,
       "slots": {
-        "weekday": false,
+        "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -5365,6 +5446,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -5425,6 +5507,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -5492,6 +5575,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -5552,6 +5636,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5612,6 +5697,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5673,6 +5759,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5740,6 +5827,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5800,6 +5888,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5861,6 +5950,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5921,6 +6011,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -5987,7 +6078,8 @@
       "bballBanned": false,
       "is2027": false,
       "slots": {
-        "weekday": false,
+        "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -6048,6 +6140,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -6115,6 +6208,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6184,6 +6278,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6252,6 +6347,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6320,6 +6416,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6387,6 +6484,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6447,6 +6545,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6507,6 +6606,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -6574,6 +6674,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -6634,6 +6735,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -6701,6 +6803,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -6768,6 +6871,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -6835,6 +6939,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6895,6 +7000,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -6955,6 +7061,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7022,6 +7129,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7090,6 +7198,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7157,6 +7266,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -7224,6 +7334,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -7285,6 +7396,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -7346,6 +7458,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7415,6 +7528,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -7482,6 +7596,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -7549,6 +7664,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -7616,6 +7732,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -7683,6 +7800,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7750,6 +7868,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7817,6 +7936,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7877,6 +7997,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -7944,6 +8065,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -8011,6 +8133,7 @@
       "is2027": true,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -8070,7 +8193,8 @@
       "bballBanned": false,
       "is2027": false,
       "slots": {
-        "weekday": false,
+        "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -8138,6 +8262,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -8205,6 +8330,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -8265,6 +8391,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -8332,6 +8459,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -8392,6 +8520,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -8460,6 +8589,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -8528,6 +8658,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -8588,6 +8719,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -8648,6 +8780,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -8715,6 +8848,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -8775,6 +8909,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -8842,6 +8977,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -8902,6 +9038,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -8969,6 +9106,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9036,6 +9174,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9103,6 +9242,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9170,6 +9310,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9237,6 +9378,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -9297,6 +9439,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -9365,6 +9508,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -9433,6 +9577,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9500,6 +9645,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9560,6 +9706,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9628,6 +9775,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -9696,6 +9844,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -9756,6 +9905,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -9823,6 +9973,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -9883,6 +10034,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -9950,6 +10102,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -10017,6 +10170,7 @@
       "is2027": true,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -10085,6 +10239,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -10145,6 +10300,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -10205,6 +10361,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -10272,6 +10429,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -10339,6 +10497,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -10406,6 +10565,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -10473,6 +10633,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -10540,6 +10701,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -10608,6 +10770,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -10676,6 +10839,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -10743,6 +10907,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -10811,6 +10976,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -10878,6 +11044,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -10939,6 +11106,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -11007,6 +11175,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -11074,6 +11243,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -11142,6 +11312,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -11209,6 +11380,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -11278,6 +11450,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -11346,6 +11519,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -11414,6 +11588,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": true,
@@ -11482,6 +11657,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -11542,6 +11718,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -11609,6 +11786,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -11679,6 +11857,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": false,
@@ -11746,6 +11925,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -11813,6 +11993,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -11873,6 +12054,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -11933,6 +12115,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -12000,6 +12183,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -12067,6 +12251,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": true,
@@ -12127,6 +12312,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -12194,6 +12380,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -12254,6 +12441,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -12321,6 +12509,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -12388,6 +12577,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -12455,6 +12645,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -12515,6 +12706,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -12575,6 +12767,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -12635,6 +12828,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -12695,6 +12889,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -12762,6 +12957,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -12822,6 +13018,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -12882,6 +13079,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -12949,6 +13147,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -13009,6 +13208,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -13076,6 +13276,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -13144,6 +13345,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -13211,6 +13413,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -13279,6 +13482,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -13346,6 +13550,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -13406,6 +13611,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -13473,6 +13679,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -13540,6 +13747,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -13608,6 +13816,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -13668,6 +13877,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -13728,6 +13938,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -13788,6 +13999,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -13848,6 +14060,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -13908,6 +14121,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -13969,6 +14183,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -14037,6 +14252,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -14097,6 +14313,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -14165,6 +14382,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -14233,6 +14451,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -14293,6 +14512,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -14353,6 +14573,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": true,
@@ -14420,6 +14641,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -14488,6 +14710,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -14557,6 +14780,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -14617,6 +14841,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -14684,6 +14909,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -14746,6 +14972,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -14818,6 +15045,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -14878,6 +15106,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -14945,6 +15174,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15005,6 +15235,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15072,6 +15303,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -15132,6 +15364,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -15192,6 +15425,7 @@
       "is2027": true,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15259,6 +15493,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15319,6 +15554,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -15379,6 +15615,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15446,6 +15683,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15513,6 +15751,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15573,6 +15812,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -15633,6 +15873,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15700,6 +15941,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15760,6 +16002,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15820,6 +16063,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": false,
@@ -15880,6 +16124,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -15941,6 +16186,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -16001,6 +16247,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16068,6 +16315,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16129,6 +16377,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16189,6 +16438,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16249,6 +16499,7 @@
       "is2027": true,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -16316,6 +16567,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16376,6 +16628,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16443,6 +16696,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -16503,6 +16757,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -16563,6 +16818,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -16623,6 +16879,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -16684,6 +16941,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -16752,6 +17010,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -16812,6 +17071,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -16879,6 +17139,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -16946,6 +17207,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -17006,6 +17268,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -17067,6 +17330,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -17127,6 +17391,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -17194,6 +17459,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -17254,6 +17520,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": true,
@@ -17314,6 +17581,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": false,
@@ -17374,6 +17642,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -17434,6 +17703,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -17494,6 +17764,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -17554,6 +17825,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -17621,6 +17893,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -17681,6 +17954,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -17741,6 +18015,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": false,
@@ -17808,6 +18083,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -17868,6 +18144,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -17929,6 +18206,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -17997,6 +18275,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18064,6 +18343,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18131,6 +18411,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18191,6 +18472,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18251,6 +18533,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18311,6 +18594,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18371,6 +18655,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18431,6 +18716,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -18491,6 +18777,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": true,
         "sunAm": false,
@@ -18551,6 +18838,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18611,6 +18899,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": false,
         "sunAm": true,
@@ -18671,6 +18960,7 @@
       "is2027": true,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -18731,6 +19021,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -18791,6 +19082,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -18851,6 +19143,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -18911,6 +19204,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -18971,6 +19265,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": true,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19031,6 +19326,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19091,6 +19387,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -19151,6 +19448,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -19211,6 +19509,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -19271,6 +19570,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -19331,6 +19631,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": true,
@@ -19391,6 +19692,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19451,6 +19753,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -19511,6 +19814,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19571,6 +19875,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19632,6 +19937,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -19692,6 +19998,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": true,
         "satPm": true,
         "sunAm": true,
@@ -19752,6 +20059,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19812,6 +20120,7 @@
       "is2027": false,
       "slots": {
         "weekday": true,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19872,6 +20181,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19932,6 +20242,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,
@@ -19993,6 +20304,7 @@
       "is2027": false,
       "slots": {
         "weekday": false,
+        "weekday22": false,
         "satAm": false,
         "satPm": false,
         "sunAm": false,

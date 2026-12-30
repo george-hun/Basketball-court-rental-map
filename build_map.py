@@ -182,7 +182,7 @@ def parse_time_ranges(text):
 
 
 def parse_time_slots(hours, base_name, sun_am_names):
-    weekday = sat_am = sat_pm = sun_am = sun_pm = False
+    weekday = weekday_22 = sat_am = sat_pm = sun_am = sun_pm = False
     lines = [ln.strip() for ln in hours.split("\n") if ln.strip()]
     for ln in lines:
         ln_pos = re.sub(r"\([^)]*(?:제외|불가|미개방|없음|휴관)[^)]*\)", "", ln)
@@ -206,14 +206,20 @@ def parse_time_slots(hours, base_name, sun_am_names):
             has_sat = (not neg_sat) and bool(re.search(r"토|주말|매일|월~토|월~일", cl))
             has_sun = (not neg_sun) and bool(re.search(r"일요일|주말|매일|월~일|토[·,/~\s]*일|공휴일[·\s]*일|(?:^|[\s,(·/])일(?:\s|:|~|·|,|\d|요일|만)", cl))
 
-            if has_wk:
-                weekday = True
-
             ranges = parse_time_ranges(cl)
             # Handle "08:00~일몰 전" style open-ended afternoon ranges
             sunset_m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*[~～-]\s*일몰", cl)
             if sunset_m:
                 ranges.append((int(sunset_m.group(1)), 18.0))
+
+            # Handle bare time-range line with no day keyword (e.g. "19:00~22:00 (1일 3시간 이내)")
+            if not has_wk and not has_sat and not has_sun and not neg_wk and ranges and re.match(r"^\d{1,2}(?::\d{2})?\s*[~～-]", cl.strip()):
+                has_wk = True
+
+            if has_wk:
+                weekday = True
+                if any(eh >= 22.0 for _, eh in ranges):
+                    weekday_22 = True
 
             has_am_word = bool(re.search(r"오전", cl))
             has_pm_word = bool(re.search(r"오후|야간|저녁", cl))
@@ -249,6 +255,7 @@ def parse_time_slots(hours, base_name, sun_am_names):
 
     return {
         "weekday": weekday,
+        "weekday22": weekday_22,
         "satAm": sat_am,
         "satPm": sat_pm,
         "sunAm": sun_am,

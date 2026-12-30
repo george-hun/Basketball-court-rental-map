@@ -413,7 +413,20 @@
       opacity: 0.85;
     }
 
-    /* 5-slot Time Grid */
+    /* 6-slot Time Grids (Row 1: Weekday 2 cols, Row 2: Weekend 4 cols) */
+    .slot-grid-wk {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 4px;
+      margin-bottom: 4px;
+    }
+
+    .slot-grid-we {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+
     .slot-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -914,6 +927,7 @@
     .badge-excluded { background: var(--c-excluded-bg); color: var(--c-excluded); border: 1px solid var(--c-excluded-bd); }
     .badge-day { background: #f1f5f9; color: #334155; font-weight: 600; }
     .badge-sunam { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-weight: 700; }
+    .badge-wk22 { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; font-weight: 700; }
     .badge-tag { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; font-weight: 700; }
     .badge-memo { background: #ecfeff; color: #0e7490; font-weight: 700; }
     .badge-term-year { background: #eef2ff; color: #4338ca; border: 1px solid #c7d2fe; font-weight: 750; }
@@ -1864,6 +1878,11 @@
       color: #ffffff;
     }
 
+    .day-pill.on-wk22 {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+
     .tel-link {
       color: var(--c-notice);
       font-weight: 700;
@@ -2204,14 +2223,17 @@
           </div>
         </div>
 
-        <!-- 2. Concrete 5-slot Day & Time Filter -->
-        <div>
+        <!-- 2. Concrete 6-slot Day & Time Filter -->
+        <div id="slotGrid">
           <div class="filter-section-head">
             <span class="filter-section-title">요일 · 시간대</span>
             <button class="slot-mode-btn" id="slotModeBtn" title="클릭하여 OR / AND 조건 전환">하나라도 가능 (OR)</button>
           </div>
-          <div class="slot-grid" id="slotGrid">
+          <div class="slot-grid-wk">
             <button class="slot-btn" data-slot="weekday">평일</button>
+            <button class="slot-btn" data-slot="weekday22">🌙 평일 ~22시</button>
+          </div>
+          <div class="slot-grid-we">
             <button class="slot-btn" data-slot="satAm">토 오전</button>
             <button class="slot-btn" data-slot="satPm">토 오후</button>
             <button class="slot-btn" data-slot="sunAm">일 오전</button>
@@ -2299,6 +2321,7 @@
           <button class="chip" data-mregion="군포시">군포</button>
           <button class="chip" data-mregion="의왕시">의왕</button>
           <button class="chip" data-mslot="weekday">평일</button>
+          <button class="chip" data-mslot="weekday22">🌙 평일 ~22시</button>
           <button class="chip" data-mslot="satAm">토 오전</button>
           <button class="chip" data-mslot="sunAm">일 오전</button>
           <button class="chip" data-mstar="1">★ 관심</button>
@@ -2387,6 +2410,7 @@
     const ALL_STATUSES = ['bball_ok', 'has_notice', 'no_notice', 'excluded'];
     const SLOT_LABELS = {
       weekday: '평일',
+      weekday22: '평일 ~22시',
       satAm: '토 오전',
       satPm: '토 오후',
       sunAm: '일 오전',
@@ -2926,8 +2950,11 @@
           : (s.hours || '').replace(/\n/g, ' · ');
 
         const slotChipsHtml = Object.keys(SLOT_LABELS)
-          .filter(k => s.slots[k])
-          .map(k => `<span class="badge ${k === 'sunAm' ? 'badge-sunam' : 'badge-day'}">${SLOT_LABELS[k]}</span>`)
+          .filter(k => s.slots[k] && !(k === 'weekday' && s.slots.weekday22))
+          .map(k => {
+            const cls = k === 'sunAm' ? 'badge-sunam' : (k === 'weekday22' ? 'badge-wk22' : 'badge-day');
+            return `<span class="badge ${cls}">${SLOT_LABELS[k]}</span>`;
+          })
           .join('');
 
         const sch = s.schedule || {};
@@ -3219,7 +3246,9 @@
           <div class="info-label">
             <span class="info-label-left">🕒 대관 시간</span>
             <div class="day-pills">
-              <span class="day-pill${s.slots.weekday ? ' on' : ''}">평일</span>
+              ${s.slots.weekday22
+                ? '<span class="day-pill on-wk22">평일 ~22시</span>'
+                : `<span class="day-pill${s.slots.weekday ? ' on' : ''}">평일</span>`}
               <span class="day-pill${s.slots.satAm ? ' on' : ''}">토 오전</span>
               <span class="day-pill${s.slots.satPm ? ' on' : ''}">토 오후</span>
               <span class="day-pill${s.slots.sunAm ? ' on-sunam' : ''}">일 오전</span>
@@ -3296,7 +3325,7 @@
 
     // ==================== LIVE GOOGLE SHEET SYNC (JSONP) ====================
     function parseTimeSlotsJS(hours, baseName) {
-      let weekday = false, satAm = false, satPm = false, sunAm = false, sunPm = false;
+      let weekday = false, weekday22 = false, satAm = false, satPm = false, sunAm = false, sunPm = false;
       const lines = (hours || '').split('\n').map(l => l.trim()).filter(Boolean);
       for (const ln of lines) {
         const lnPos = ln.replace(/\([^)]*(?:제외|불가|미개방|없음|휴관)[^)]*\)/g, '');
@@ -3312,10 +3341,9 @@
           }
           if (!cl.trim()) continue;
 
-          const hasWk = !negWk && /평일|(?:^|[\s:/·])평(?:\s|:|\d)|매일|월~금|월~목|월~토|월~일|월·|화·|수·|목·|금·|월요일|화요일|수요일|목요일|금요일|(?:^|\s)[월화수목금](?:\s|:|\d|~)/.test(cl);
+          let hasWk = !negWk && /평일|(?:^|[\s:/·])평(?:\s|:|\d)|매일|월~금|월~목|월~토|월~일|월·|화·|수·|목·|금·|월요일|화요일|수요일|목요일|금요일|(?:^|\s)[월화수목금](?:\s|:|\d|~)/.test(cl);
           const hasSat = !negSat && /토|주말|매일|월~토|월~일/.test(cl);
           const hasSun = !negSun && /일요일|주말|매일|월~일|토[·,/~\s]*일|공휴일[·\s]*일|(?:^|[\s,(·/])일(?:\s|:|~|·|,|\d|요일|만)/.test(cl);
-          if (hasWk) weekday = true;
 
           const ranges = [];
           for (const m of cl.matchAll(/(\d{1,2})(?::(\d{2}))?\s*[~～-]\s*(\d{1,2})(?::(\d{2}))?/g)) {
@@ -3325,6 +3353,14 @@
           }
           const sunsetM = cl.match(/(\d{1,2})(?::(\d{2}))?\s*[~～-]\s*일몰/);
           if (sunsetM) ranges.push([parseInt(sunsetM[1], 10), 18]);
+
+          if (!hasWk && !hasSat && !hasSun && !negWk && ranges.length && /^\d{1,2}(?::\d{2})?\s*[~～-]/.test(cl.trim())) {
+            hasWk = true;
+          }
+          if (hasWk) {
+            weekday = true;
+            if (ranges.some(([, eh]) => eh >= 22)) weekday22 = true;
+          }
           const hasAmWord = /오전/.test(cl);
           const hasPmWord = /오후|야간|저녁/.test(cl);
 
@@ -3353,7 +3389,7 @@
         }
       }
       if (sunAmSet.has(normName(baseName))) sunAm = true;
-      return { weekday, satAm, satPm, sunAm, sunPm };
+      return { weekday, weekday22, satAm, satPm, sunAm, sunPm };
     }
 
     function parseScheduleDatesJS(hours, period, applyTxt, noteTxt, status) {
