@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>서울 학교 체육관 대관 지도 · 공고정리</title>
+  <title>서울·안양·과천 학교 체육관 대관 지도</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -572,6 +572,53 @@
       background: #0f172a;
       border-color: #0f172a;
       color: #ffffff;
+    }
+
+    .region-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      margin-bottom: 5px;
+    }
+
+    .region-btn {
+      height: 28px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.13s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .region-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .region-btn.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
+
+    .region-btn .rcnt {
+      font-size: 10px;
+      opacity: 0.72;
+      font-weight: 600;
+    }
+
+    .qa-btn.qa-disabled {
+      opacity: 0.48;
+      pointer-events: none;
+      background: var(--surface-subtle);
     }
 
     .filter-select-row {
@@ -2040,9 +2087,9 @@
               </svg>
             </div>
             <div class="brand-text">
-              <h1>서울 학교 체육관 대관 지도</h1>
+              <h1>서울·안양·과천 체육관 지도</h1>
               <div class="brand-meta">
-                <span id="metaSummary">공고정리 · 227개교</span>
+                <span id="metaSummary">서울 · 안양 · 과천 · 325개교</span>
               </div>
             </div>
           </div>
@@ -2136,18 +2183,26 @@
           </div>
         </div>
 
-        <!-- 4. District + School Level + Parking -->
-        <div class="filter-select-row">
-          <select class="select-gu" id="guSelect" aria-label="자치구 선택">
-            <option value="">전체 자치구</option>
-          </select>
-          <div class="level-group" id="levelGroup">
-            <button class="level-btn active" data-level="">전체</button>
-            <button class="level-btn" data-level="초">초</button>
-            <button class="level-btn" data-level="중">중</button>
-            <button class="level-btn" data-level="고">고</button>
+        <!-- 4. Region + District + School Level + Parking -->
+        <div>
+          <div class="region-tabs" id="regionTabs">
+            <button class="region-btn active" data-region="">전체 <span class="rcnt" id="rcnt-all"></span></button>
+            <button class="region-btn" data-region="서울">서울 <span class="rcnt" id="rcnt-서울"></span></button>
+            <button class="region-btn" data-region="안양시">안양 <span class="rcnt" id="rcnt-안양시"></span></button>
+            <button class="region-btn" data-region="과천시">과천 <span class="rcnt" id="rcnt-과천시"></span></button>
           </div>
-          <button class="park-toggle-btn" id="parkToggleBtn" title="주차 가능 안내 학교만">🚗주차</button>
+          <div class="filter-select-row">
+            <select class="select-gu" id="guSelect" aria-label="자치구 선택">
+              <option value="">전체 자치구</option>
+            </select>
+            <div class="level-group" id="levelGroup">
+              <button class="level-btn active" data-level="">전체</button>
+              <button class="level-btn" data-level="초">초</button>
+              <button class="level-btn" data-level="중">중</button>
+              <button class="level-btn" data-level="고">고</button>
+            </div>
+            <button class="park-toggle-btn" id="parkToggleBtn" title="주차 가능 안내 학교만">🚗주차</button>
+          </div>
         </div>
       </div>
 
@@ -2183,12 +2238,12 @@
         </div>
         <div class="mobile-chips" id="mobileQuickChips">
           <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
-          <button class="chip" data-mpreset="bball">🟢 농구 명시</button>
+          <button class="chip" data-mregion="안양시">안양시</button>
+          <button class="chip" data-mregion="과천시">과천시</button>
+          <button class="chip" data-mregion="서울">서울</button>
           <button class="chip" data-mslot="weekday">평일</button>
           <button class="chip" data-mslot="satAm">토 오전</button>
-          <button class="chip" data-mslot="satPm">토 오후</button>
           <button class="chip" data-mslot="sunAm">일 오전</button>
-          <button class="chip" data-mslot="sunPm">일 오후</button>
           <button class="chip" data-mstar="1">★ 관심</button>
         </div>
       </div>
@@ -2239,7 +2294,7 @@
           <button class="map-tool-btn" id="btnFitVisible" title="표시된 학교에 지도 맞추기">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
           </button>
-          <button class="map-tool-btn" id="btnResetView" title="서울 전체 보기">
+          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·안양·과천)">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
           </button>
         </div>
@@ -2297,8 +2352,8 @@
 
     const SUBWAY_DATA = EMBEDDED_DATA.subway || { stations: [], tracks: [] };
 
-    const SEOUL_CENTER = [37.558, 126.986];
-    const SEOUL_ZOOM = 12;
+    const SEOUL_CENTER = [37.515, 126.975];
+    const SEOUL_ZOOM = 11;
 
     // App State
     let schools = EMBEDDED_DATA.schools;
@@ -2317,6 +2372,7 @@
       slots: new Set(),                 // weekday | satAm | satPm | sunAm | sunPm
       slotMode: 'or',                   // 'or' | 'and'
       months: new Set(),                // 12 | 1_early | 1_late | 2 | other
+      region: '',                       // '' | '서울' | '안양시' | '과천시'
       parkingOnly: false,
       starOnly: false,
       gu: '',
@@ -2396,7 +2452,7 @@
       center: SEOUL_CENTER,
       zoom: SEOUL_ZOOM,
       zoomControl: false,
-      minZoom: 10,
+      minZoom: 9,
       maxZoom: 19
     });
 
@@ -2595,6 +2651,7 @@
         if (!state.months.has(bk)) return false;
       }
 
+      if (state.region && s.region !== state.region) return false;
       if (state.gu && s.gu !== state.gu) return false;
       if (state.level && s.level !== state.level) return false;
 
@@ -2603,7 +2660,7 @@
         const memo = memoMap[s.baseName] || '';
         const subwayStr = (s.nearSubway || []).map(st => st.n + '역 ' + st.l.map(l => /^\d+$/.test(l) ? l + '호선' : l).join(' ')).join(' ');
         const hay = [
-          s.name, s.excludeReason, s.gu, s.dong, s.address, s.hours, s.period,
+          s.region, s.name, s.excludeReason, s.gu, s.dong, s.address, s.hours, s.period,
           s.fee, s.elig, s.prio, s.apply, s.contact, s.parking, s.note, memo, subwayStr
         ].join(' ').toLowerCase();
         const tokens = q.split(/\s+/).filter(Boolean);
@@ -2643,12 +2700,38 @@
     function populateDistrictSelect() {
       const sel = document.getElementById('guSelect');
       const prev = sel.value;
-      const counts = {};
-      schools.forEach(s => { if (s.gu) counts[s.gu] = (counts[s.gu] || 0) + 1; });
-      const gus = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b, 'ko'));
-      sel.innerHTML = `<option value="">전체 자치구 (${schools.length})</option>` +
-        gus.map(g => `<option value="${esc(g)}">${esc(g)} (${counts[g]})</option>`).join('');
-      sel.value = prev;
+
+      // Update region counts
+      const regCounts = { '서울': 0, '안양시': 0, '과천시': 0 };
+      schools.forEach(s => { if (regCounts[s.region] != null) regCounts[s.region]++; });
+      document.getElementById('rcnt-all').textContent = schools.length;
+      Object.keys(regCounts).forEach(r => {
+        const el = document.getElementById(`rcnt-${r}`);
+        if (el) el.textContent = regCounts[r];
+      });
+
+      const targetSchools = state.region ? schools.filter(s => s.region === state.region) : schools;
+      const byReg = { '서울': {}, '안양시': {}, '과천시': {} };
+      targetSchools.forEach(s => {
+        if (s.gu && byReg[s.region]) byReg[s.region][s.gu] = (byReg[s.region][s.gu] || 0) + 1;
+      });
+
+      const makeOpts = (obj) => Object.keys(obj)
+        .sort((a, b) => obj[b] - obj[a] || a.localeCompare(b, 'ko'))
+        .map(g => `<option value="${esc(g)}">${esc(g)} (${obj[g]})</option>`)
+        .join('');
+
+      let html = `<option value="">${state.region ? state.region + ' 전체' : '전체 지역·자치구'} (${targetSchools.length})</option>`;
+      if (!state.region) {
+        const gg = { ...byReg['안양시'], ...byReg['과천시'] };
+        if (Object.keys(gg).length) html += `<optgroup label="경기도 (안양·과천)">${makeOpts(gg)}</optgroup>`;
+        if (Object.keys(byReg['서울']).length) html += `<optgroup label="서울특별시">${makeOpts(byReg['서울'])}</optgroup>`;
+      } else {
+        html += makeOpts(byReg[state.region] || {});
+      }
+      sel.innerHTML = html;
+      sel.value = [...sel.options].some(o => o.value === prev) ? prev : '';
+      state.gu = sel.value;
     }
 
     function updateStatusAndLegendCounts() {
@@ -2683,6 +2766,7 @@
         state.statuses.size !== ALL_STATUSES.length ||
         state.slots.size > 0 ||
         state.months.size > 0 ||
+        state.region ||
         state.parkingOnly ||
         state.starOnly ||
         state.gu ||
@@ -2932,12 +3016,16 @@
     function renderDetailPanel(s) {
       const m = STATUS_META[s.status] || STATUS_META.has_notice;
       const isStarred = starredSet.has(s.baseName);
-      const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent('서울 ' + s.gu + ' ' + s.baseName)}`;
+      const naverPrefix = s.region === '서울' ? `서울 ${s.gu}` : `경기도 ${s.region}`;
+      const naverUrl = `https://map.naver.com/p/search/${encodeURIComponent(naverPrefix + ' ' + s.baseName)}`;
       const kakaoUrl = (s.lat != null && s.lng != null)
         ? `https://map.kakao.com/link/map/${encodeURIComponent(s.baseName)},${s.lat},${s.lng}`
-        : `https://map.kakao.com/link/search/${encodeURIComponent('서울 ' + s.baseName)}`;
+        : `https://map.kakao.com/link/search/${encodeURIComponent(naverPrefix + ' ' + s.baseName)}`;
 
-      const levelLabel = ({ '초': '초등학교', '중': '중학교', '고': '고등학교' })[s.level] || '학교';
+      const levelLabel = ({ '초': '초등학교', '중': '중학교', '고': '고등학교', '특수': '특수학교' })[s.level] || '학교';
+      const noticeBtnHtml = s.url
+        ? `<a class="qa-btn qa-primary" href="${esc(s.url)}" target="_blank" rel="noopener"><span class="qa-dot qa-doc">📄</span>공고 원문</a>`
+        : `<span class="qa-btn qa-disabled"><span class="qa-dot qa-doc" style="background:#94a3b8;">📄</span>링크 없음</span>`;
 
       // Header
       document.getElementById('detailHeader').innerHTML = `
@@ -2954,7 +3042,7 @@
         </div>
         <div class="detail-title">${esc(s.baseName)}</div>
         <div class="detail-sub">
-          <span>${esc(s.gu)} ${esc(s.dong)} · ${levelLabel}</span>
+          <span>${esc(s.gu)}${s.dong ? ' ' + esc(s.dong) : ''} · ${levelLabel}</span>
           ${s.gymArea ? `<span>· 체육관 ${esc(s.gymArea)}</span>` : ''}
           ${s.address ? `<button class="addr-copy-btn" id="copyAddrBtn" title="도로명 주소 복사">📍 ${esc(s.address)} ❐</button>` : ''}
         </div>
@@ -2967,10 +3055,7 @@
             }).join('')}
           </div>` : ''}
         <div class="quick-actions">
-          <a class="qa-btn qa-primary" href="${esc(s.url)}" target="_blank" rel="noopener">
-            <span class="qa-dot qa-doc">📄</span>
-            공고 원문
-          </a>
+          ${noticeBtnHtml}
           <a class="qa-btn" href="${naverUrl}" target="_blank" rel="noopener">
             <span class="qa-dot qa-naver">N</span>
             네이버지도
@@ -3182,8 +3267,10 @@
         return { postDate: '', applyRange: '', applyMethod: '', bucket: 'none', sortKey: 9999, nextHint: '' };
       }
 
-      let postM = noteTxt.match(/(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?\s*게시/);
-      if (!postM) postM = noteTxt.match(/게시\s*\(?\s*(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?/);
+      const combinedPost = `${noteTxt}\n${applyTxt}`;
+      let postM = combinedPost.match(/(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?\s*(?:공고|안내)?\s*게시/);
+      if (!postM) postM = combinedPost.match(/게시\s*\(?\s*(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?/);
+      if (!postM) postM = noteTxt.match(/(\d{4})년\s*(\d{1,2})월\s*MOU/);
       let postDate = '', postMonth = null, postDay = null;
       if (postM) {
         let y = postM[1];
@@ -3214,6 +3301,7 @@
         }
       } else {
         const m2 = firstLines.match(/(?:매년\s*)?(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?\s*(?:까지|마감)/);
+        const mMo = firstLines.match(/(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})월\s*(초|중순|말)?\s*(?:마감|접수|까지)/);
         if (m2) {
           const [, y1, mo1, d1] = m2;
           const mo1I = parseInt(mo1, 10), d1I = parseInt(d1, 10);
@@ -3223,16 +3311,25 @@
             appMonth = mo1I;
             appDay = d1I;
           }
+        } else if (mMo) {
+          const [, y1, mo1, part] = mMo;
+          const mo1I = parseInt(mo1, 10);
+          if (mo1I >= 1 && mo1I <= 12) {
+            const prefix = y1 ? (y1.slice(-2) + '.') : '';
+            applyRange = `${prefix}${mo1I}월${part ? ' ' + part : ''} 마감`;
+            appMonth = mo1I;
+            appDay = part === '초' ? 5 : (part === '말' ? 25 : 15);
+          }
         } else if (/상시|수시/.test(firstLines)) {
           applyRange = '상시/수시';
         }
       }
 
-      const hasEmail = /이메일|메일|온라인|전자|@/.test(applyTxt);
+      const hasEmail = /이메일|메일|온라인|전자|@|시체육회/.test(applyTxt);
       const hasVisit = /방문|직접\s*제출|행정실\s*제출/.test(applyTxt);
-      const applyMethod = (hasEmail && hasVisit) ? '방문·이메일' : hasEmail ? '이메일 접수' : hasVisit ? '방문 접수만' : '';
+      const applyMethod = (hasEmail && hasVisit) ? '방문·온라인' : hasEmail ? (applyTxt.includes('온라인') ? '온라인·이메일' : '이메일 접수') : hasVisit ? '방문 접수만' : '';
 
-      const nextM = noteTxt.match(/(2027(?:학년도|년)?[^.\n]*?(?:확인\s*필요|예정|마감))/);
+      const nextM = noteTxt.match(/((?:2027|올해도)[^.\n]*?(?:확인(?:\s*필요)?|예정|마감|올라옴))/);
       const nextHint = nextM ? nextM[1].trim() : '';
 
       const refM = appMonth || postMonth;
@@ -3252,7 +3349,7 @@
       return { postDate, applyRange, applyMethod, bucket, sortKey, nextHint };
     }
 
-    function parseSheetRowJS(idx, r) {
+    function parseSheetRowJS(idx, region, r) {
       const cells = Array.from({ length: 12 }, (_, i) => (r[i] || '').trim());
       const [nameRaw, guRaw, hours, period, url, fee, elig, prio, applyInfo, contact, parking, note] = cells;
       const nameClean = nameRaw.replace(/\s*\n\s*/g, ' ').trim();
@@ -3261,13 +3358,16 @@
       const nameTag = tagMatch ? tagMatch[1].trim() : '';
 
       const guParts = guRaw.split('\n').map(x => x.trim()).filter(Boolean);
-      const gu = guParts[0] || '';
-      const dong = guParts[1] || '';
+      const guBase = guParts[0] || region;
+      let dong = guParts[1] || '';
+      if (dong.includes('확인 안 됨')) dong = '';
+      const gu = (region === '안양시' && !guBase.startsWith('안양')) ? `안양 ${guBase}` : guBase;
 
       let level = '기타';
       if (baseName.endsWith('초등학교')) level = '초';
       else if (baseName.endsWith('중학교')) level = '중';
       else if (baseName.endsWith('고등학교')) level = '고';
+      else if (baseName.endsWith('학교')) level = '특수';
 
       const cn = normName(baseName);
       const coord = coordsLookup.get(cn) || null;
@@ -3275,15 +3375,16 @@
       const sheetColor = openMeta.sheetColor || '#ffffff';
       const phoneM = contact.match(/0\d{1,2}-\d{3,4}-\d{4}/);
       const phone = phoneM ? phoneM[0] : '';
+      const cleanUrl = url.startsWith('http') ? url : '';
 
       const full = `${nameClean}\n${hours}\n${period}\n${elig}\n${note}`;
       const fullNf = full.replace(/농구\s*(?:금지|제한)\s*언급\s*없음/g, '');
 
       const isClosedSchool = nameClean.includes('폐교') || period.includes('폐교');
-      const isNoGym = nameClean.includes('체육관 대관 없음') || period.includes('체육관 대관 없음');
+      const isNoGym = nameClean.includes('체육관 대관 없음') || period.includes('체육관 대관 없음') || hours.includes('체육관 미개방') || hours.includes('체육관 장기 모집 없음') || hours.includes('체육관 개방 시간 없음');
       const isDeadlineClosed = nameClean.includes('접수마감') || nameTag.includes('마감');
-      const isNoNotice = period.includes('장기 모집 공고 없음') || period.includes('모집 공고 없음') || (hours === '확인 필요' && note.includes('공고 못 찾음'));
-      const is2027 = /(?:^|\n)2027\./.test(period) || note.includes('2027학년도 접수') || note.includes('접수 중');
+      const isNoNotice = period.includes('장기 모집 공고 없음') || period.includes('모집 공고 없음') || note.includes('장기 모집 공고 못 찾음') || (hours === '확인 필요' && note.includes('공고 못 찾음'));
+      const is2027 = /(?:^|\n)2027(?:\.|년\s*\()/.test(period) || note.includes('2027학년도 접수') || note.includes('2027년 신청 안내') || note.includes('접수 중');
 
       const noBballPats = [
         /배드민턴\s*전용/, /배드민턴·배구만/, /배구·배드민턴만/, /배드민턴만\s*\(농구/,
@@ -3296,11 +3397,11 @@
       const bballBanned = isClosedSchool || isNoGym || noBballPats.some(p => p.test(fullNf));
 
       const bballExpPats = [
-        /농구단체만/, /농구단체\s*전용/, /농구\s*가능(?!\s*여부)/, /허가종목[:\s]*농구/,
-        /종목에\s*농구\s*명시/, /농구\s*사용\s*명시/, /농구\s*주\d회/,
+        /농구단체만/, /농구단체\s*전용/, /농구\s*가능(?!\s*여부|한지)/, /허가종목[:\s]*농구/,
+        /종목에\s*농구\s*명시/, /농구\s*사용\s*명시/, /농구\s*사용\s*중/, /농구\s*주\d회/,
         /농구\s*1면/, /농구[:\s]+토/, /농구는\s*토/, /농구는\s*하프코트/,
         /배드민턴[·,\s]+농구/, /농구[·,\s]+배드민턴/, /농구는\s*림/, /농구는\s*회원/,
-        /농구\s*대관\s*가능/
+        /농구\s*대관\s*가능/, /농구\s*동호회/, /농구팀\s*사용/
       ];
       const bballExplicit = !bballBanned && bballExpPats.some(p => p.test(fullNf));
 
@@ -3312,8 +3413,10 @@
       let excludeReason = '';
       if (status === 'excluded') {
         if (nameTag) excludeReason = nameTag;
+        else if (hours.includes('체육관 미개방') || note.includes('체육관 미개방')) excludeReason = '체육관 미개방';
+        else if (hours.includes('체육관 장기 모집 없음') || hours.includes('체육관 개방 시간 없음')) excludeReason = '체육관 대관 없음';
+        else if (note.includes('장기대여 불가')) excludeReason = '장기대여 불가';
         else if (/농구\s*용도\s*(?:신청|사용)\s*불가/.test(fullNf)) excludeReason = '농구 불가';
-        else if (note.includes('체육관 미개방')) excludeReason = '체육관 미개방';
         else if (sheetColor === '#ff0000') excludeReason = '시트 제외(빨강)';
       }
 
@@ -3333,84 +3436,76 @@
       }
 
       return {
-        id: idx + 1, name: nameClean, baseName, tag: nameTag, excludeReason, sheetColor, gu, dong, level,
+        id: idx + 1, region, name: nameClean, baseName, tag: nameTag, excludeReason, sheetColor, gu, dong, level,
         lat: coord ? coord.lat : null, lng: coord ? coord.lng : null,
         address: openMeta.address, gymArea: openMeta.gymArea, nearSubway: openMeta.nearSubway || [],
-        hours, period, url, fee, elig, prio, apply: applyInfo, contact, phone, parking, note,
+        hours, period, url: cleanUrl, fee, elig, prio, apply: applyInfo, contact, phone, parking, note,
         status, bballExplicit, bballBanned, is2027, slots, schedule, parkCat
       };
     }
 
-    function syncFromGoogleSheet() {
+    function fetchTabJsonp(sheetId, gid) {
+      return new Promise((resolve, reject) => {
+        const cbName = '__gvizCb_' + gid + '_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
+        const script = document.createElement('script');
+        let done = false;
+        const cleanup = () => { done = true; delete window[cbName]; script.remove(); };
+        const timer = setTimeout(() => { if (!done) { cleanup(); reject(new Error('timeout')); } }, 10000);
+        window[cbName] = (resp) => {
+          clearTimeout(timer);
+          cleanup();
+          if (!resp || resp.status !== 'ok' || !resp.table || !resp.table.rows) return reject(new Error('bad resp'));
+          const rawRows = resp.table.rows.map(r => (r.c || []).map(c => (c && c.v != null) ? String(c.v) : ''));
+          const dataRows = (rawRows[0] && rawRows[0][0] === '학교명') ? rawRows.slice(1) : rawRows;
+          resolve(dataRows.filter(r => r[0] && r[0].trim()));
+        };
+        script.onerror = () => { clearTimeout(timer); cleanup(); reject(new Error('network')); };
+        script.src = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?gid=${gid}&tqx=responseHandler:${cbName}&_=${Date.now()}`;
+        document.head.appendChild(script);
+      });
+    }
+
+    async function syncFromGoogleSheet() {
       const btn = document.getElementById('syncBtn');
       if (btn.classList.contains('loading')) return;
       btn.classList.add('loading');
 
-      const cbName = '__gvizCb_' + Date.now();
-      const script = document.createElement('script');
-      let finished = false;
-
-      const cleanup = () => {
-        finished = true;
-        btn.classList.remove('loading');
-        delete window[cbName];
-        script.remove();
-      };
-
-      const timeout = setTimeout(() => {
-        if (!finished) {
-          cleanup();
-          showToast('시트 불러오기 시간 초과 — 내장 데이터 사용 중');
-        }
-      }, 10000);
-
-      window[cbName] = (resp) => {
-        clearTimeout(timeout);
-        try {
-          if (!resp || resp.status !== 'ok' || !resp.table || !resp.table.rows) {
-            throw new Error('Invalid gviz response');
+      try {
+        const { sheetId, tabs } = EMBEDDED_DATA.meta;
+        const tabList = tabs || [{ region: '서울', gid: '685776717' }];
+        const results = await Promise.all(tabList.map(t => fetchTabJsonp(sheetId, t.gid).then(rows => ({ region: t.region, rows }))));
+        const updated = [];
+        let seq = 0;
+        for (const { region, rows } of results) {
+          for (const r of rows) {
+            updated.push(parseSheetRowJS(seq++, region, r));
           }
-          const rawRows = resp.table.rows.map(r => (r.c || []).map(c => (c && c.v != null) ? String(c.v) : ''));
-          // Skip header row if first cell is '학교명'
-          const dataRows = (rawRows[0] && rawRows[0][0] === '학교명') ? rawRows.slice(1) : rawRows;
-          const validRows = dataRows.filter(r => r[0] && r[0].trim());
-          const updated = validRows.map((r, i) => parseSheetRowJS(i, r));
-          const noCoordCount = updated.filter(s => s.lat == null).length;
-
-          schools = updated;
-          populateDistrictSelect();
-          renderAll();
-
-          const now = new Date();
-          const hh = String(now.getHours()).padStart(2, '0');
-          const mm = String(now.getMinutes()).padStart(2, '0');
-          document.getElementById('metaSummary').textContent = `공고정리 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
-
-          if (state.selectedId != null) {
-            const cur = schools.find(s => s.id === state.selectedId);
-            if (cur) renderDetailPanel(cur);
-          }
-
-          showToast(noCoordCount > 0
-            ? `시트 최신화 완료 (${schools.length}개교 · 신규 좌표 미등록 ${noCoordCount}곳)`
-            : `구글 시트 최신화 완료 (${schools.length}개교)`);
-        } catch (err) {
-          console.error(err);
-          showToast('시트 파싱 중 오류가 발생했습니다.');
-        } finally {
-          cleanup();
         }
-      };
+        const noCoordCount = updated.filter(s => s.lat == null).length;
 
-      script.onerror = () => {
-        clearTimeout(timeout);
-        cleanup();
+        schools = updated;
+        populateDistrictSelect();
+        renderAll();
+
+        const now = new Date();
+        const hh = String(now.getHours()).padStart(2, '0');
+        const mm = String(now.getMinutes()).padStart(2, '0');
+        document.getElementById('metaSummary').textContent = `서울·안양·과천 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
+
+        if (state.selectedId != null) {
+          const cur = schools.find(s => s.id === state.selectedId);
+          if (cur) renderDetailPanel(cur);
+        }
+
+        showToast(noCoordCount > 0
+          ? `시트 최신화 완료 (${schools.length}개교 · 신규 좌표 미등록 ${noCoordCount}곳)`
+          : `구글 시트 3개 탭 최신화 완료 (${schools.length}개교)`);
+      } catch (err) {
+        console.error(err);
         showToast('구글 시트에 연결할 수 없습니다 (오프라인 상태)');
-      };
-
-      const { sheetId, gid } = EMBEDDED_DATA.meta;
-      script.src = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?gid=${gid}&tqx=responseHandler:${cbName}&_=${Date.now()}`;
-      document.head.appendChild(script);
+      } finally {
+        btn.classList.remove('loading');
+      }
     }
 
     // ==================== EVENT WIRING ====================
@@ -3441,6 +3536,11 @@
         btn.classList.toggle('active', state.months.has(btn.dataset.month));
       });
 
+      // Region tabs
+      document.querySelectorAll('#regionTabs .region-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.region === state.region);
+      });
+
       // Parking & Level
       document.getElementById('parkToggleBtn').classList.toggle('active', state.parkingOnly);
       document.querySelectorAll('#levelGroup .level-btn').forEach(btn => {
@@ -3451,7 +3551,7 @@
       document.querySelectorAll('#mobileQuickChips .chip').forEach(btn => {
         btn.classList.remove('active', 'active-green', 'active-blue', 'active-star');
         if (btn.dataset.mpreset === 'cand' && isCandOnlyOn()) btn.classList.add('active');
-        if (btn.dataset.mpreset === 'bball' && state.statuses.size === 1 && state.statuses.has('bball_ok')) btn.classList.add('active-green');
+        if (btn.dataset.mregion && state.region === btn.dataset.mregion) btn.classList.add('active');
         if (btn.dataset.mslot && state.slots.has(btn.dataset.mslot)) btn.classList.add('active-blue');
         if (btn.dataset.mstar && state.starOnly) btn.classList.add('active-star');
       });
@@ -3555,14 +3655,30 @@
       renderAll();
     });
 
+    // Region tabs
+    document.getElementById('regionTabs').addEventListener('click', e => {
+      const btn = e.target.closest('.region-btn');
+      if (!btn) return;
+      state.region = btn.dataset.region;
+      state.gu = '';
+      populateDistrictSelect();
+      syncChipVisuals();
+      renderAll();
+      if (state.region) fitToFiltered();
+      else map.setView(SEOUL_CENTER, SEOUL_ZOOM, { animate: true });
+    });
+
     // Mobile quick chips
     document.getElementById('mobileQuickChips').addEventListener('click', e => {
       const btn = e.target.closest('.chip');
       if (!btn) return;
       if (btn.dataset.mpreset === 'cand') {
         state.statuses = isCandOnlyOn() ? new Set(ALL_STATUSES) : new Set(['bball_ok', 'has_notice']);
-      } else if (btn.dataset.mpreset === 'bball') {
-        state.statuses = (state.statuses.size === 1 && state.statuses.has('bball_ok')) ? new Set(ALL_STATUSES) : new Set(['bball_ok']);
+      } else if (btn.dataset.mregion) {
+        state.region = (state.region === btn.dataset.mregion) ? '' : btn.dataset.mregion;
+        state.gu = '';
+        populateDistrictSelect();
+        if (state.region) setTimeout(fitToFiltered, 50);
       } else if (btn.dataset.mslot) {
         const sl = btn.dataset.mslot;
         if (state.slots.has(sl)) state.slots.delete(sl);
@@ -3603,12 +3719,14 @@
       state.slots.clear();
       state.slotMode = 'or';
       state.months.clear();
+      state.region = '';
       state.parkingOnly = false;
       state.starOnly = false;
       state.gu = '';
       state.level = '';
       searchInput.value = '';
       mobileSearchInput.value = '';
+      populateDistrictSelect();
       document.getElementById('guSelect').value = '';
       syncChipVisuals();
       renderAll();
@@ -3700,8 +3818,8 @@
 
     // Sync button & sheet link
     document.getElementById('syncBtn').addEventListener('click', syncFromGoogleSheet);
-    document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=${EMBEDDED_DATA.meta.gid}#gid=${EMBEDDED_DATA.meta.gid}`;
-    document.getElementById('metaSummary').textContent = `공고정리 · ${schools.length}개교`;
+    document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=685776717#gid=685776717`;
+    document.getElementById('metaSummary').textContent = `서울·안양·과천 · ${schools.length}개교`;
 
     // Keyboard shortcuts
     document.addEventListener('keydown', e => {
