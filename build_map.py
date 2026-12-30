@@ -394,6 +394,45 @@ def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
     }
 
 
+def parse_rental_term(period, note, status):
+    """Classify rental duration unit: year (연 대관), half (반기 대관), quarter (분기·단기), unknown."""
+    p_clean = period.strip()
+    if status == "no_notice" or "장기 모집 공고 없음" in p_clean or "모집 공고 없음" in p_clean or p_clean in ("", "-", "확인 안 됨"):
+        return {"key": "unknown", "label": ""}
+
+    # 1. Explicit quarterly keywords in period or clear quarterly recruitment note
+    if re.search(r"분기|4분기|3개월\s*단위|1~2월분|3~5월분", p_clean) or re.search(r"분기별|3~5월분\s*공고|4분기\s*공고", note):
+        return {"key": "quarter", "label": "분기 대관"}
+
+    # 2. Explicit semi-annual keywords (excluding "(6개월 이상 장기사용)" on 1-year periods)
+    if re.search(r"반기|상반기|하반기|상·하반기|6개월\s*단위|상반기\s*3~8월|하반기\s*9~2월", p_clean) or re.search(r"반기\s*단위|상·하반기\s*모집", note):
+        return {"key": "half", "label": "반기 대관"}
+
+    # 3. Parse actual month span in period (supports 2026.3.1~2027.2.28, 2026.4월)~2027.2.28, 2026.6월~12.27)
+    m = re.search(r"(202\d)\.\s*(\d{1,2})(?:월|\.\s*\d{1,2})?\)?\s*[~～-]\s*(?:(202\d)\.\s*)?(\d{1,2})", p_clean)
+    if m:
+        y1, mo1, y2, mo2 = int(m.group(1)), int(m.group(2)), int(m.group(3) or m.group(1)), int(m.group(4))
+        months = (y2 - y1) * 12 + (mo2 - mo1) + 1
+        if months >= 9:
+            return {"key": "year", "label": "연 대관"}
+        elif 5 <= months <= 8:
+            return {"key": "half", "label": "반기 대관"}
+        elif 1 <= months <= 4:
+            if "겨울방학 공사" in p_clean:
+                return {"key": "half", "label": "반기 대관"}
+            return {"key": "quarter", "label": "분기·단기"}
+
+    # 4. Fallback wording in period
+    if re.search(r"연간|연중|1년|12개월|매년|202\d학년도(?!\s*하반기|\s*상반기)", p_clean):
+        return {"key": "year", "label": "연 대관"}
+    if re.search(r"6개월", p_clean) and "이상" not in p_clean:
+        return {"key": "half", "label": "반기 대관"}
+    if re.search(r"일시사용|단기", p_clean):
+        return {"key": "quarter", "label": "분기·단기"}
+
+    return {"key": "unknown", "label": ""}
+
+
 def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, sheet_colors):
     r = (r + [""] * 12)[:12]
     name_raw, gu_raw, hours, period, url, fee, elig, prio, apply_info, contact, parking, note = [
@@ -516,6 +555,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
 
     slots = parse_time_slots(hours, base_name, sun_am_names)
     schedule = parse_schedule_dates(hours, period, apply_info, note, status)
+    term = parse_rental_term(period, note, status)
 
     p_low = parking
     if any(k in p_low for k in ["주차 불가", "주차장 사용 불가", "주차 금지", "차량 출입 금지", "불가", "해당 없음", "차량 이용 금지", "주차장 미개방"]):
@@ -562,6 +602,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
         "is2027": is_2027_notice,
         "slots": slots,
         "schedule": schedule,
+        "term": term,
         "parkCat": park_cat,
     }
 

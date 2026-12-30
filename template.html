@@ -471,6 +471,51 @@
       color: var(--text);
     }
 
+    .term-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+    }
+
+    .term-btn {
+      height: 27px;
+      padding: 0 4px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.13s;
+      user-select: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      white-space: nowrap;
+    }
+
+    .term-btn:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .term-btn.active {
+      background: #4f46e5;
+      border-color: #4f46e5;
+      color: #ffffff;
+      box-shadow: 0 1px 4px rgba(79, 70, 229, 0.24);
+    }
+
+    .term-btn .tcnt {
+      font-size: 10px;
+      opacity: 0.74;
+      font-weight: 600;
+    }
+
     .month-btn.active {
       background: #ea580c;
       border-color: #ea580c;
@@ -871,6 +916,9 @@
     .badge-sunam { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-weight: 700; }
     .badge-tag { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; font-weight: 700; }
     .badge-memo { background: #ecfeff; color: #0e7490; font-weight: 700; }
+    .badge-term-year { background: #eef2ff; color: #4338ca; border: 1px solid #c7d2fe; font-weight: 750; }
+    .badge-term-half { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; font-weight: 750; }
+    .badge-term-quarter { background: #faf5ff; color: #7e22ce; border: 1px solid #e9d5ff; font-weight: 750; }
 
     .card-schedule {
       margin-top: 6px;
@@ -2171,17 +2219,22 @@
           </div>
         </div>
 
-        <!-- 3. Last Year Application Period Filter -->
+        <!-- 3. Last Year Application Period + Rental Term Filter -->
         <div>
           <div class="filter-section-head">
-            <span class="filter-section-title">작년 신청 시기 (공고·접수 기준)</span>
+            <span class="filter-section-title">작년 신청 시기 · 대관 주기</span>
           </div>
-          <div class="slot-grid" id="monthGrid">
+          <div class="slot-grid" id="monthGrid" style="margin-bottom:5px;">
             <button class="month-btn" data-month="12">12월</button>
             <button class="month-btn" data-month="1_early">1월 초</button>
             <button class="month-btn" data-month="1_late">1월 말</button>
             <button class="month-btn" data-month="2">2월</button>
             <button class="month-btn" data-month="other">기타</button>
+          </div>
+          <div class="term-grid" id="termGrid">
+            <button class="term-btn" data-term="year">연 대관 <span class="tcnt" id="tcnt-year"></span></button>
+            <button class="term-btn" data-term="half">반기 대관 <span class="tcnt" id="tcnt-half"></span></button>
+            <button class="term-btn" data-term="quarter">분기·단기 <span class="tcnt" id="tcnt-quarter"></span></button>
           </div>
         </div>
 
@@ -2376,7 +2429,8 @@
       slots: new Set(),                 // weekday | satAm | satPm | sunAm | sunPm
       slotMode: 'or',                   // 'or' | 'and'
       months: new Set(),                // 12 | 1_early | 1_late | 2 | other
-      region: '',                       // '' | '서울' | '안양시' | '과천시'
+      terms: new Set(),                 // year | half | quarter
+      region: '',                       // '' | '서울' | '과천시' | '군포시' | '의왕시'
       parkingOnly: false,
       starOnly: false,
       gu: '',
@@ -2607,6 +2661,14 @@
       return pd.replace(/^20(\d{2})\./, '$1.');
     }
 
+    function termBadgeHtml(term) {
+      if (!term || !term.label || term.key === 'unknown') return '';
+      const cls = term.key === 'year' ? 'badge-term-year'
+        : term.key === 'half' ? 'badge-term-half'
+        : 'badge-term-quarter';
+      return `<span class="badge ${cls}">${esc(term.label)}</span>`;
+    }
+
     function buildMiniPopupHtml(s) {
       const m = STATUS_META[s.status] || STATUS_META.has_notice;
       const preview = (s.hours || '대관 시간 확인 필요').split('\n').slice(0, 2).join('\n');
@@ -2621,6 +2683,7 @@
         <div class="mini-popup">
           <div class="mini-popup-head">
             <span class="badge ${m.badgeClass}">${m.label}</span>
+            ${termBadgeHtml(s.term)}
             ${s.slots.sunAm ? '<span class="badge badge-sunam">일 오전</span>' : ''}
             ${s.excludeReason ? `<span class="badge badge-tag">${esc(s.excludeReason)}</span>` : ''}
           </div>
@@ -2655,6 +2718,11 @@
         if (!state.months.has(bk)) return false;
       }
 
+      if (state.terms.size > 0) {
+        const tk = (s.term && s.term.key) || 'unknown';
+        if (!state.terms.has(tk)) return false;
+      }
+
       if (state.region && s.region !== state.region) return false;
       if (state.gu && s.gu !== state.gu) return false;
       if (state.level && s.level !== state.level) return false;
@@ -2664,7 +2732,7 @@
         const memo = memoMap[s.baseName] || '';
         const subwayStr = (s.nearSubway || []).map(st => st.n + '역 ' + st.l.map(l => /^\d+$/.test(l) ? l + '호선' : l).join(' ')).join(' ');
         const hay = [
-          s.region, s.name, s.excludeReason, s.gu, s.dong, s.address, s.hours, s.period,
+          s.region, s.name, s.excludeReason, s.term?.label, s.gu, s.dong, s.address, s.hours, s.period,
           s.fee, s.elig, s.prio, s.apply, s.contact, s.parking, s.note, memo, subwayStr
         ].join(' ').toLowerCase();
         const tokens = q.split(/\s+/).filter(Boolean);
@@ -2762,6 +2830,20 @@
       document.querySelectorAll('#mapLegend .legend-item').forEach(btn => {
         btn.classList.toggle('dimmed', !state.statuses.has(btn.dataset.status));
       });
+
+      // Update term filter counts based on active statuses/region
+      const tcnts = { year: 0, half: 0, quarter: 0 };
+      schools.forEach(s => {
+        if (!state.statuses.has(s.status)) return;
+        if (state.region && s.region !== state.region) return;
+        if (state.gu && s.gu !== state.gu) return;
+        const tk = s.term && s.term.key;
+        if (tcnts[tk] != null) tcnts[tk]++;
+      });
+      Object.keys(tcnts).forEach(k => {
+        const el = document.getElementById(`tcnt-${k}`);
+        if (el) el.textContent = tcnts[k];
+      });
     }
 
     function hasActiveFilters() {
@@ -2770,6 +2852,7 @@
         state.statuses.size !== ALL_STATUSES.length ||
         state.slots.size > 0 ||
         state.months.size > 0 ||
+        state.terms.size > 0 ||
         state.region ||
         state.parkingOnly ||
         state.starOnly ||
@@ -2883,6 +2966,7 @@
           </div>
           <div class="badge-row">
             <span class="badge ${m.badgeClass}">${m.label}</span>
+            ${termBadgeHtml(s.term)}
             ${slotChipsHtml}
             ${s.parkCat === 'ok' ? '<span class="badge badge-day">주차</span>' : ''}
             ${hasMemo ? '<span class="badge badge-memo">메모</span>' : ''}
@@ -3036,6 +3120,7 @@
         <div class="detail-top-bar">
           <div class="detail-badges">
             <span class="badge ${m.badgeClass}">${m.label}</span>
+            ${termBadgeHtml(s.term)}
             ${s.is2027 ? '<span class="badge badge-nonotice">2027학년도</span>' : ''}
             ${s.excludeReason ? `<span class="badge badge-tag">${esc(s.excludeReason)}</span>` : (s.tag ? `<span class="badge badge-day">${esc(s.tag)}</span>` : '')}
           </div>
@@ -3143,7 +3228,10 @@
           </div>
           <div class="info-value">${esc(s.hours || '정보 없음')}</div>
           <div class="info-divider"></div>
-          <div class="info-label"><span class="info-label-left">🗓️ 사용 기간</span></div>
+          <div class="info-label">
+            <span class="info-label-left">🗓️ 사용 기간</span>
+            ${termBadgeHtml(s.term)}
+          </div>
           <div class="info-value">${esc(s.period || '정보 없음')}</div>
         </div>
 
@@ -3355,6 +3443,34 @@
       return { postDate, applyRange, applyMethod, bucket, sortKey, nextHint };
     }
 
+    function parseRentalTermJS(period, note, status) {
+      const p = (period || '').trim();
+      if (status === 'no_notice' || p.includes('장기 모집 공고 없음') || p.includes('모집 공고 없음') || !p || p === '-' || p === '확인 안 됨') {
+        return { key: 'unknown', label: '' };
+      }
+      if (/분기|4분기|3개월\s*단위|1~2월분|3~5월분/.test(p) || /분기별|3~5월분\s*공고|4분기\s*공고/.test(note || '')) {
+        return { key: 'quarter', label: '분기 대관' };
+      }
+      if (/반기|상반기|하반기|상·하반기|6개월\s*단위|상반기\s*3~8월|하반기\s*9~2월/.test(p) || /반기\s*단위|상·하반기\s*모집/.test(note || '')) {
+        return { key: 'half', label: '반기 대관' };
+      }
+      const m = p.match(/(202\d)\.\s*(\d{1,2})(?:월|\.\s*\d{1,2})?\)?\s*[~～-]\s*(?:(202\d)\.\s*)?(\d{1,2})/);
+      if (m) {
+        const y1 = parseInt(m[1], 10), mo1 = parseInt(m[2], 10);
+        const y2 = parseInt(m[3] || m[1], 10), mo2 = parseInt(m[4], 10);
+        const months = (y2 - y1) * 12 + (mo2 - mo1) + 1;
+        if (months >= 9) return { key: 'year', label: '연 대관' };
+        if (months >= 5 && months <= 8) return { key: 'half', label: '반기 대관' };
+        if (months >= 1 && months <= 4) {
+          return p.includes('겨울방학 공사') ? { key: 'half', label: '반기 대관' } : { key: 'quarter', label: '분기·단기' };
+        }
+      }
+      if (/연간|연중|1년|12개월|매년|202\d학년도(?!\s*하반기|\s*상반기)/.test(p)) return { key: 'year', label: '연 대관' };
+      if (/6개월/.test(p) && !p.includes('이상')) return { key: 'half', label: '반기 대관' };
+      if (/일시사용|단기/.test(p)) return { key: 'quarter', label: '분기·단기' };
+      return { key: 'unknown', label: '' };
+    }
+
     function parseSheetRowJS(idx, region, r) {
       const cells = Array.from({ length: 12 }, (_, i) => (r[i] || '').trim());
       const [nameRaw, guRaw, hours, period, url, fee, elig, prio, applyInfo, contact, parking, note] = cells;
@@ -3430,6 +3546,7 @@
 
       const slots = parseTimeSlotsJS(hours, baseName);
       const schedule = parseScheduleDatesJS(hours, period, applyInfo, note, status);
+      const term = parseRentalTermJS(period, note, status);
 
       let parkCat = 'unknown';
       const noPark = ['주차 불가', '주차장 사용 불가', '주차 금지', '차량 출입 금지', '불가', '해당 없음', '차량 이용 금지', '주차장 미개방'];
@@ -3448,7 +3565,7 @@
         lat: coord ? coord.lat : null, lng: coord ? coord.lng : null,
         address: openMeta.address, gymArea: openMeta.gymArea, nearSubway: openMeta.nearSubway || [],
         hours, period, url: cleanUrl, fee, elig, prio, apply: applyInfo, contact, phone, parking, note,
-        status, bballExplicit, bballBanned, is2027, slots, schedule, parkCat
+        status, bballExplicit, bballBanned, is2027, slots, schedule, term, parkCat
       };
     }
 
@@ -3539,9 +3656,12 @@
       modeBtn.classList.toggle('visible', state.slots.size >= 2);
       modeBtn.textContent = state.slotMode === 'or' ? '하나라도 가능 (OR)' : '모두 가능 (AND)';
 
-      // Application month buttons
+      // Application month & rental term buttons
       document.querySelectorAll('#monthGrid .month-btn').forEach(btn => {
         btn.classList.toggle('active', state.months.has(btn.dataset.month));
+      });
+      document.querySelectorAll('#termGrid .term-btn').forEach(btn => {
+        btn.classList.toggle('active', state.terms.has(btn.dataset.term));
       });
 
       // Region tabs
@@ -3646,13 +3766,23 @@
       renderAll();
     });
 
-    // Application month filter toggles
+    // Application month & rental term filter toggles
     document.getElementById('monthGrid').addEventListener('click', e => {
       const btn = e.target.closest('.month-btn');
       if (!btn) return;
       const m = btn.dataset.month;
       if (state.months.has(m)) state.months.delete(m);
       else state.months.add(m);
+      syncChipVisuals();
+      renderAll();
+    });
+
+    document.getElementById('termGrid').addEventListener('click', e => {
+      const btn = e.target.closest('.term-btn');
+      if (!btn) return;
+      const t = btn.dataset.term;
+      if (state.terms.has(t)) state.terms.delete(t);
+      else state.terms.add(t);
       syncChipVisuals();
       renderAll();
     });
@@ -3727,6 +3857,7 @@
       state.slots.clear();
       state.slotMode = 'or';
       state.months.clear();
+      state.terms.clear();
       state.region = '';
       state.parkingOnly = false;
       state.starOnly = false;

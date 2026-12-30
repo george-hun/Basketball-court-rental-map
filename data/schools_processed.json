@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30 12:08",
+    "updatedAt": "2026-12-30 12:12",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -76,6 +76,10 @@
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -140,6 +144,10 @@
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -203,6 +211,10 @@
         "sortKey": 121,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -265,6 +277,10 @@
         "bucket": "1_late",
         "sortKey": 220,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -330,6 +346,10 @@
         "sortKey": 655,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -392,6 +412,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -457,6 +481,10 @@
         "sortKey": 206,
         "nextHint": "2027학년도 공고 1월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -521,6 +549,10 @@
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -584,6 +616,10 @@
         "sortKey": 327,
         "nextHint": "2027학년도 공고는 2월경 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -646,6 +682,10 @@
         "bucket": "1_late",
         "sortKey": 223,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -711,6 +751,10 @@
         "sortKey": 228,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -773,6 +817,10 @@
         "bucket": "1_early",
         "sortKey": 214,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -837,6 +885,10 @@
         "sortKey": 591,
         "nextHint": "다음 공고는 2027년 2월 전후 확인 필요"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -892,6 +944,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -956,6 +1012,10 @@
         "sortKey": 214,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -1019,6 +1079,10 @@
         "sortKey": 205,
         "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1077,6 +1141,10 @@
         "sortKey": 319,
         "nextHint": "2027학년도 공고는 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -1132,6 +1200,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 1월 말 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -1189,6 +1261,10 @@
         "bucket": "1_early",
         "sortKey": 205,
         "nextHint": "2027학년도 공고는 1월 초 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -1253,6 +1329,10 @@
         "sortKey": 214,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -1308,6 +1388,10 @@
         "bucket": "1_late",
         "sortKey": 221,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -1373,6 +1457,10 @@
         "sortKey": 304,
         "nextHint": "2027학년도 공고는 2월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1428,6 +1516,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -1492,6 +1584,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1555,6 +1651,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1617,6 +1717,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -1682,6 +1786,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1744,6 +1852,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -1809,6 +1921,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1873,6 +1989,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -1935,6 +2055,10 @@
         "bucket": "other",
         "sortKey": 633,
         "nextHint": "2027년) 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "quarter",
+        "label": "분기·단기"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -1999,6 +2123,10 @@
         "sortKey": 216,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -2061,6 +2189,10 @@
         "bucket": "other",
         "sortKey": 502,
         "nextHint": "2027학년도 공고는 2~3월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2125,6 +2257,10 @@
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2182,6 +2318,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2237,6 +2377,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2301,6 +2445,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2364,6 +2512,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2419,6 +2571,10 @@
         "bucket": "1_late",
         "sortKey": 221,
         "nextHint": "다음 공고 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2476,6 +2632,10 @@
         "sortKey": 668,
         "nextHint": "2027년 8월경 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2531,6 +2691,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -2588,6 +2752,10 @@
         "sortKey": 207,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -2643,6 +2811,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2700,6 +2872,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2755,6 +2931,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2812,6 +2992,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2867,6 +3051,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -2931,6 +3119,10 @@
         "sortKey": 646,
         "nextHint": "2027년 4월경 확인 필요"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -2993,6 +3185,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -3058,6 +3254,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3121,6 +3321,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 1월 중순 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -3186,6 +3390,10 @@
         "sortKey": 219,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3249,6 +3457,10 @@
         "bucket": "12",
         "sortKey": 108,
         "nextHint": "2027학년도 모집 공고(12월)를 바로 확인"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -3314,6 +3526,10 @@
         "sortKey": 223,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3370,6 +3586,10 @@
         "bucket": "1_early",
         "sortKey": 212,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -3433,6 +3653,10 @@
         "bucket": "12",
         "sortKey": 122,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -3498,6 +3722,10 @@
         "sortKey": 219,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -3562,6 +3790,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3624,6 +3856,10 @@
         "bucket": "1_late",
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -3688,6 +3924,10 @@
         "sortKey": 228,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3751,6 +3991,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3806,6 +4050,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -3871,6 +4119,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -3933,6 +4185,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -3997,6 +4253,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4052,6 +4312,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -4116,6 +4380,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4179,6 +4447,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4241,6 +4513,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -4307,6 +4583,10 @@
         "sortKey": 306,
         "nextHint": "2027학년도 공고는 2월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4370,6 +4650,10 @@
         "sortKey": 205,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -4432,6 +4716,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2월 초 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -4497,6 +4785,10 @@
         "sortKey": 212,
         "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4560,6 +4852,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -4625,6 +4921,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4688,6 +4988,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4743,6 +5047,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -4808,6 +5116,10 @@
         "sortKey": 214,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -4872,6 +5184,10 @@
         "sortKey": 503,
         "nextHint": "2027학년도 공고는 3월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -4934,6 +5250,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -4998,6 +5318,10 @@
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 1월 말 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5054,6 +5378,10 @@
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5109,6 +5437,10 @@
         "bucket": "1_late",
         "sortKey": 222,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -5173,6 +5505,10 @@
         "sortKey": 215,
         "nextHint": "2027학년도 공고는 1월 초 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5228,6 +5564,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -5285,6 +5625,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5341,6 +5685,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -5405,6 +5753,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5460,6 +5812,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -5518,6 +5874,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5573,6 +5933,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -5637,6 +6001,10 @@
         "sortKey": 216,
         "nextHint": "2027학년도 공고는 1월 중 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -5692,6 +6060,10 @@
         "bucket": "1_late",
         "sortKey": 229,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -5755,6 +6127,10 @@
         "bucket": "1_late",
         "sortKey": 223,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -5821,6 +6197,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -5884,6 +6264,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -5949,6 +6333,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6012,6 +6400,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6068,6 +6460,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6123,6 +6519,10 @@
         "bucket": "1_early",
         "sortKey": 205,
         "nextHint": "2027학년도 공고는 12월 말~1월 초 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -6187,6 +6587,10 @@
         "sortKey": 216,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6242,6 +6646,10 @@
         "bucket": "1_late",
         "sortKey": 226,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -6306,6 +6714,10 @@
         "sortKey": 202,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6368,6 +6780,10 @@
         "bucket": "1_early",
         "sortKey": 205,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -6432,6 +6848,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6488,6 +6908,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6543,6 +6967,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -6606,6 +7034,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -6671,6 +7103,10 @@
         "sortKey": 220,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6733,6 +7169,10 @@
         "bucket": "1_early",
         "sortKey": 212,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -6797,6 +7237,10 @@
         "sortKey": 219,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6854,6 +7298,10 @@
         "sortKey": 597,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -6910,6 +7358,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -6976,6 +7428,10 @@
         "sortKey": 230,
         "nextHint": "2027학년도 공고는 2027년 1월 말 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -7038,6 +7494,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7102,6 +7562,10 @@
         "sortKey": 215,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -7164,6 +7628,10 @@
         "bucket": "12",
         "sortKey": 115,
         "nextHint": "올해도 12월 중순이면 새 공고 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7228,6 +7696,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -7290,6 +7762,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7354,6 +7830,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -7409,6 +7889,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7473,6 +7957,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -7536,6 +8024,10 @@
         "sortKey": 115,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -7591,6 +8083,10 @@
         "bucket": "2",
         "sortKey": 306,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7655,6 +8151,10 @@
         "sortKey": 304,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -7718,6 +8218,10 @@
         "sortKey": 226,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -7773,6 +8277,10 @@
         "bucket": "1_early",
         "sortKey": 205,
         "nextHint": "올해도 12월 말 공고 가능성, 2027 공고 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7837,6 +8345,10 @@
         "sortKey": 205,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -7892,6 +8404,10 @@
         "bucket": "1_late",
         "sortKey": 220,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -7957,6 +8473,10 @@
         "sortKey": 205,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -8021,6 +8541,10 @@
         "sortKey": 509,
         "nextHint": "다음 공고는 2027년 3월 예상"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -8077,6 +8601,10 @@
         "sortKey": 219,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8132,6 +8660,10 @@
         "bucket": "1_late",
         "sortKey": 226,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8196,6 +8728,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8251,6 +8787,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8315,6 +8855,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8370,6 +8914,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8434,6 +8982,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8496,6 +9048,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8560,6 +9116,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8622,6 +9182,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8686,6 +9250,10 @@
         "sortKey": 231,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8741,6 +9309,10 @@
         "bucket": "1_late",
         "sortKey": 228,
         "nextHint": "2027년 1월 말 공고 예상"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -8806,6 +9378,10 @@
         "sortKey": 497,
         "nextHint": "2027년 1월 화장실 공사 예정"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8870,6 +9446,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8933,6 +9513,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -8988,6 +9572,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -9053,6 +9641,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9117,6 +9709,10 @@
         "sortKey": 223,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -9172,6 +9768,10 @@
         "bucket": "2",
         "sortKey": 323,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -9236,6 +9836,10 @@
         "sortKey": 516,
         "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9291,6 +9895,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 2월 초 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -9355,6 +9963,10 @@
         "sortKey": 228,
         "nextHint": "2027학년도 공고는 2027년 1월 말 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9417,6 +10029,10 @@
         "bucket": "12",
         "sortKey": 109,
         "nextHint": "2027학년도 접수는 마감"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -9482,6 +10098,10 @@
         "sortKey": 303,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9538,6 +10158,10 @@
         "sortKey": 221,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9593,6 +10217,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -9657,6 +10285,10 @@
         "sortKey": 320,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -9719,6 +10351,10 @@
         "bucket": "1_late",
         "sortKey": 216,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -9783,6 +10419,10 @@
         "sortKey": 228,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9846,6 +10486,10 @@
         "sortKey": 515,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -9908,6 +10552,10 @@
         "bucket": "other",
         "sortKey": 511,
         "nextHint": "2027학년도 공고는 홈페이지 검색에 없음 → 전화 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -9973,6 +10621,10 @@
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -10037,6 +10689,10 @@
         "sortKey": 221,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -10099,6 +10755,10 @@
         "bucket": "2",
         "sortKey": 309,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -10164,6 +10824,10 @@
         "sortKey": 220,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -10227,6 +10891,10 @@
         "sortKey": 303,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -10283,6 +10951,10 @@
         "bucket": "1_early",
         "sortKey": 212,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -10348,6 +11020,10 @@
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -10410,6 +11086,10 @@
         "bucket": "1_early",
         "sortKey": 213,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -10475,6 +11155,10 @@
         "sortKey": 205,
         "nextHint": "2027학년도 공고가 곧 올라올 시기 (2026년 12월 말~2027년 1월 확인"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -10537,6 +11221,10 @@
         "bucket": "2",
         "sortKey": 309,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -10603,6 +11291,10 @@
         "sortKey": 222,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -10666,6 +11358,10 @@
         "bucket": "1_late",
         "sortKey": 222,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -10731,6 +11427,10 @@
         "sortKey": 206,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -10795,6 +11495,10 @@
         "sortKey": 214,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -10850,6 +11554,10 @@
         "bucket": "2",
         "sortKey": 310,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -10913,6 +11621,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -10980,6 +11692,10 @@
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -11042,6 +11758,10 @@
         "bucket": "1_early",
         "sortKey": 215,
         "nextHint": ""
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -11106,6 +11826,10 @@
         "sortKey": 497,
         "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -11162,6 +11886,10 @@
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -11217,6 +11945,10 @@
         "bucket": "1_late",
         "sortKey": 216,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -11281,6 +12013,10 @@
         "sortKey": 108,
         "nextHint": "2027학년도 공고는 2026년 12월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -11344,6 +12080,10 @@
         "sortKey": 215,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -11399,6 +12139,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -11463,6 +12207,10 @@
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -11518,6 +12266,10 @@
         "bucket": "other",
         "sortKey": 518,
         "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -11582,6 +12334,10 @@
         "sortKey": 498,
         "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -11644,6 +12400,10 @@
         "bucket": "1_late",
         "sortKey": 221,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -11708,6 +12468,10 @@
         "sortKey": 106,
         "nextHint": ""
       },
+      "term": {
+        "key": "quarter",
+        "label": "분기·단기"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -11763,6 +12527,10 @@
         "bucket": "1_early",
         "sortKey": 207,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -11820,6 +12588,10 @@
         "sortKey": 220,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -11876,6 +12648,10 @@
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -11931,6 +12707,10 @@
         "bucket": "1_late",
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -11995,6 +12775,10 @@
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12051,6 +12835,10 @@
         "sortKey": 118,
         "nextHint": "2027학년도 공고는 아직 검색 안 됨 → 지금 바로 전화 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12106,6 +12894,10 @@
         "bucket": "other",
         "sortKey": 505,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -12170,6 +12962,10 @@
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12225,6 +13021,10 @@
         "bucket": "1_late",
         "sortKey": 229,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -12288,6 +13088,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -12353,6 +13157,10 @@
         "sortKey": 223,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12415,6 +13223,10 @@
         "bucket": "other",
         "sortKey": 512,
         "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -12480,6 +13292,10 @@
         "sortKey": 509,
         "nextHint": "2027학년도 공고는 2027년 3월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12543,6 +13359,10 @@
         "sortKey": 302,
         "nextHint": ""
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12598,6 +13418,10 @@
         "bucket": "1_early",
         "sortKey": 213,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -12662,6 +13486,10 @@
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12724,6 +13552,10 @@
         "bucket": "1_early",
         "sortKey": 212,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -12789,6 +13621,10 @@
         "sortKey": 222,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12844,6 +13680,10 @@
         "bucket": "2",
         "sortKey": 325,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -12901,6 +13741,10 @@
         "sortKey": 229,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -12956,6 +13800,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -13013,6 +13861,10 @@
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13068,6 +13920,10 @@
         "bucket": "1_late",
         "sortKey": 226,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -13125,6 +13981,10 @@
         "bucket": "other",
         "sortKey": 520,
         "nextHint": "2027학년도 공고는 2027년 1~3월 확인 필요"
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -13190,6 +14050,10 @@
         "sortKey": 220,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13245,6 +14109,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -13310,6 +14178,10 @@
         "sortKey": 212,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13374,6 +14246,10 @@
         "sortKey": 306,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13430,6 +14306,10 @@
         "sortKey": 544,
         "nextHint": "2027학년도 공고는 2027년 1~4월 확인 필요"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13485,6 +14365,10 @@
         "bucket": "2",
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -13549,6 +14433,10 @@
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13612,6 +14500,10 @@
         "bucket": "2",
         "sortKey": 323,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -13678,6 +14570,10 @@
         "sortKey": 302,
         "nextHint": "2027학년도 공고는 2027년 1~2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13733,6 +14629,10 @@
         "bucket": "1_early",
         "sortKey": 202,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -13797,6 +14697,10 @@
         "sortKey": 320,
         "nextHint": "2027학년도 공고는 2027년 2월 확인 필요"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13854,6 +14758,10 @@
         "bucket": "1_late",
         "sortKey": 219,
         "nextHint": "2027학년도 공고는 2027년 1월 확인 필요"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -13923,6 +14831,10 @@
         "sortKey": 654,
         "nextHint": "2027 상반기는 2027년 2월 초 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -13978,6 +14890,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -14042,6 +14958,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14097,6 +15017,10 @@
         "bucket": "other",
         "sortKey": 667,
         "nextHint": "2027 상반기는 2027년 2월 초 확인"
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -14161,6 +15085,10 @@
         "sortKey": 230,
         "nextHint": "2027 상반기는 2027년 1월 말~2월 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14217,6 +15145,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14272,6 +15204,10 @@
         "bucket": "12",
         "sortKey": 118,
         "nextHint": "2027년 신청 안내 올라옴"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -14336,6 +15272,10 @@
         "sortKey": 306,
         "nextHint": "2027학년도는 2027년 2월 초 확인"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14392,6 +15332,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14447,6 +15391,10 @@
         "bucket": "other",
         "sortKey": 667,
         "nextHint": ""
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -14511,6 +15459,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14574,6 +15526,10 @@
         "sortKey": 9999,
         "nextHint": "2027 모집 여부·시기 전화 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14630,6 +15586,10 @@
         "sortKey": 666,
         "nextHint": "2027년 2월 초 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -14685,6 +15645,10 @@
         "bucket": "other",
         "sortKey": 758,
         "nextHint": ""
+      },
+      "term": {
+        "key": "quarter",
+        "label": "분기 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -14749,6 +15713,10 @@
         "sortKey": 655,
         "nextHint": "2027년 2월 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -14804,6 +15772,10 @@
         "bucket": "1_late",
         "sortKey": 229,
         "nextHint": "2027년 1월 확인"
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -14861,6 +15833,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -14916,6 +15892,10 @@
         "bucket": "other",
         "sortKey": 653,
         "nextHint": "2027년 2월 초 확인"
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -14974,6 +15954,10 @@
         "sortKey": 652,
         "nextHint": "2027년 2월 초 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -15029,6 +16013,10 @@
         "bucket": "other",
         "sortKey": 537,
         "nextHint": ""
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -15093,6 +16081,10 @@
         "sortKey": 230,
         "nextHint": "2027년 1월 말 확인"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -15150,6 +16142,10 @@
         "sortKey": 306,
         "nextHint": "2027년 2월 초 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -15206,6 +16202,10 @@
         "sortKey": 9999,
         "nextHint": "2027년 2월 초 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -15261,6 +16261,10 @@
         "bucket": "12",
         "sortKey": 114,
         "nextHint": "2027 상반기 접수 마감"
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -15325,6 +16329,10 @@
         "sortKey": 666,
         "nextHint": "2027년 2월 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -15380,6 +16388,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -15444,6 +16456,10 @@
         "sortKey": 661,
         "nextHint": "2027년 2월 초 확인"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -15499,6 +16515,10 @@
         "bucket": "other",
         "sortKey": 608,
         "nextHint": ""
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -15556,6 +16576,10 @@
         "sortKey": 309,
         "nextHint": "2027년 2월 확인"
       },
+      "term": {
+        "key": "year",
+        "label": "연 대관"
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -15611,6 +16635,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -15668,6 +16696,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -15733,6 +16765,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -15788,6 +16824,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -15852,6 +16892,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -15915,6 +16959,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -15970,6 +17018,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -16028,6 +17080,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -16083,6 +17139,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -16147,6 +17207,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -16202,6 +17266,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -16259,6 +17327,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -16314,6 +17386,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -16371,6 +17447,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -16427,6 +17507,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -16482,6 +17566,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -16546,6 +17634,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -16602,6 +17694,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -16657,6 +17753,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -16721,6 +17821,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -16776,6 +17880,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -16833,6 +17941,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -16898,6 +18010,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -16960,6 +18076,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17024,6 +18144,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17079,6 +18203,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17136,6 +18264,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "no",
       "nearSubway": [
         {
@@ -17191,6 +18323,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "no",
       "nearSubway": [
@@ -17248,6 +18384,10 @@
         "sortKey": 658,
         "nextHint": "2027 모집 전 (다음 공고 2월 예상"
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17303,6 +18443,10 @@
         "bucket": "other",
         "sortKey": 694,
         "nextHint": "2027 모집 전 (다음 공고 2월 예상"
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17360,6 +18504,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17415,6 +18563,10 @@
         "bucket": "other",
         "sortKey": 659,
         "nextHint": "2027 모집 전 (다음 공고 1월 말~2월 예상"
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17472,6 +18624,10 @@
         "sortKey": 601,
         "nextHint": ""
       },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17527,6 +18683,10 @@
         "bucket": "other",
         "sortKey": 761,
         "nextHint": "3~5월분 공고 2월 초 예상"
+      },
+      "term": {
+        "key": "quarter",
+        "label": "분기 대관"
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17584,6 +18744,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17639,6 +18803,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17696,6 +18864,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17751,6 +18923,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -17808,6 +18984,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17863,6 +19043,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -17920,6 +19104,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -17975,6 +19163,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -18032,6 +19224,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -18087,6 +19283,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -18144,6 +19344,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -18199,6 +19403,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -18256,6 +19464,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -18312,6 +19524,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -18367,6 +19583,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -18425,6 +19645,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -18480,6 +19704,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
@@ -18537,6 +19765,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "ok",
       "nearSubway": [
         {
@@ -18592,6 +19824,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "half",
+        "label": "반기 대관"
       },
       "parkCat": "no",
       "nearSubway": [
@@ -18649,6 +19885,10 @@
         "sortKey": 9999,
         "nextHint": ""
       },
+      "term": {
+        "key": "unknown",
+        "label": ""
+      },
       "parkCat": "unknown",
       "nearSubway": [
         {
@@ -18704,6 +19944,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "ok",
       "nearSubway": [
@@ -18761,6 +20005,10 @@
         "bucket": "none",
         "sortKey": 9999,
         "nextHint": ""
+      },
+      "term": {
+        "key": "unknown",
+        "label": ""
       },
       "parkCat": "unknown",
       "nearSubway": [
