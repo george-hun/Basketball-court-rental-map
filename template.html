@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>서울·과천·군포·의왕 학교 체육관 대관 지도</title>
+  <title>서울·과천·군포·의왕·성남 학교 체육관 대관 지도</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -634,7 +634,7 @@
 
     .region-tabs {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 3.5px;
       margin-bottom: 5px;
     }
@@ -2158,12 +2158,12 @@
             <div class="brand-text">
               <h1>수도권 학교 체육관 지도</h1>
               <div class="brand-meta">
-                <span id="metaSummary">서울·과천·군포·의왕 · 312개교</span>
+                <span id="metaSummary">서울·과천·군포·의왕·성남 · 459개교</span>
               </div>
             </div>
           </div>
           <div class="header-actions">
-            <button class="icon-pill-btn" id="syncBtn" title="구글 시트 공고정리 탭에서 최신 내용을 불러옵니다">
+            <button class="icon-pill-btn" id="syncBtn" title="구글 시트 5개 탭에서 최신 내용을 불러옵니다">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
               최신화
             </button>
@@ -2265,9 +2265,10 @@
           <div class="region-tabs" id="regionTabs">
             <button class="region-btn active" data-region="">전체 <span class="rcnt" id="rcnt-all"></span></button>
             <button class="region-btn" data-region="서울">서울 <span class="rcnt" id="rcnt-서울"></span></button>
-            <button class="region-btn" data-region="과천시">과천 <span class="rcnt" id="rcnt-과천시"></span></button>
+            <button class="region-btn" data-region="성남시">성남 <span class="rcnt" id="rcnt-성남시"></span></button>
             <button class="region-btn" data-region="군포시">군포 <span class="rcnt" id="rcnt-군포시"></span></button>
             <button class="region-btn" data-region="의왕시">의왕 <span class="rcnt" id="rcnt-의왕시"></span></button>
+            <button class="region-btn" data-region="과천시">과천 <span class="rcnt" id="rcnt-과천시"></span></button>
           </div>
           <div class="filter-select-row">
             <select class="select-gu" id="guSelect" aria-label="자치구 선택">
@@ -2317,9 +2318,10 @@
         <div class="mobile-chips" id="mobileQuickChips">
           <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
           <button class="chip" data-mregion="서울">서울</button>
-          <button class="chip" data-mregion="과천시">과천</button>
+          <button class="chip" data-mregion="성남시">성남</button>
           <button class="chip" data-mregion="군포시">군포</button>
           <button class="chip" data-mregion="의왕시">의왕</button>
+          <button class="chip" data-mregion="과천시">과천</button>
           <button class="chip" data-mslot="weekday">평일</button>
           <button class="chip" data-mslot="weekday22">🌙 평일 ~22시</button>
           <button class="chip" data-mslot="satAm">토 오전</button>
@@ -2374,7 +2376,7 @@
           <button class="map-tool-btn" id="btnFitVisible" title="표시된 학교에 지도 맞추기">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
           </button>
-          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·과천·군포·의왕)">
+          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·과천·군포·의왕·성남)">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
           </button>
         </div>
@@ -2421,19 +2423,19 @@
       '1': '#0052A4', '2': '#00A84D', '3': '#EF7C1C', '4': '#00A5DE',
       '5': '#996CAC', '6': '#CD7C2F', '7': '#747F00', '8': '#E6186C', '9': '#BDB092',
       '신분당': '#D4003B', '경의': '#77C4A3', '수인': '#F5A200', '공항': '#0090D2',
-      '경춘': '#0C8E72', '우이': '#B7C452', '신림': '#6789CA', '서해': '#81A914',
-      '김포': '#AD8605', 'GTX': '#9A6292'
+      '경춘': '#0C8E72', '경강': '#0054A6', '우이': '#B7C452', '신림': '#6789CA',
+      '서해': '#81A914', '김포': '#AD8605', 'GTX': '#9A6292'
     };
 
     const SUBWAY_SHORT = {
       '신분당': '신분', '경의': '경의', '수인': '수인', '공항': '공항',
-      '경춘': '경춘', '우이': '우이', '신림': '신림', '서해': '서해',
-      '김포': '김포', 'GTX': 'GTX'
+      '경춘': '경춘', '경강': '경강', '우이': '우이', '신림': '신림',
+      '서해': '서해', '김포': '김포', 'GTX': 'GTX'
     };
 
     const SUBWAY_DATA = EMBEDDED_DATA.subway || { stations: [], tracks: [] };
 
-    const SEOUL_CENTER = [37.500, 126.975];
+    const SEOUL_CENTER = [37.485, 127.015];
     const SEOUL_ZOOM = 11;
 
     // App State
@@ -2443,8 +2445,14 @@
     const openMetaLookup = new Map();
     schools.forEach(s => {
       const k = normName(s.baseName);
-      if (s.lat != null && s.lng != null) coordsLookup.set(k, { lat: s.lat, lng: s.lng });
-      openMetaLookup.set(k, { address: s.address, gymArea: s.gymArea, nearSubway: s.nearSubway || [], sheetColor: s.sheetColor || '#ffffff' });
+      const rk = `${s.region}:${k}`;
+      if (s.lat != null && s.lng != null) {
+        coordsLookup.set(rk, { lat: s.lat, lng: s.lng });
+        coordsLookup.set(k, { lat: s.lat, lng: s.lng });
+      }
+      const metaObj = { address: s.address, gymArea: s.gymArea, nearSubway: s.nearSubway || [], sheetColor: s.sheetColor || '#ffffff' };
+      openMetaLookup.set(rk, metaObj);
+      openMetaLookup.set(k, metaObj);
     });
 
     const state = {
@@ -2818,7 +2826,7 @@
       const prev = sel.value;
 
       // Update region counts
-      const regCounts = { '서울': 0, '과천시': 0, '군포시': 0, '의왕시': 0 };
+      const regCounts = { '서울': 0, '성남시': 0, '과천시': 0, '군포시': 0, '의왕시': 0 };
       schools.forEach(s => { if (regCounts[s.region] != null) regCounts[s.region]++; });
       document.getElementById('rcnt-all').textContent = schools.length;
       Object.keys(regCounts).forEach(r => {
@@ -2827,7 +2835,7 @@
       });
 
       const targetSchools = state.region ? schools.filter(s => s.region === state.region) : schools;
-      const byReg = { '서울': {}, '과천시': {}, '군포시': {}, '의왕시': {} };
+      const byReg = { '서울': {}, '성남시': {}, '과천시': {}, '군포시': {}, '의왕시': {} };
       targetSchools.forEach(s => {
         if (s.gu && byReg[s.region]) byReg[s.region][s.gu] = (byReg[s.region][s.gu] || 0) + 1;
       });
@@ -2839,8 +2847,8 @@
 
       let html = `<option value="">${state.region ? state.region + ' 전체' : '전체 자치구·시'} (${targetSchools.length})</option>`;
       if (!state.region) {
-        const gg = { ...byReg['군포시'], ...byReg['의왕시'], ...byReg['과천시'] };
-        if (Object.keys(gg).length) html += `<optgroup label="경기도 (군포·의왕·과천)">${makeOpts(gg)}</optgroup>`;
+        const gg = { ...byReg['성남시'], ...byReg['군포시'], ...byReg['의왕시'], ...byReg['과천시'] };
+        if (Object.keys(gg).length) html += `<optgroup label="경기도 (성남·군포·의왕·과천)">${makeOpts(gg)}</optgroup>`;
         if (Object.keys(byReg['서울']).length) html += `<optgroup label="서울특별시">${makeOpts(byReg['서울'])}</optgroup>`;
       } else {
         html += makeOpts(byReg[state.region] || {});
@@ -3348,16 +3356,16 @@
       let weekday = false, weekday22 = false, satAm = false, satPm = false, sunAm = false, sunPm = false;
       const lines = (hours || '').split('\n').map(l => l.trim()).filter(Boolean);
       for (const ln of lines) {
-        const lnPos = ln.replace(/\([^)]*(?:제외|불가|미개방|없음|휴관)[^)]*\)/g, '');
-        const negSatAm = /토요일?\s*오전\s*(?:제외|불가|미개방|없음)/.test(ln);
-        const negSat = /(?:^|[\s·,/(])토(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)/.test(ln) || /토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)/.test(ln) || /화~일[·\s]*공휴일\s*미개방/.test(ln) || /평일?[·\s]*토\s*미개방/.test(ln);
-        const negSun = /(?:^|[\s·,/(])일(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)/.test(ln) || /토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)/.test(ln) || /화~일[·\s]*공휴일\s*미개방/.test(ln);
-        const negWk = /평일?(?:[·\s]*토|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|칸은\s*비어)/.test(ln);
+        const lnPos = ln.replace(/\([^)]*(?:제외|불가|미개방|없음|휴관|휴무)[^)]*\)/g, '');
+        const negSatAm = /토요일?\s*오전\s*(?:제외|불가|미개방|없음|휴무)/.test(ln);
+        const negSat = /(?:^|[\s·,/(])토(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)/.test(ln) || /토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)/.test(ln) || /화~일[·\s]*공휴일\s*미개방/.test(ln) || /평일?[·\s]*토\s*미개방/.test(ln);
+        const negSun = /(?:^|[\s·,/(])일(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)/.test(ln) || /토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)/.test(ln) || /화~일[·\s]*공휴일\s*미개방/.test(ln);
+        const negWk = /평일?(?:[·\s]*토|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무|칸은\s*비어)/.test(ln);
 
         const clauses = lnPos.split(/\s*\/\s*(?=(?:평일|평\s|월|화|수|목|금|토|일|주말|공휴일))/);
         for (let cl of clauses) {
-          if (/(?:확인\s*필요|확인\s*안\s*됨|대관\s*없음|모집\s*없음|개방\s*시간\s*없음|불가|미개방|비어\s*있음|없음|제외|휴관)/.test(cl)) {
-            cl = cl.split(',').filter(p => !/(?:불가|미개방|비어|없음|제외|휴관|확인\s*안\s*됨|확인\s*필요)/.test(p)).join(' ');
+          if (/(?:확인\s*필요|확인\s*안\s*됨|대관\s*없음|모집\s*없음|개방\s*시간\s*없음|불가|미개방|비어\s*있음|없음|제외|휴관|휴무)/.test(cl)) {
+            cl = cl.split(',').filter(p => !/(?:불가|미개방|비어|없음|제외|휴관|휴무|확인\s*안\s*됨|확인\s*필요)/.test(p)).join(' ');
           }
           if (!cl.trim()) continue;
 
@@ -3412,14 +3420,14 @@
       return { weekday, weekday22, satAm, satPm, sunAm, sunPm };
     }
 
-    function parseScheduleDatesJS(hours, period, applyTxt, noteTxt, status) {
+    function parseScheduleDatesJS(hours, period, applyTxt, noteTxt, status, scheduleRaw = '', applyMonthHint = '') {
       if (status === 'no_notice' || period.includes('장기 모집 공고 없음') || period.includes('모집 공고 없음')) {
         return { postDate: '', applyRange: '', applyMethod: '', bucket: 'none', sortKey: 9999, nextHint: '' };
       }
 
-      const combinedPost = `${noteTxt}\n${applyTxt}`;
+      const combinedPost = [scheduleRaw, noteTxt, applyTxt].filter(Boolean).join('\n');
       let postM = combinedPost.match(/(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?\s*(?:공고|안내)?\s*게시/);
-      if (!postM) postM = combinedPost.match(/게시\s*\(?\s*(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?/);
+      if (!postM) postM = combinedPost.match(/게시\s*\(?\s*(?:(?:상반기|하반기)\s*)?(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?/);
       if (!postM) postM = noteTxt.match(/(\d{4})년\s*(\d{1,2})월\s*MOU/);
       let postDate = '', postMonth = null, postDay = null;
       if (postM) {
@@ -3433,8 +3441,9 @@
       }
 
       let applyRange = '', appMonth = null, appDay = null;
-      const firstLines = (applyTxt || '').split('\n').slice(0, 2).join(' ');
-      const m1 = firstLines.match(/(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?\s*[~～-]\s*(?:(\d{2,4})\s*[.\-년]\s*)?(?:(\d{1,2})\s*[.\-월]\s*)?(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?/);
+      const applyLines = (applyTxt || '').split('\n').slice(0, 4).join(' ');
+      const firstLines = [(scheduleRaw || '').replace(/\n/g, ' '), applyLines].filter(Boolean).join(' ');
+      const m1 = firstLines.match(/(?:(\d{2,4})\s*[.\-년]\s*(?=\d{1,2}\s*[.\-월]\s*\d{1,2}))?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?\s*[~～-]\s*(?:(\d{2,4})\s*[.\-년]\s*(?=\d{1,2}\s*[.\-월]\s*\d{1,2}))?(?:(\d{1,2})\s*[.\-월]\s*)?(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?/);
       if (m1) {
         let [, y1, mo1, d1, , mo2, d2] = m1;
         const mo1I = parseInt(mo1, 10), d1I = parseInt(d1, 10), d2I = parseInt(d2, 10);
@@ -3450,14 +3459,16 @@
           appDay = d1I;
         }
       } else {
-        const m2 = firstLines.match(/(?:매년\s*)?(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?\s*(?:까지|마감)/);
+        const m2 = firstLines.match(/(?:매년\s*)?(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?\s*(?:까지|마감|부터)/);
         const mMo = firstLines.match(/(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})월\s*(초|중순|말)?\s*(?:마감|접수|까지)/);
         if (m2) {
           const [, y1, mo1, d1] = m2;
           const mo1I = parseInt(mo1, 10), d1I = parseInt(d1, 10);
           if (mo1I >= 1 && mo1I <= 12 && d1I >= 1 && d1I <= 31) {
             const prefix = y1 ? (y1.slice(-2) + '.') : (m2[0].includes('매년') ? '매년 ' : '');
-            applyRange = `${prefix}~${mo1I}.${d1I}`;
+            const suffix = m2[0].includes('부터') ? '~' : '';
+            const lead = m2[0].includes('부터') ? '' : '~';
+            applyRange = `${prefix}${lead}${mo1I}.${d1I}${suffix}`;
             appMonth = mo1I;
             appDay = d1I;
           }
@@ -3476,11 +3487,15 @@
       }
 
       const hasEmail = /이메일|메일|온라인|전자|@|시체육회/.test(applyTxt);
-      const hasVisit = /방문|직접\s*제출|행정실\s*제출/.test(applyTxt);
+      const hasVisit = /방문|직접\s*제출|행정실\s*제출|인편/.test(applyTxt);
       const applyMethod = (hasEmail && hasVisit) ? '방문·온라인' : hasEmail ? (applyTxt.includes('온라인') ? '온라인·이메일' : '이메일 접수') : hasVisit ? '방문 접수만' : '';
 
-      const nextM = noteTxt.match(/((?:2027|올해도)[^.\n]*?(?:확인(?:\s*필요)?|예정|마감|올라옴))/);
-      const nextHint = nextM ? nextM[1].trim() : '';
+      const nextM = noteTxt.match(/((?:2027|올해도|다음\s*공고|다음\s*분기|3~5월분)[^.\n/]*?(?:확인(?:\s*필요)?|예정|예상|마감|올라옴))/);
+      let nextHint = nextM ? nextM[1].trim() : '';
+      if (applyMonthHint && applyMonthHint !== '확인 안 됨' && !/^\d{1,2}월\s*\d{1,2}일$/.test(applyMonthHint) && !/^Date\(/.test(applyMonthHint)) {
+        if (!nextHint) nextHint = `정기 접수 시기: ${applyMonthHint}`;
+        else if (!nextHint.includes(applyMonthHint)) nextHint = `${nextHint} · 정기 접수: ${applyMonthHint}`;
+      }
 
       const refM = appMonth || postMonth;
       const refD = appDay || postDay || 15;
@@ -3504,7 +3519,7 @@
       if (status === 'no_notice' || p.includes('장기 모집 공고 없음') || p.includes('모집 공고 없음') || !p || p === '-' || p === '확인 안 됨') {
         return { key: 'unknown', label: '' };
       }
-      if (/분기|4분기|3개월\s*단위|1~2월분|3~5월분/.test(p) || /분기별|3~5월분\s*공고|4분기\s*공고/.test(note || '')) {
+      if (/분기|4분기|3개월\s*단위|1~2월분|3~5월분/.test(p) || /분기별|분기\s*모집|분기\s*공고|3~5월분\s*공고|4분기\s*공고/.test(note || '')) {
         return { key: 'quarter', label: '분기 대관' };
       }
       if (/반기|상반기|하반기|상·하반기|6개월\s*단위|상반기\s*3~8월|하반기\s*9~2월/.test(p) || /반기\s*단위|상·하반기\s*모집/.test(note || '')) {
@@ -3518,7 +3533,9 @@
         if (months >= 9) return { key: 'year', label: '연 대관' };
         if (months >= 5 && months <= 8) return { key: 'half', label: '반기 대관' };
         if (months >= 1 && months <= 4) {
-          return p.includes('겨울방학 공사') ? { key: 'half', label: '반기 대관' } : { key: 'quarter', label: '분기·단기' };
+          return (p.includes('겨울방학 공사') || p.includes('12월 공사') || (note || '').includes('공사로 불가'))
+            ? { key: 'half', label: '반기 대관' }
+            : { key: 'quarter', label: '분기·단기' };
         }
       }
       if (/연간|연중|1년|12개월|매년|202\d학년도(?!\s*하반기|\s*상반기)/.test(p)) return { key: 'year', label: '연 대관' };
@@ -3535,9 +3552,18 @@
       }
     };
 
-    function parseSheetRowJS(idx, region, r) {
-      const cells = Array.from({ length: 12 }, (_, i) => (r[i] || '').trim());
-      const [nameRaw, guRaw, hours, period, url, fee, elig, prio, applyInfo, contact, parking, note] = cells;
+    function parseSheetRowJS(idx, region, r, headers = []) {
+      const is14Col = headers.some(h => h.includes('공고 게시일')) || (r.length >= 13 && !(r[4] || '').trim().startsWith('http'));
+      let nameRaw, guRaw, hours, period, scheduleRaw, url, fee, elig, prio, applyInfo, contact, parking, note, applyMonthHint;
+      if (is14Col) {
+        const c = Array.from({ length: 14 }, (_, i) => (r[i] || '').trim());
+        [nameRaw, guRaw, hours, period, scheduleRaw, url, fee, elig, prio, applyInfo, contact, parking, note, applyMonthHint] = c;
+      } else {
+        const c = Array.from({ length: 12 }, (_, i) => (r[i] || '').trim());
+        [nameRaw, guRaw, hours, period, url, fee, elig, prio, applyInfo, contact, parking, note] = c;
+        scheduleRaw = '';
+        applyMonthHint = '';
+      }
       const nameClean = nameRaw.replace(/\s*\n\s*/g, ' ').trim();
       const baseName = nameClean.replace(/\s*\([^)]*\)\s*/g, '').trim();
       const tagMatch = nameClean.match(/\(([^)]+)\)/);
@@ -3547,7 +3573,18 @@
       const guBase = guParts[0] || region;
       let dong = guParts[1] || '';
       if (dong.includes('확인 안 됨')) dong = '';
-      const gu = (region === '안양시' && !guBase.startsWith('안양')) ? `안양 ${guBase}` : guBase;
+      let gu = guBase;
+      if (region === '성남시') {
+        const mSn = dong.match(/^(분당구|수정구|중원구)(?:\s+(.+))?$/);
+        if (mSn) {
+          gu = `성남 ${mSn[1]}`;
+          dong = (mSn[2] || '').trim();
+        } else if (['분당구', '수정구', '중원구'].includes(guBase)) {
+          gu = `성남 ${guBase}`;
+        }
+      } else if (region === '안양시' && !guBase.startsWith('안양')) {
+        gu = `안양 ${guBase}`;
+      }
 
       let level = '기타';
       if (baseName.endsWith('초등학교')) level = '초';
@@ -3556,8 +3593,9 @@
       else if (baseName.endsWith('학교')) level = '특수';
 
       const cn = normName(baseName);
-      const coord = coordsLookup.get(cn) || null;
-      const openMeta = openMetaLookup.get(cn) || { address: '', gymArea: '', nearSubway: [], sheetColor: '#ffffff' };
+      const rk = `${region}:${cn}`;
+      const coord = coordsLookup.get(rk) || coordsLookup.get(cn) || null;
+      const openMeta = openMetaLookup.get(rk) || openMetaLookup.get(cn) || { address: '', gymArea: '', nearSubway: [], sheetColor: '#ffffff' };
       const sheetColor = openMeta.sheetColor || '#ffffff';
       const phoneM = contact.match(/0\d{1,2}-\d{3,4}-\d{4}/);
       const phone = phoneM ? phoneM[0] : '';
@@ -3603,8 +3641,8 @@
         else if (hours.includes('체육관 미개방') || note.includes('체육관 미개방')) excludeReason = '체육관 미개방';
         else if (hours.includes('체육관 대관 없음') || hours.includes('체육관 장기 모집 없음') || hours.includes('체육관 개방 시간 없음')) excludeReason = '체육관 대관 없음';
         else if (note.includes('장기대여 불가')) excludeReason = '장기대여 불가';
-        else if (/농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가/.test(fullNf)) excludeReason = '농구 불가';
-        else if (/접수\s*마감/.test(note)) excludeReason = '접수 마감';
+        else if (/농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만/.test(fullNf)) excludeReason = '농구 불가';
+        else if (/(?:상반기|하반기|\d~\d월분|접수)\s*마감/.test(note)) excludeReason = note.match(/(?:상반기|하반기|\d~\d월분|접수)\s*마감/)[0];
         else if (sheetColor === '#ff0000') excludeReason = '시트 제외(빨강)';
       }
 
@@ -3619,7 +3657,7 @@
       }
 
       const slots = parseTimeSlotsJS(hours, baseName);
-      const schedule = parseScheduleDatesJS(hours, period, applyInfo, finalNote, status);
+      const schedule = parseScheduleDatesJS(hours, period, applyInfo, finalNote, status, scheduleRaw, applyMonthHint);
       const term = parseRentalTermJS(period, finalNote, status);
 
       let parkCat = 'unknown';
@@ -3654,9 +3692,16 @@
           clearTimeout(timer);
           cleanup();
           if (!resp || resp.status !== 'ok' || !resp.table || !resp.table.rows) return reject(new Error('bad resp'));
-          const rawRows = resp.table.rows.map(r => (r.c || []).map(c => (c && c.v != null) ? String(c.v) : ''));
-          const dataRows = (rawRows[0] && rawRows[0][0] === '학교명') ? rawRows.slice(1) : rawRows;
-          resolve(dataRows.filter(r => r[0] && r[0].trim()));
+          const colLabels = (resp.table.cols || []).map(c => (c && c.label) ? String(c.label).trim() : '');
+          const rawRows = resp.table.rows.map(r => (r.c || []).map(c => {
+            if (!c) return '';
+            if (typeof c.v === 'string' && c.v.startsWith('Date(') && c.f) return String(c.f);
+            return c.v != null ? String(c.v) : (c.f != null ? String(c.f) : '');
+          }));
+          const firstIsHeader = rawRows[0] && rawRows[0][0] === '학교명';
+          const headers = firstIsHeader ? rawRows[0].map(h => h.trim()) : colLabels;
+          const dataRows = firstIsHeader ? rawRows.slice(1) : rawRows;
+          resolve({ headers, rows: dataRows.filter(r => r[0] && r[0].trim()) });
         };
         script.onerror = () => { clearTimeout(timer); cleanup(); reject(new Error('network')); };
         script.src = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?gid=${gid}&tqx=responseHandler:${cbName}&_=${Date.now()}`;
@@ -3672,12 +3717,12 @@
       try {
         const { sheetId, tabs } = EMBEDDED_DATA.meta;
         const tabList = tabs || [{ region: '서울', gid: '685776717' }];
-        const results = await Promise.all(tabList.map(t => fetchTabJsonp(sheetId, t.gid).then(rows => ({ region: t.region, rows }))));
+        const results = await Promise.all(tabList.map(t => fetchTabJsonp(sheetId, t.gid).then(({ headers, rows }) => ({ region: t.region, headers, rows }))));
         const updated = [];
         let seq = 0;
-        for (const { region, rows } of results) {
+        for (const { region, headers, rows } of results) {
           for (const r of rows) {
-            updated.push(parseSheetRowJS(seq++, region, r));
+            updated.push(parseSheetRowJS(seq++, region, r, headers));
           }
         }
         const noCoordCount = updated.filter(s => s.lat == null).length;
@@ -3689,7 +3734,7 @@
         const now = new Date();
         const hh = String(now.getHours()).padStart(2, '0');
         const mm = String(now.getMinutes()).padStart(2, '0');
-        document.getElementById('metaSummary').textContent = `서울·과천·군포·의왕 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
+        document.getElementById('metaSummary').textContent = `서울·과천·군포·의왕·성남 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
 
         if (state.selectedId != null) {
           const cur = schools.find(s => s.id === state.selectedId);
@@ -4032,7 +4077,7 @@
     // Sync button & sheet link
     document.getElementById('syncBtn').addEventListener('click', syncFromGoogleSheet);
     document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=685776717#gid=685776717`;
-    document.getElementById('metaSummary').textContent = `서울·과천·군포·의왕 · ${schools.length}개교`;
+    document.getElementById('metaSummary').textContent = `서울·과천·군포·의왕·성남 · ${schools.length}개교`;
 
     // Keyboard shortcuts
     document.addEventListener('keydown', e => {

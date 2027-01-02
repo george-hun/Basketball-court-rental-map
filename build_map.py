@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-서울·과천·군포·의왕 학교 체육관 대관 지도 빌더
-(구글 시트 공고정리 + 과천시 + 군포시 + 의왕시 -> 단일 self-contained index.html)
+서울·과천·군포·의왕·성남 학교 체육관 대관 지도 빌더
+(구글 시트 공고정리 + 과천시 + 군포시 + 의왕시 + 성남시 -> 단일 self-contained index.html)
 
 사용법:
-  python3 build_map.py              # 캐시된 좌표 + 최신 구글 시트 4개 탭 데이터로 index.html 재생성
+  python3 build_map.py              # 캐시된 좌표 + 최신 구글 시트 5개 탭 데이터로 index.html 재생성
   python3 build_map.py --offline    # 로컬 data/ 캐시로 index.html 재생성
 """
 import csv
@@ -25,6 +25,7 @@ SHEET_TABS = [
     {"key": "gwacheon", "region": "과천시", "name": "과천시",   "gid": "642505990"},
     {"key": "gunpo",    "region": "군포시", "name": "군포시",   "gid": "506684470"},
     {"key": "uiwang",   "region": "의왕시", "name": "의왕시",   "gid": "1104939608"},
+    {"key": "seongnam", "region": "성남시", "name": "성남시",   "gid": "812073906"},
 ]
 GID_SUN_AM = "1013604381"    # 일요일 오전 정리
 GID_OPEN = "407884221"       # 개방시설현황 (서울 도로명 주소/면적 보조용)
@@ -40,10 +41,17 @@ GU_CENTERS = {
     "양천구": (37.5270, 126.8561), "영등포구": (37.5206, 126.9139), "용산구": (37.5311, 126.9810),
     "은평구": (37.6176, 126.9227), "종로구": (37.5991, 126.9861), "중구": (37.5579, 126.9941),
     "중랑구": (37.5954, 127.0939),
-    # 경기도 과천시 · 군포시 · 의왕시
+    # 경기도 과천시 · 군포시 · 의왕시 · 성남시
     "과천시": (37.4292, 126.9877),
     "군포시": (37.3616, 126.9352),
     "의왕시": (37.3449, 126.9683),
+    "성남시": (37.4200, 127.1267),
+    "수정구": (37.4503, 127.1456),
+    "중원구": (37.4307, 127.1370),
+    "분당구": (37.3827, 127.1189),
+    "성남 수정구": (37.4503, 127.1456),
+    "성남 중원구": (37.4307, 127.1370),
+    "성남 분당구": (37.3827, 127.1189),
 }
 
 # 수동 검증 완료 좌표 (OSM 표기 오타/개명/통합학교/신설교)
@@ -59,6 +67,16 @@ MANUAL_COORDS = {
     "백운호수중학교": (37.370748, 127.006371),  # 의왕시 백운중앙로 61 (2026 신설교)
     "내손중·고등학교": (37.384777, 126.978411),  # 의왕시 내손순환로 51 (OSM 내손중고등학교)
     "의왕정음학교": (37.392760, 126.988405),    # 의왕시 벌모루길 74 (특수학교)
+    # 성남시 (OSM 누락/오타/개명/타지역 동명학교 구분)
+    "성남문원중학교": (37.460627, 127.157236),  # 성남시 수정구 논골로 79
+    "위례중앙중학교": (37.471685, 127.138038),  # 성남시 수정구 위례순환로 91
+    "위례고운초등학교": (37.471192, 127.146061),  # 성남시 수정구 위례순환로 155
+    "분당초등학교": (37.378763, 127.129540),    # 성남시 분당구 중앙공원로32번길 20
+    "숭신고등학교": (37.449788, 127.169709),    # 성남시 중원구 황송로77번길 34 (OSM 숭신여자고등학교)
+    "이우고등학교": (37.352891, 127.090501),    # 성남시 분당구 동막로 287
+    "대일초등학교": (37.438453, 127.164221),    # 성남시 중원구 금상로58번길 22 (OSM 오타 '대일초증학교')
+    "성남고등학교": (37.433713, 127.147152),    # 성남시 중원구 시민로 61 (OSM 구교명 '성남서고등학교')
+    "풍생고등학교": (37.434423, 127.131351),    # 성남시 수정구 산성대로 111
 }
 
 # 직접 전화 확인 등으로 시트보다 우선 적용할 상태/메모 오버라이드
@@ -80,6 +98,15 @@ MANUAL_ADDRESSES = {
     "백운호수중학교": "경기도 의왕시 백운중앙로 61",
     "내손중·고등학교": "경기도 의왕시 내손순환로 51",
     "의왕정음학교": "경기도 의왕시 벌모루길 74",
+    "성남문원중학교": "경기도 성남시 수정구 논골로 79",
+    "위례중앙중학교": "경기도 성남시 수정구 위례순환로 91",
+    "위례고운초등학교": "경기도 성남시 수정구 위례순환로 155",
+    "분당초등학교": "경기도 성남시 분당구 중앙공원로32번길 20",
+    "숭신고등학교": "경기도 성남시 중원구 황송로77번길 34",
+    "이우고등학교": "경기도 성남시 분당구 동막로 287",
+    "대일초등학교": "경기도 성남시 중원구 금상로58번길 22",
+    "성남고등학교": "경기도 성남시 중원구 시민로 61",
+    "풍생고등학교": "경기도 성남시 수정구 산성대로 111",
 }
 
 
@@ -147,8 +174,8 @@ def build_coords_cache(all_entries, cache_path="data/coords_cache.json"):
         with open(cache_path, encoding="utf-8") as f:
             cache = json.load(f)
 
-    # Import pre-matched Gunpo/Uiwang Overpass results if present
-    for extra_file in ("data/ag_osm_matched.json", "data/gu_osm_matched.json"):
+    # Import pre-matched Gunpo/Uiwang/Seongnam Overpass results if present
+    for extra_file in ("data/ag_osm_matched.json", "data/gu_osm_matched.json", "data/sn_osm_matched.json"):
         if os.path.exists(extra_file):
             with open(extra_file, encoding="utf-8") as f:
                 matched_map = json.load(f).get("matched", {})
@@ -161,7 +188,8 @@ def build_coords_cache(all_entries, cache_path="data/coords_cache.json"):
     for k, (lat, lng) in MANUAL_COORDS.items():
         cache[k] = {"lat": lat, "lng": lng}
 
-    for region, r in all_entries:
+    for entry in all_entries:
+        region, r = entry[0], entry[1]
         if not r or not r[0].strip():
             continue
         cn = norm_name(r[0])
@@ -194,18 +222,18 @@ def parse_time_slots(hours, base_name, sun_am_names):
     weekday = weekday_22 = sat_am = sat_pm = sun_am = sun_pm = False
     lines = [ln.strip() for ln in hours.split("\n") if ln.strip()]
     for ln in lines:
-        ln_pos = re.sub(r"\([^)]*(?:제외|불가|미개방|없음|휴관)[^)]*\)", "", ln)
-        neg_sat_am = bool(re.search(r"토요일?\s*오전\s*(?:제외|불가|미개방|없음)", ln))
-        neg_sat = bool(re.search(r"(?:^|[\s·,/(])토(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)", ln) or re.search(r"토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)", ln) or re.search(r"화~일[·\s]*공휴일\s*미개방", ln) or re.search(r"평일?[·\s]*토\s*미개방", ln))
-        neg_sun = bool(re.search(r"(?:^|[\s·,/(])일(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)", ln) or re.search(r"토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음)", ln) or re.search(r"화~일[·\s]*공휴일\s*미개방", ln))
-        neg_wk = bool(re.search(r"평일?(?:[·\s]*토|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|칸은\s*비어)", ln))
+        ln_pos = re.sub(r"\([^)]*(?:제외|불가|미개방|없음|휴관|휴무)[^)]*\)", "", ln)
+        neg_sat_am = bool(re.search(r"토요일?\s*오전\s*(?:제외|불가|미개방|없음|휴무)", ln))
+        neg_sat = bool(re.search(r"(?:^|[\s·,/(])토(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)", ln) or re.search(r"토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)", ln) or re.search(r"화~일[·\s]*공휴일\s*미개방", ln) or re.search(r"평일?[·\s]*토\s*미개방", ln))
+        neg_sun = bool(re.search(r"(?:^|[\s·,/(])일(?:요일|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)", ln) or re.search(r"토[·\s]*일(?:[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무)", ln) or re.search(r"화~일[·\s]*공휴일\s*미개방", ln))
+        neg_wk = bool(re.search(r"평일?(?:[·\s]*토|[·\s]*공휴일)?\s*(?:제외|불가|미개방|없음|휴무|칸은\s*비어)", ln))
 
         clauses = re.split(r"\s*/\s*(?=(?:평일|평\s|월|화|수|목|금|토|일|주말|공휴일))", ln_pos)
         for cl in clauses:
-            if re.search(r"(?:확인\s*필요|확인\s*안\s*됨|대관\s*없음|모집\s*없음|개방\s*시간\s*없음|불가|미개방|비어\s*있음|없음|제외|휴관)", cl):
+            if re.search(r"(?:확인\s*필요|확인\s*안\s*됨|대관\s*없음|모집\s*없음|개방\s*시간\s*없음|불가|미개방|비어\s*있음|없음|제외|휴관|휴무)", cl):
                 parts = [
                     p for p in re.split(r"[,]", cl)
-                    if not re.search(r"불가|미개방|비어|없음|제외|휴관|확인\s*안\s*됨|확인\s*필요", p)
+                    if not re.search(r"불가|미개방|비어|없음|제외|휴관|휴무|확인\s*안\s*됨|확인\s*필요", p)
                 ]
                 cl = " ".join(parts)
             if not cl.strip():
@@ -272,7 +300,7 @@ def parse_time_slots(hours, base_name, sun_am_names):
     }
 
 
-def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
+def parse_schedule_dates(hours, period, apply_txt, note_txt, status, schedule_raw="", apply_month_hint=""):
     no_recruit_notice = (
         status == "no_notice"
         or "장기 모집 공고 없음" in period
@@ -288,11 +316,11 @@ def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
             "nextHint": "",
         }
 
-    # 1. Notice posting date from note OR apply_txt
-    combined_post = f"{note_txt}\n{apply_txt}"
+    # 1. Notice posting date from dedicated schedule col OR note OR apply_txt
+    combined_post = "\n".join(x for x in (schedule_raw, note_txt, apply_txt) if x)
     post_m = re.search(r"(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?\s*(?:공고|안내)?\s*게시", combined_post)
     if not post_m:
-        post_m = re.search(r"게시\s*\(?\s*(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?", combined_post)
+        post_m = re.search(r"게시\s*\(?\s*(?:(?:상반기|하반기)\s*)?(\d{2,4})\.\s*(\d{1,2})(?:\.\s*(\d{1,2}))?", combined_post)
     if not post_m:
         # e.g. "2026 상반기는 1.30 공고" or "올해 6.15 게시"
         short_post = re.search(r"(?:올해|2026[^,\n]*?)\s*(\d{1,2})\.\s*(\d{1,2})\s*(?:공고|게시)", note_txt)
@@ -314,14 +342,15 @@ def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
         post_month = m
         post_day = int(d) if d else 15
 
-    # 2. Application period from 접수·서류 (check all lines since 의왕 has '지난 접수' on line 3)
+    # 2. Application period from dedicated schedule col + 접수·서류
     app_range = ""
     app_month = None
     app_day = None
-    search_apply = " ".join(apply_txt.split("\n")[:4])
+    apply_lines = " ".join(apply_txt.split("\n")[:4])
+    search_apply = " ".join(x for x in (schedule_raw.replace("\n", " "), apply_lines) if x)
 
     m1 = re.search(
-        r"(?:(\d{2,4})\s*[.\-년]\s*)?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?\s*[~～-]\s*(?:(\d{2,4})\s*[.\-년]\s*)?(?:(\d{1,2})\s*[.\-월]\s*)?(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?",
+        r"(?:(\d{2,4})\s*[.\-년]\s*(?=\d{1,2}\s*[.\-월]\s*\d{1,2}))?(\d{1,2})\s*[.\-월]\s*(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?\s*[~～-]\s*(?:(\d{2,4})\s*[.\-년]\s*(?=\d{1,2}\s*[.\-월]\s*\d{1,2}))?(?:(\d{1,2})\s*[.\-월]\s*)?(\d{1,2})\s*일?(?:\([^)]*\))?(?:\s*\d{1,2}(?::\d{2}|시))?",
         search_apply,
     )
     if m1:
@@ -366,7 +395,7 @@ def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
             app_range = "상시/수시"
 
     has_email = bool(re.search(r"이메일|메일|온라인|전자|@|시체육회", apply_txt))
-    has_visit = bool(re.search(r"방문|직접\s*제출|행정실\s*제출", apply_txt))
+    has_visit = bool(re.search(r"방문|직접\s*제출|행정실\s*제출|인편", apply_txt))
     if has_email and has_visit:
         apply_method = "방문·온라인"
     elif has_email:
@@ -376,8 +405,13 @@ def parse_schedule_dates(hours, period, apply_txt, note_txt, status):
     else:
         apply_method = ""
 
-    next_m = re.search(r"((?:2027|올해도|다음\s*공고|3~5월분)[^.\n/]*?(?:확인(?:\s*필요)?|예정|예상|마감|올라옴))", note_txt)
+    next_m = re.search(r"((?:2027|올해도|다음\s*공고|다음\s*분기|3~5월분)[^.\n/]*?(?:확인(?:\s*필요)?|예정|예상|마감|올라옴))", note_txt)
     next_hint = next_m.group(1).strip() if next_m else ""
+    if apply_month_hint and apply_month_hint != "확인 안 됨" and not re.match(r"^\d{1,2}월\s*\d{1,2}일$", apply_month_hint):
+        if not next_hint:
+            next_hint = f"정기 접수 시기: {apply_month_hint}"
+        elif apply_month_hint not in next_hint:
+            next_hint = f"{next_hint} · 정기 접수: {apply_month_hint}"
 
     ref_m = app_month or post_month
     ref_d = app_day or post_day or 15
@@ -417,7 +451,7 @@ def parse_rental_term(period, note, status):
         return {"key": "unknown", "label": ""}
 
     # 1. Explicit quarterly keywords in period or clear quarterly recruitment note
-    if re.search(r"분기|4분기|3개월\s*단위|1~2월분|3~5월분", p_clean) or re.search(r"분기별|3~5월분\s*공고|4분기\s*공고", note):
+    if re.search(r"분기|4분기|3개월\s*단위|1~2월분|3~5월분", p_clean) or re.search(r"분기별|분기\s*모집|분기\s*공고|3~5월분\s*공고|4분기\s*공고", note):
         return {"key": "quarter", "label": "분기 대관"}
 
     # 2. Explicit semi-annual keywords (excluding "(6개월 이상 장기사용)" on 1-year periods)
@@ -434,7 +468,7 @@ def parse_rental_term(period, note, status):
         elif 5 <= months <= 8:
             return {"key": "half", "label": "반기 대관"}
         elif 1 <= months <= 4:
-            if "겨울방학 공사" in p_clean:
+            if "겨울방학 공사" in p_clean or "12월 공사" in p_clean or "공사로 불가" in note:
                 return {"key": "half", "label": "반기 대관"}
             return {"key": "quarter", "label": "분기·단기"}
 
@@ -449,11 +483,30 @@ def parse_rental_term(period, note, status):
     return {"key": "unknown", "label": ""}
 
 
-def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, sheet_colors):
-    r = (r + [""] * 12)[:12]
-    name_raw, gu_raw, hours, period, url, fee, elig, prio, apply_info, contact, parking, note = [
-        c.strip() for c in r
-    ]
+def extract_row_fields(r, headers=None):
+    """Support both 12-col tabs (서울·과천·군포·의왕) and 14-col tabs (성남시)."""
+    hdrs = [h.strip() for h in (headers or [])]
+    is_14col = any("공고 게시일" in h for h in hdrs) or (
+        len(r) >= 13 and not (r[4].strip() if len(r) > 4 else "").startswith("http")
+    )
+    if is_14col:
+        c = [x.strip() for x in (r + [""] * 14)[:14]]
+        return (
+            c[0], c[1], c[2], c[3], c[5], c[6], c[7], c[8], c[9], c[10], c[11], c[12],
+            c[4], c[13],
+        )
+    c = [x.strip() for x in (r + [""] * 12)[:12]]
+    return (
+        c[0], c[1], c[2], c[3], c[4], c[5], c[6], c[7], c[8], c[9], c[10], c[11],
+        "", "",
+    )
+
+
+def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, sheet_colors, headers=None):
+    (
+        name_raw, gu_raw, hours, period, url, fee, elig, prio, apply_info, contact, parking, note,
+        schedule_raw, apply_month_hint,
+    ) = extract_row_fields(r, headers)
     name_clean = re.sub(r"\s*\n\s*", " ", name_raw).strip()
     base_name = re.sub(r"\s*\([^)]*\)\s*", "", name_clean).strip()
     tags_in_name = re.findall(r"\(([^)]+)\)", name_clean)
@@ -466,7 +519,16 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
         dong = ""
 
     # Display gu cleanly across regions
-    if region == "안양시" and not gu_base.startswith("안양"):
+    if region == "성남시":
+        m_sn = re.match(r"^(분당구|수정구|중원구)(?:\s+(.+))?$", dong)
+        if m_sn:
+            gu = f"성남 {m_sn.group(1)}"
+            dong = (m_sn.group(2) or "").strip()
+        elif gu_base in ("분당구", "수정구", "중원구"):
+            gu = f"성남 {gu_base}"
+        else:
+            gu = gu_base
+    elif region == "안양시" and not gu_base.startswith("안양"):
         gu = f"안양 {gu_base}"
     else:
         gu = gu_base
@@ -562,10 +624,10 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             exclude_reason = "체육관 대관 없음"
         elif "장기대여 불가" in note:
             exclude_reason = "장기대여 불가"
-        elif re.search(r"농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가", full_nf):
+        elif re.search(r"농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만", full_nf):
             exclude_reason = "농구 불가"
-        elif re.search(r"접수\s*마감", note):
-            exclude_reason = "접수 마감"
+        elif re.search(r"(?:상반기|하반기|\d~\d월분|접수)\s*마감", note):
+            exclude_reason = re.search(r"(?:상반기|하반기|\d~\d월분|접수)\s*마감", note).group(0)
         elif sheet_color == "#ff0000":
             exclude_reason = "시트 제외(빨강)"
 
@@ -580,7 +642,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             note = f"{ov['notePrefix']}\n{note}" if note else ov["notePrefix"]
 
     slots = parse_time_slots(hours, base_name, sun_am_names)
-    schedule = parse_schedule_dates(hours, period, apply_info, note, status)
+    schedule = parse_schedule_dates(hours, period, apply_info, note, status, schedule_raw, apply_month_hint)
     term = parse_rental_term(period, note, status)
 
     p_low = parking
@@ -637,15 +699,16 @@ def main():
     offline = "--offline" in sys.argv
     os.makedirs("data", exist_ok=True)
 
-    all_entries = []  # list of (region, row)
+    all_entries = []  # list of (region, row, headers)
     sheet_colors = {}
 
     if offline and os.path.exists("data/raw_tabs.json"):
         with open("data/raw_tabs.json", encoding="utf-8") as f:
             tabs_cache = json.load(f)
         for t in SHEET_TABS:
+            hdrs = tabs_cache.get(f"{t['key']}_headers", [])
             for r in tabs_cache.get(t["key"], []):
-                all_entries.append((t["region"], r))
+                all_entries.append((t["region"], r, hdrs))
         if os.path.exists("data/sheet_colors.json"):
             with open("data/sheet_colors.json", encoding="utf-8") as f:
                 sheet_colors = json.load(f)
@@ -654,10 +717,12 @@ def main():
         for t in SHEET_TABS:
             print(f"Fetching tab '{t['name']}' (gid={t['gid']})...")
             csv_rows = fetch_csv(t["gid"])
+            hdrs = csv_rows[0] if csv_rows else []
             rows = [r for r in csv_rows[1:] if any(c.strip() for c in r)]
+            tabs_cache[f"{t['key']}_headers"] = hdrs
             tabs_cache[t["key"]] = rows
             for r in rows:
-                all_entries.append((t["region"], r))
+                all_entries.append((t["region"], r, hdrs))
             try:
                 t_colors = fetch_sheet_colors(t["gid"])
                 for k, v in t_colors.items():
@@ -699,8 +764,8 @@ def main():
 
     coords_cache = build_coords_cache(all_entries)
     schools = [
-        parse_school_row(i, region, r, coords_cache, open_info, sun_am_names, sheet_colors)
-        for i, (region, r) in enumerate(all_entries)
+        parse_school_row(i, region, r, coords_cache, open_info, sun_am_names, sheet_colors, hdrs)
+        for i, (region, r, hdrs) in enumerate(all_entries)
     ]
 
     missing_coords = [s["baseName"] for s in schools if s["lat"] is None]
