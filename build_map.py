@@ -646,6 +646,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
         r"농구[·,\s/]*배구\s*(?:사용허가\s*)?불가", r"농구\s*불가", r"농구\s*골대\s*없음",
         r"농구\s*용도\s*(?:신청|사용)\s*불가",
         r"농구[·,\s/]*배구\s*종목\s*제외", r"농구[·,\s/]*배구[^.\n]*제외", r"농구\s*제외", r"농구\s*금지",
+        r"마루바닥이\s*아니", r"마루바닥\s*아님",
         r"체육관\s*대관\s*없음", r"2027년\s*폐교",
     ]
     bball_banned = is_closed_school or is_no_gym or ((not is_partial_bball_ok) and any(re.search(p, full_nf) for p in no_bball_patterns))
@@ -679,6 +680,8 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             exclude_reason = "체육관 대관 없음"
         elif "장기대여 불가" in note:
             exclude_reason = "장기대여 불가"
+        elif re.search(r"마루바닥이\s*아니|마루바닥\s*아님", full_nf):
+            exclude_reason = "마루바닥 아님"
         elif re.search(r"농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만|농구\s*제외|농구[·,\s/]*배구[^.\n]*제외", full_nf):
             exclude_reason = "농구 불가"
         elif re.search(r"(?:상반기|하반기|\d~\d월분|접수)\s*마감", note):

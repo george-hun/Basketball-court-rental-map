@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-02 15:28",
+    "updatedAt": "2027-01-02 16:45",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -49,8 +49,8 @@
       "name": "방원중학교",
       "baseName": "방원중학교",
       "tag": "",
-      "excludeReason": "",
-      "sheetColor": "#ffffff",
+      "excludeReason": "마루바닥 아님",
+      "sheetColor": "#ff0000",
       "gu": "강서구",
       "dong": "방화동",
       "level": "중",
@@ -68,10 +68,10 @@
       "contact": "행정실 02-2666-6015",
       "phone": "02-2666-6015",
       "parking": "확인 안 됨 (문의)",
-      "note": "작년(2026학년도) 공고 참고하여 작성 (2025.12.22 게시)\n접수가 이르므로 12월 말에 바로 확인할 것",
-      "status": "has_notice",
+      "note": "작년(2026학년도) 공고 참고하여 작성 (2025.12.22 게시)\n접수가 이르므로 12월 말에 바로 확인할 것\n부적합: 바닥이 마루바닥이 아니어서",
+      "status": "excluded",
       "bballExplicit": false,
-      "bballBanned": false,
+      "bballBanned": true,
       "is2027": false,
       "slots": {
         "weekday": true,
@@ -248,8 +248,8 @@
       "name": "서울삼전초등학교",
       "baseName": "서울삼전초등학교",
       "tag": "",
-      "excludeReason": "",
-      "sheetColor": "#ffffff",
+      "excludeReason": "시트 제외(빨강)",
+      "sheetColor": "#ff0000",
       "gu": "송파구",
       "dong": "삼전동",
       "level": "초",
@@ -268,7 +268,7 @@
       "phone": "02-415-4850",
       "parking": "별도 주차 지원 없음 (차량 인식 시스템 운영)",
       "note": "2027학년도 공고 확인 (2027.1.1 기준)\n공고에 종목 제한 언급 없음\n내진설계·화장실 공사로 겨울방학 미개방",
-      "status": "has_notice",
+      "status": "excluded",
       "bballExplicit": false,
       "bballBanned": false,
       "is2027": true,
