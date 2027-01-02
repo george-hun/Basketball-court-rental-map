@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-서울·과천·군포·의왕·성남 학교 체육관 대관 지도 빌더
-(구글 시트 공고정리 + 과천시 + 군포시 + 의왕시 + 성남시 -> 단일 self-contained index.html)
+서울·성남·용인·군포·의왕·과천 학교 체육관 대관 지도 빌더
+(구글 시트 공고정리 + 과천시 + 군포시 + 의왕시 + 성남시 + 용인시 -> 단일 self-contained index.html)
 
 사용법:
-  python3 build_map.py              # 캐시된 좌표 + 최신 구글 시트 5개 탭 데이터로 index.html 재생성
+  python3 build_map.py              # 캐시된 좌표 + 최신 구글 시트 6개 탭 데이터로 index.html 재생성
   python3 build_map.py --offline    # 로컬 data/ 캐시로 index.html 재생성
 """
 import csv
@@ -26,6 +26,7 @@ SHEET_TABS = [
     {"key": "gunpo",    "region": "군포시", "name": "군포시",   "gid": "506684470"},
     {"key": "uiwang",   "region": "의왕시", "name": "의왕시",   "gid": "1104939608"},
     {"key": "seongnam", "region": "성남시", "name": "성남시",   "gid": "812073906"},
+    {"key": "yongin",   "region": "용인시", "name": "용인시",   "gid": "877053080"},
 ]
 GID_SUN_AM = "1013604381"    # 일요일 오전 정리
 GID_OPEN = "407884221"       # 개방시설현황 (서울 도로명 주소/면적 보조용)
@@ -41,7 +42,7 @@ GU_CENTERS = {
     "양천구": (37.5270, 126.8561), "영등포구": (37.5206, 126.9139), "용산구": (37.5311, 126.9810),
     "은평구": (37.6176, 126.9227), "종로구": (37.5991, 126.9861), "중구": (37.5579, 126.9941),
     "중랑구": (37.5954, 127.0939),
-    # 경기도 과천시 · 군포시 · 의왕시 · 성남시
+    # 경기도 과천시 · 군포시 · 의왕시 · 성남시 · 용인시
     "과천시": (37.4292, 126.9877),
     "군포시": (37.3616, 126.9352),
     "의왕시": (37.3449, 126.9683),
@@ -52,6 +53,13 @@ GU_CENTERS = {
     "성남 수정구": (37.4503, 127.1456),
     "성남 중원구": (37.4307, 127.1370),
     "성남 분당구": (37.3827, 127.1189),
+    "용인시": (37.2411, 127.1776),
+    "수지구": (37.3221, 127.0977),
+    "기흥구": (37.2747, 127.1156),
+    "처인구": (37.2344, 127.2016),
+    "용인 수지구": (37.3221, 127.0977),
+    "용인 기흥구": (37.2747, 127.1156),
+    "용인 처인구": (37.2344, 127.2016),
 }
 
 # 수동 검증 완료 좌표 (OSM 표기 오타/개명/통합학교/신설교)
@@ -77,6 +85,17 @@ MANUAL_COORDS = {
     "대일초등학교": (37.438453, 127.164221),    # 성남시 중원구 금상로58번길 22 (OSM 오타 '대일초증학교')
     "성남고등학교": (37.433713, 127.147152),    # 성남시 중원구 시민로 61 (OSM 구교명 '성남서고등학교')
     "풍생고등학교": (37.434423, 127.131351),    # 성남시 수정구 산성대로 111
+    # 용인시 (OSM 누락/신설교/통합부지/동탄 솔빛초·중 오매칭 보정)
+    "용인시:백암초수정분교": (37.185980, 127.360700),           # 처인구 백암면 청강가창로105번길 55-12
+    "용인시:백암중학교": (37.165127, 127.368513),               # 처인구 백암면 백원로 519-9
+    "용인시:백암고등학교": (37.165420, 127.368750),             # 백암중·고 통합 부지 (35m 오프셋)
+    "용인시:용인한국외국어대학교부설고등학교": (37.329783, 127.255132),  # 처인구 모현읍 외대로54번길 50
+    "용인시:기흥중학교": (37.258800, 127.096800),               # 기흥구 덕영대로 1947 (하갈동)
+    "용인시:진덕고등학교": (37.243000, 127.234000),             # 처인구 고림로186번길 93 (고림동)
+    "용인시:처인초등학교": (37.153850, 127.169550),             # 처인구 남사읍 한숲로57번길 17
+    "용인시:처인중학교": (37.153550, 127.169850),               # 처인초·중 통합 부지 (35m 오프셋)
+    "용인시:용인솔빛초등학교": (37.241110, 127.198181),         # 처인구 낙은로 98 (역북동)
+    "용인시:용인솔빛중학교": (37.240810, 127.198420),           # 용인솔빛초·중 통합 부지 (35m 오프셋)
 }
 
 # 직접 전화 확인 등으로 시트보다 우선 적용할 상태/메모 오버라이드
@@ -107,6 +126,16 @@ MANUAL_ADDRESSES = {
     "대일초등학교": "경기도 성남시 중원구 금상로58번길 22",
     "성남고등학교": "경기도 성남시 중원구 시민로 61",
     "풍생고등학교": "경기도 성남시 수정구 산성대로 111",
+    "용인시:백암초수정분교": "경기도 용인시 처인구 백암면 청강가창로105번길 55-12",
+    "용인시:백암중학교": "경기도 용인시 처인구 백암면 백원로 519-9",
+    "용인시:백암고등학교": "경기도 용인시 처인구 백암면 백원로 519-9",
+    "용인시:용인한국외국어대학교부설고등학교": "경기도 용인시 처인구 모현읍 외대로54번길 50",
+    "용인시:기흥중학교": "경기도 용인시 기흥구 덕영대로 1947",
+    "용인시:진덕고등학교": "경기도 용인시 처인구 고림로186번길 93",
+    "용인시:처인초등학교": "경기도 용인시 처인구 남사읍 한숲로57번길 17",
+    "용인시:처인중학교": "경기도 용인시 처인구 남사읍 한숲로57번길 17",
+    "용인시:용인솔빛초등학교": "경기도 용인시 처인구 낙은로 98",
+    "용인시:용인솔빛중학교": "경기도 용인시 처인구 낙은로 98",
 }
 
 
@@ -174,31 +203,46 @@ def build_coords_cache(all_entries, cache_path="data/coords_cache.json"):
         with open(cache_path, encoding="utf-8") as f:
             cache = json.load(f)
 
-    # Import pre-matched Gunpo/Uiwang/Seongnam Overpass results if present
-    for extra_file in ("data/ag_osm_matched.json", "data/gu_osm_matched.json", "data/sn_osm_matched.json"):
+    # Import pre-matched Gunpo/Uiwang/Seongnam/Yongin Overpass results if present
+    for extra_file in ("data/ag_osm_matched.json", "data/gu_osm_matched.json", "data/sn_osm_matched.json", "data/yi_osm_matched.json"):
         if os.path.exists(extra_file):
             with open(extra_file, encoding="utf-8") as f:
                 matched_map = json.load(f).get("matched", {})
             for k, v in matched_map.items():
-                cn = k.split(":", 1)[1] if ":" in k else k
+                coord_val = {"lat": v["lat"], "lng": v["lng"]}
+                if ":" in k:
+                    # Preserve region-scoped key so same-name schools (e.g. 서울 vs 용인시 상현중학교) never collide
+                    cache[k] = coord_val
+                    cn = k.split(":", 1)[1]
+                else:
+                    cn = k
                 if cn not in cache:
-                    cache[cn] = {"lat": v["lat"], "lng": v["lng"]}
+                    cache[cn] = coord_val
 
-    # Apply manual verified coords
+    # Apply manual verified coords (overrides any auto-matched entry)
     for k, (lat, lng) in MANUAL_COORDS.items():
-        cache[k] = {"lat": lat, "lng": lng}
+        coord_val = {"lat": lat, "lng": lng}
+        cache[k] = coord_val
+        if ":" in k:
+            cn = k.split(":", 1)[1]
+            # Update bare key too if no other region claimed it, or if it's a Yongin-prefixed unique name
+            if cn not in cache or cn.startswith("용인") or cn.startswith("백암") or cn.startswith("처인") or cn.startswith("기흥") or cn.startswith("진덕"):
+                cache[cn] = coord_val
 
     for entry in all_entries:
         region, r = entry[0], entry[1]
         if not r or not r[0].strip():
             continue
         cn = norm_name(r[0])
+        rk = f"{region}:{cn}"
         gu = r[1].strip().split("\n")[0].strip() if len(r) > 1 else ""
-        if cn in cache:
+        if rk in cache or cn in cache:
             continue
         res = nominatim_lookup(cn, gu, region)
         if res:
-            cache[cn] = {"lat": res[0], "lng": res[1]}
+            cache[rk] = {"lat": res[0], "lng": res[1]}
+            if cn not in cache:
+                cache[cn] = {"lat": res[0], "lng": res[1]}
         else:
             print(f"[WARN] Could not geocode: {cn} ({region} {gu})")
 
@@ -391,11 +435,12 @@ def parse_schedule_dates(hours, period, apply_txt, note_txt, status, schedule_ra
                 app_range = f"{prefix}{mo1_i}월{p_txt} 마감"
                 app_month = mo1_i
                 app_day = 5 if part == "초" else (25 if part == "말" else 15)
-        elif re.search(r"상시|수시", search_apply):
+        elif re.search(r"상시|수시", search_apply) or re.search(r"수시\s*신청|상시\s*접수", note_txt):
             app_range = "상시/수시"
 
-    has_email = bool(re.search(r"이메일|메일|온라인|전자|@|시체육회", apply_txt))
-    has_visit = bool(re.search(r"방문|직접\s*제출|행정실\s*제출|인편", apply_txt))
+    apply_pos = re.sub(r"\([^)]*불가[^)]*\)", "", apply_txt)
+    has_email = bool(re.search(r"이메일|메일|온라인|구글폼|전자|@|시체육회", apply_pos))
+    has_visit = bool(re.search(r"방문|직접\s*제출|행정실\s*제출|인편|교육행정실(?:\s*또는|\s*$)", apply_pos))
     if has_email and has_visit:
         apply_method = "방문·온라인"
     elif has_email:
@@ -468,7 +513,7 @@ def parse_rental_term(period, note, status):
         elif 5 <= months <= 8:
             return {"key": "half", "label": "반기 대관"}
         elif 1 <= months <= 4:
-            if "겨울방학 공사" in p_clean or "12월 공사" in p_clean or "공사로 불가" in note:
+            if "겨울방학 공사" in p_clean or "12월 공사" in p_clean or "공사로 불가" in note or "겨울방학 공사" in note or "석면공사" in note:
                 return {"key": "half", "label": "반기 대관"}
             return {"key": "quarter", "label": "분기·단기"}
 
@@ -477,7 +522,7 @@ def parse_rental_term(period, note, status):
         return {"key": "year", "label": "연 대관"}
     if re.search(r"6개월", p_clean) and "이상" not in p_clean:
         return {"key": "half", "label": "반기 대관"}
-    if re.search(r"일시사용|단기", p_clean):
+    if re.search(r"일시사용|단기|3개월", p_clean):
         return {"key": "quarter", "label": "분기·단기"}
 
     return {"key": "unknown", "label": ""}
@@ -528,12 +573,21 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             gu = f"성남 {gu_base}"
         else:
             gu = gu_base
+    elif region == "용인시":
+        m_yi = re.match(r"^(수지구|기흥구|처인구)(?:\s+(.+))?$", dong)
+        if m_yi:
+            gu = f"용인 {m_yi.group(1)}"
+            dong = (m_yi.group(2) or "").strip()
+        elif gu_base in ("수지구", "기흥구", "처인구"):
+            gu = f"용인 {gu_base}"
+        else:
+            gu = gu_base
     elif region == "안양시" and not gu_base.startswith("안양"):
         gu = f"안양 {gu_base}"
     else:
         gu = gu_base
 
-    if base_name.endswith("초등학교"):
+    if base_name.endswith("초등학교") or ("초" in base_name and base_name.endswith("분교")):
         level = "초"
     elif base_name.endswith("중학교"):
         level = "중"
@@ -545,9 +599,10 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
         level = "기타"
 
     cn = norm_name(base_name)
-    coord = coords_cache.get(cn)
+    rk = f"{region}:{cn}"
+    coord = coords_cache.get(rk) or coords_cache.get(cn)
     oi = open_info.get(base_name, {}) if region == "서울" else {}
-    address = oi.get("address") or MANUAL_ADDRESSES.get(base_name, "")
+    address = oi.get("address") or MANUAL_ADDRESSES.get(f"{region}:{base_name}") or MANUAL_ADDRESSES.get(base_name, "")
     gym_area = oi.get("area", "")
     sheet_color = sheet_colors.get(f"{region}:{cn}") or sheet_colors.get(cn, "#ffffff")
 
@@ -590,7 +645,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
         r"배드민턴\s*외\s*다른\s*종목\s*사용\s*금지", r"배드민턴\s*외.*금지",
         r"농구[·,\s/]*배구\s*(?:사용허가\s*)?불가", r"농구\s*불가", r"농구\s*골대\s*없음",
         r"농구\s*용도\s*(?:신청|사용)\s*불가",
-        r"농구[·,\s/]*배구\s*종목\s*제외", r"농구\s*제외", r"농구\s*금지",
+        r"농구[·,\s/]*배구\s*종목\s*제외", r"농구[·,\s/]*배구[^.\n]*제외", r"농구\s*제외", r"농구\s*금지",
         r"체육관\s*대관\s*없음", r"2027년\s*폐교",
     ]
     bball_banned = is_closed_school or is_no_gym or ((not is_partial_bball_ok) and any(re.search(p, full_nf) for p in no_bball_patterns))
@@ -624,7 +679,7 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
             exclude_reason = "체육관 대관 없음"
         elif "장기대여 불가" in note:
             exclude_reason = "장기대여 불가"
-        elif re.search(r"농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만", full_nf):
+        elif re.search(r"농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만|농구\s*제외|농구[·,\s/]*배구[^.\n]*제외", full_nf):
             exclude_reason = "농구 불가"
         elif re.search(r"(?:상반기|하반기|\d~\d월분|접수)\s*마감", note):
             exclude_reason = re.search(r"(?:상반기|하반기|\d~\d월분|접수)\s*마감", note).group(0)

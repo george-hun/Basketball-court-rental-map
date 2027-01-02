@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>서울·과천·군포·의왕·성남 학교 체육관 대관 지도</title>
+  <title>서울·성남·용인·군포·의왕·과천 학교 체육관 대관 지도</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -634,10 +634,13 @@
 
     .region-tabs {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(12, 1fr);
       gap: 3.5px;
       margin-bottom: 5px;
     }
+
+    .region-btn.rspan-4 { grid-column: span 4; }
+    .region-btn.rspan-3 { grid-column: span 3; }
 
     .region-btn {
       height: 28px;
@@ -2158,12 +2161,12 @@
             <div class="brand-text">
               <h1>수도권 학교 체육관 지도</h1>
               <div class="brand-meta">
-                <span id="metaSummary">서울·과천·군포·의왕·성남 · 459개교</span>
+                <span id="metaSummary">수도권 6개 지역 · 658개교</span>
               </div>
             </div>
           </div>
           <div class="header-actions">
-            <button class="icon-pill-btn" id="syncBtn" title="구글 시트 5개 탭에서 최신 내용을 불러옵니다">
+            <button class="icon-pill-btn" id="syncBtn" title="구글 시트 6개 탭에서 최신 내용을 불러옵니다">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
               최신화
             </button>
@@ -2263,12 +2266,13 @@
         <!-- 4. Region + District + School Level + Parking -->
         <div>
           <div class="region-tabs" id="regionTabs">
-            <button class="region-btn active" data-region="">전체 <span class="rcnt" id="rcnt-all"></span></button>
-            <button class="region-btn" data-region="서울">서울 <span class="rcnt" id="rcnt-서울"></span></button>
-            <button class="region-btn" data-region="성남시">성남 <span class="rcnt" id="rcnt-성남시"></span></button>
-            <button class="region-btn" data-region="군포시">군포 <span class="rcnt" id="rcnt-군포시"></span></button>
-            <button class="region-btn" data-region="의왕시">의왕 <span class="rcnt" id="rcnt-의왕시"></span></button>
-            <button class="region-btn" data-region="과천시">과천 <span class="rcnt" id="rcnt-과천시"></span></button>
+            <button class="region-btn rspan-4 active" data-region="">전체 <span class="rcnt" id="rcnt-all"></span></button>
+            <button class="region-btn rspan-4" data-region="서울">서울 <span class="rcnt" id="rcnt-서울"></span></button>
+            <button class="region-btn rspan-4" data-region="용인시">용인 <span class="rcnt" id="rcnt-용인시"></span></button>
+            <button class="region-btn rspan-3" data-region="성남시">성남 <span class="rcnt" id="rcnt-성남시"></span></button>
+            <button class="region-btn rspan-3" data-region="군포시">군포 <span class="rcnt" id="rcnt-군포시"></span></button>
+            <button class="region-btn rspan-3" data-region="의왕시">의왕 <span class="rcnt" id="rcnt-의왕시"></span></button>
+            <button class="region-btn rspan-3" data-region="과천시">과천 <span class="rcnt" id="rcnt-과천시"></span></button>
           </div>
           <div class="filter-select-row">
             <select class="select-gu" id="guSelect" aria-label="자치구 선택">
@@ -2318,6 +2322,7 @@
         <div class="mobile-chips" id="mobileQuickChips">
           <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
           <button class="chip" data-mregion="서울">서울</button>
+          <button class="chip" data-mregion="용인시">용인</button>
           <button class="chip" data-mregion="성남시">성남</button>
           <button class="chip" data-mregion="군포시">군포</button>
           <button class="chip" data-mregion="의왕시">의왕</button>
@@ -2376,7 +2381,7 @@
           <button class="map-tool-btn" id="btnFitVisible" title="표시된 학교에 지도 맞추기">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg>
           </button>
-          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·과천·군포·의왕·성남)">
+          <button class="map-tool-btn" id="btnResetView" title="전체 지도 보기 (서울·성남·용인·군포·의왕·과천)">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
           </button>
         </div>
@@ -2423,20 +2428,20 @@
       '1': '#0052A4', '2': '#00A84D', '3': '#EF7C1C', '4': '#00A5DE',
       '5': '#996CAC', '6': '#CD7C2F', '7': '#747F00', '8': '#E6186C', '9': '#BDB092',
       '신분당': '#D4003B', '경의': '#77C4A3', '수인': '#F5A200', '공항': '#0090D2',
-      '경춘': '#0C8E72', '경강': '#0054A6', '우이': '#B7C452', '신림': '#6789CA',
-      '서해': '#81A914', '김포': '#AD8605', 'GTX': '#9A6292'
+      '경춘': '#0C8E72', '경강': '#0054A6', '용인': '#509F22', '우이': '#B7C452',
+      '신림': '#6789CA', '서해': '#81A914', '김포': '#AD8605', 'GTX': '#9A6292'
     };
 
     const SUBWAY_SHORT = {
       '신분당': '신분', '경의': '경의', '수인': '수인', '공항': '공항',
-      '경춘': '경춘', '경강': '경강', '우이': '우이', '신림': '신림',
-      '서해': '서해', '김포': '김포', 'GTX': 'GTX'
+      '경춘': '경춘', '경강': '경강', '용인': '에버', '우이': '우이',
+      '신림': '신림', '서해': '서해', '김포': '김포', 'GTX': 'GTX'
     };
 
     const SUBWAY_DATA = EMBEDDED_DATA.subway || { stations: [], tracks: [] };
 
-    const SEOUL_CENTER = [37.485, 127.015];
-    const SEOUL_ZOOM = 11;
+    const SEOUL_CENTER = [37.435, 127.055];
+    const SEOUL_ZOOM = 10;
 
     // App State
     let schools = EMBEDDED_DATA.schools;
@@ -2826,7 +2831,7 @@
       const prev = sel.value;
 
       // Update region counts
-      const regCounts = { '서울': 0, '성남시': 0, '과천시': 0, '군포시': 0, '의왕시': 0 };
+      const regCounts = { '서울': 0, '용인시': 0, '성남시': 0, '과천시': 0, '군포시': 0, '의왕시': 0 };
       schools.forEach(s => { if (regCounts[s.region] != null) regCounts[s.region]++; });
       document.getElementById('rcnt-all').textContent = schools.length;
       Object.keys(regCounts).forEach(r => {
@@ -2835,7 +2840,7 @@
       });
 
       const targetSchools = state.region ? schools.filter(s => s.region === state.region) : schools;
-      const byReg = { '서울': {}, '성남시': {}, '과천시': {}, '군포시': {}, '의왕시': {} };
+      const byReg = { '서울': {}, '용인시': {}, '성남시': {}, '과천시': {}, '군포시': {}, '의왕시': {} };
       targetSchools.forEach(s => {
         if (s.gu && byReg[s.region]) byReg[s.region][s.gu] = (byReg[s.region][s.gu] || 0) + 1;
       });
@@ -2847,8 +2852,8 @@
 
       let html = `<option value="">${state.region ? state.region + ' 전체' : '전체 자치구·시'} (${targetSchools.length})</option>`;
       if (!state.region) {
-        const gg = { ...byReg['성남시'], ...byReg['군포시'], ...byReg['의왕시'], ...byReg['과천시'] };
-        if (Object.keys(gg).length) html += `<optgroup label="경기도 (성남·군포·의왕·과천)">${makeOpts(gg)}</optgroup>`;
+        const gg = { ...byReg['용인시'], ...byReg['성남시'], ...byReg['군포시'], ...byReg['의왕시'], ...byReg['과천시'] };
+        if (Object.keys(gg).length) html += `<optgroup label="경기도 (용인·성남·군포·의왕·과천)">${makeOpts(gg)}</optgroup>`;
         if (Object.keys(byReg['서울']).length) html += `<optgroup label="서울특별시">${makeOpts(byReg['서울'])}</optgroup>`;
       } else {
         html += makeOpts(byReg[state.region] || {});
@@ -3481,13 +3486,14 @@
             appMonth = mo1I;
             appDay = part === '초' ? 5 : (part === '말' ? 25 : 15);
           }
-        } else if (/상시|수시/.test(firstLines)) {
+        } else if (/상시|수시/.test(firstLines) || /수시\s*신청|상시\s*접수/.test(noteTxt || '')) {
           applyRange = '상시/수시';
         }
       }
 
-      const hasEmail = /이메일|메일|온라인|전자|@|시체육회/.test(applyTxt);
-      const hasVisit = /방문|직접\s*제출|행정실\s*제출|인편/.test(applyTxt);
+      const applyPos = (applyTxt || '').replace(/\([^)]*불가[^)]*\)/g, '');
+      const hasEmail = /이메일|메일|온라인|구글폼|전자|@|시체육회/.test(applyPos);
+      const hasVisit = /방문|직접\s*제출|행정실\s*제출|인편|교육행정실(?:\s*또는|\s*$)/.test(applyPos);
       const applyMethod = (hasEmail && hasVisit) ? '방문·온라인' : hasEmail ? (applyTxt.includes('온라인') ? '온라인·이메일' : '이메일 접수') : hasVisit ? '방문 접수만' : '';
 
       const nextM = noteTxt.match(/((?:2027|올해도|다음\s*공고|다음\s*분기|3~5월분)[^.\n/]*?(?:확인(?:\s*필요)?|예정|예상|마감|올라옴))/);
@@ -3533,14 +3539,14 @@
         if (months >= 9) return { key: 'year', label: '연 대관' };
         if (months >= 5 && months <= 8) return { key: 'half', label: '반기 대관' };
         if (months >= 1 && months <= 4) {
-          return (p.includes('겨울방학 공사') || p.includes('12월 공사') || (note || '').includes('공사로 불가'))
+          return (p.includes('겨울방학 공사') || p.includes('12월 공사') || (note || '').includes('공사로 불가') || (note || '').includes('겨울방학 공사') || (note || '').includes('석면공사'))
             ? { key: 'half', label: '반기 대관' }
             : { key: 'quarter', label: '분기·단기' };
         }
       }
       if (/연간|연중|1년|12개월|매년|202\d학년도(?!\s*하반기|\s*상반기)/.test(p)) return { key: 'year', label: '연 대관' };
       if (/6개월/.test(p) && !p.includes('이상')) return { key: 'half', label: '반기 대관' };
-      if (/일시사용|단기/.test(p)) return { key: 'quarter', label: '분기·단기' };
+      if (/일시사용|단기|3개월/.test(p)) return { key: 'quarter', label: '분기·단기' };
       return { key: 'unknown', label: '' };
     }
 
@@ -3582,12 +3588,20 @@
         } else if (['분당구', '수정구', '중원구'].includes(guBase)) {
           gu = `성남 ${guBase}`;
         }
+      } else if (region === '용인시') {
+        const mYi = dong.match(/^(수지구|기흥구|처인구)(?:\s+(.+))?$/);
+        if (mYi) {
+          gu = `용인 ${mYi[1]}`;
+          dong = (mYi[2] || '').trim();
+        } else if (['수지구', '기흥구', '처인구'].includes(guBase)) {
+          gu = `용인 ${guBase}`;
+        }
       } else if (region === '안양시' && !guBase.startsWith('안양')) {
         gu = `안양 ${guBase}`;
       }
 
       let level = '기타';
-      if (baseName.endsWith('초등학교')) level = '초';
+      if (baseName.endsWith('초등학교') || (baseName.includes('초') && baseName.endsWith('분교'))) level = '초';
       else if (baseName.endsWith('중학교')) level = '중';
       else if (baseName.endsWith('고등학교')) level = '고';
       else if (baseName.endsWith('학교')) level = '특수';
@@ -3616,7 +3630,7 @@
         /배드민턴\s*외\s*다른\s*종목\s*사용\s*금지/, /배드민턴\s*외.*금지/,
         /농구[·,\s/]*배구\s*(?:사용허가\s*)?불가/, /농구\s*불가/, /농구\s*골대\s*없음/,
         /농구\s*용도\s*(?:신청|사용)\s*불가/,
-        /농구[·,\s/]*배구\s*종목\s*제외/, /농구\s*제외/, /농구\s*금지/,
+        /농구[·,\s/]*배구\s*종목\s*제외/, /농구[·,\s/]*배구[^.\n]*제외/, /농구\s*제외/, /농구\s*금지/,
         /체육관\s*대관\s*없음/, /2027년\s*폐교/
       ];
       const bballBanned = isClosedSchool || isNoGym || (!isPartialBballOk && noBballPats.some(p => p.test(fullNf)));
@@ -3641,7 +3655,7 @@
         else if (hours.includes('체육관 미개방') || note.includes('체육관 미개방')) excludeReason = '체육관 미개방';
         else if (hours.includes('체육관 대관 없음') || hours.includes('체육관 장기 모집 없음') || hours.includes('체육관 개방 시간 없음')) excludeReason = '체육관 대관 없음';
         else if (note.includes('장기대여 불가')) excludeReason = '장기대여 불가';
-        else if (/농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만/.test(fullNf)) excludeReason = '농구 불가';
+        else if (/농구\s*용도\s*(?:신청|사용)\s*불가|농구[·,\s/]*배구\s*(?:사용허가\s*)?불가|농구\s*불가|농구\s*골대\s*없음|배드민턴\s*단체만|농구\s*제외|농구[·,\s/]*배구[^.\n]*제외/.test(fullNf)) excludeReason = '농구 불가';
         else if (/(?:상반기|하반기|\d~\d월분|접수)\s*마감/.test(note)) excludeReason = note.match(/(?:상반기|하반기|\d~\d월분|접수)\s*마감/)[0];
         else if (sheetColor === '#ff0000') excludeReason = '시트 제외(빨강)';
       }
@@ -3687,7 +3701,7 @@
         const script = document.createElement('script');
         let done = false;
         const cleanup = () => { done = true; delete window[cbName]; script.remove(); };
-        const timer = setTimeout(() => { if (!done) { cleanup(); reject(new Error('timeout')); } }, 10000);
+        const timer = setTimeout(() => { if (!done) { cleanup(); reject(new Error('timeout')); } }, 20000);
         window[cbName] = (resp) => {
           clearTimeout(timer);
           cleanup();
@@ -3734,7 +3748,7 @@
         const now = new Date();
         const hh = String(now.getHours()).padStart(2, '0');
         const mm = String(now.getMinutes()).padStart(2, '0');
-        document.getElementById('metaSummary').textContent = `서울·과천·군포·의왕·성남 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
+        document.getElementById('metaSummary').textContent = `수도권 6개 지역 · ${schools.length}개교 (${hh}:${mm} 동기화)`;
 
         if (state.selectedId != null) {
           const cur = schools.find(s => s.id === state.selectedId);
@@ -4077,7 +4091,7 @@
     // Sync button & sheet link
     document.getElementById('syncBtn').addEventListener('click', syncFromGoogleSheet);
     document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=685776717#gid=685776717`;
-    document.getElementById('metaSummary').textContent = `서울·과천·군포·의왕·성남 · ${schools.length}개교`;
+    document.getElementById('metaSummary').textContent = `수도권 6개 지역 · ${schools.length}개교`;
 
     // Keyboard shortcuts
     document.addEventListener('keydown', e => {
