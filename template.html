@@ -453,7 +453,7 @@
 
     .tp-sub-row {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 4px;
     }
 
@@ -3064,11 +3064,11 @@
         <!-- 0. Curated Top Consideration Collection ('최고 고려 모음') -->
         <div class="top-pick-box" id="topPickBox">
           <div class="top-pick-head">
-            <button class="top-pick-main-btn" id="topPickToggleBtn" title="구글 문서 '평일 대관 최우선순위' 29개교 모아보기">
+            <button class="top-pick-main-btn" id="topPickToggleBtn" title="구글 문서 '평일 대관 최우선순위' 25개교 모아보기 (빨강 제외)">
               <span class="tp-main-left">
                 <span>🏆</span>
                 <span>최고 고려 모음</span>
-                <span class="tp-badge" id="tpCountBadge">29</span>
+                <span class="tp-badge" id="tpCountBadge">25</span>
               </span>
               <span class="tp-switch-pill" id="tpSwitchPill">OFF</span>
             </button>
@@ -3082,16 +3082,13 @@
             </div>
             <div class="tp-sub-row" id="tpGroupGrid">
               <button class="tp-chip" data-tpgroup="primary" title="평일 19~22시 3시간 기본 후보">
-                <span class="tp-dot" style="background:#ffffff;border:1.5px solid #94a3b8;"></span>3시간 <span class="tpc" id="tpc-primary">16</span>
+                <span class="tp-dot" style="background:#ffffff;border:1.5px solid #94a3b8;"></span>3시간 <span class="tpc" id="tpc-primary">15</span>
               </button>
               <button class="tp-chip" data-tpgroup="highlight" title="문서 노랑(#fdf5d0) 강조 학교">
-                <span class="tp-dot" style="background:#fdf5d0;border:1.5px solid #d97706;"></span>노랑 <span class="tpc" id="tpc-highlight">4</span>
+                <span class="tp-dot" style="background:#fdf5d0;border:1.5px solid #d97706;"></span>노랑강조 <span class="tpc" id="tpc-highlight">4</span>
               </button>
               <button class="tp-chip" data-tpgroup="two_hour" title="문서 주황(#f9cb9c) 2시간 대관 학교">
                 <span class="tp-dot" style="background:#f9cb9c;border:1.5px solid #ea580c;"></span>2시간 <span class="tpc" id="tpc-two_hour">6</span>
-              </button>
-              <button class="tp-chip" data-tpgroup="unfit" title="문서 빨강(#ea9999) 시설 부적합 학교">
-                <span class="tp-dot" style="background:#ea9999;border:1.5px solid #dc2626;"></span>부적합 <span class="tpc" id="tpc-unfit">3</span>
               </button>
             </div>
             <div class="tp-hoop-row" id="tpHoopGrid">
@@ -3099,7 +3096,6 @@
               <button class="tp-chip tp-hoop-chip" data-tphoop="ceiling">천장식</button>
               <button class="tp-chip tp-hoop-chip" data-tphoop="portable">이동식</button>
               <button class="tp-chip tp-hoop-chip" data-tphoop="not_visible">안 보임</button>
-              <button class="tp-chip tp-hoop-chip" data-tphoop="other">기타/-</button>
             </div>
           </div>
         </div>
@@ -3241,7 +3237,7 @@
           </div>
         </div>
         <div class="mobile-chips" id="mobileQuickChips">
-          <button class="chip chip-tp" data-mtoppick="1">🏆 최고 고려 (29)</button>
+          <button class="chip chip-tp" data-mtoppick="1">🏆 최고 고려 (25)</button>
           <button class="chip chip-tp" data-mtptable="1">📊 표·사진</button>
           <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
           <button class="chip" data-mregion="서울">서울</button>
@@ -3330,9 +3326,9 @@
     <div class="tp-modal">
       <div class="tp-modal-head">
         <div class="tp-modal-title-wrap">
-          <h2>🏆 최고 고려 모음 — 평일 대관 최우선순위 <span class="badge badge-tp" id="tpModalCount">29개교</span></h2>
+          <h2>🏆 최고 고려 모음 — 평일 대관 최우선순위 <span class="badge badge-tp" id="tpModalCount">25개교</span></h2>
           <div class="tp-modal-sub" id="tpModalSub">
-            <span>■ 평일 대관 가능한 학교(1월 접수)</span>
+            <span>■ 평일 대관 가능한 학교(1월 접수 · 빨강 제외)</span>
             <span>📌 선정 기준: ① 22시까지 · ② 서울 외곽은 제외</span>
             <span>💡 학교명 클릭 시 지도로 이동 · 올해 접수 입력 시 자동 저장</span>
           </div>
@@ -3345,11 +3341,10 @@
       </div>
       <div class="tp-modal-toolbar">
         <div class="tp-modal-filter-group" id="tpModalGroupBar">
-          <button class="tp-chip active" data-mgroup="">전체 (29)</button>
-          <button class="tp-chip" data-mgroup="primary"><span class="tp-dot" style="background:#ffffff;border:1.5px solid #94a3b8;"></span>3시간 기본 (16)</button>
+          <button class="tp-chip active" data-mgroup="">전체 (25)</button>
+          <button class="tp-chip" data-mgroup="primary"><span class="tp-dot" style="background:#ffffff;border:1.5px solid #94a3b8;"></span>3시간 기본 (15)</button>
           <button class="tp-chip" data-mgroup="highlight"><span class="tp-dot" style="background:#fdf5d0;border:1.5px solid #d97706;"></span>노랑 강조 (4)</button>
           <button class="tp-chip" data-mgroup="two_hour"><span class="tp-dot" style="background:#f9cb9c;border:1.5px solid #ea580c;"></span>2시간 대관 (6)</button>
-          <button class="tp-chip" data-mgroup="unfit"><span class="tp-dot" style="background:#ea9999;border:1.5px solid #dc2626;"></span>시설 부적합 (3)</button>
         </div>
         <div class="tp-modal-filter-group" id="tpModalHoopBar">
           <span class="tp-sub-lbl">🏀</span>
@@ -3357,7 +3352,6 @@
           <button class="tp-chip" data-mhoop="ceiling">천장식</button>
           <button class="tp-chip" data-mhoop="portable">이동식</button>
           <button class="tp-chip" data-mhoop="not_visible">안 보임</button>
-          <button class="tp-chip" data-mhoop="other">기타/-</button>
         </div>
         <input type="text" class="tp-modal-search" id="tpModalSearch" placeholder="학교, 위치, 비고 검색..." autocomplete="off" />
       </div>
@@ -3853,9 +3847,13 @@
     }
 
     // ==================== FILTERING & SORTING ====================
+    function isActiveTopPick(s) {
+      return !!(s && s.topPick && s.topPick.group !== 'unfit' && s.status !== 'excluded' && s.sheetColor !== '#ff0000');
+    }
+
     function matchesNonStatusFilters(s) {
       if (state.topPickOnly) {
-        if (!s.topPick) return false;
+        if (!isActiveTopPick(s)) return false;
         if (state.tpGroups.size > 0 && !state.tpGroups.has(s.topPick.group)) return false;
         if (state.tpHoops.size > 0 && !state.tpHoops.has(s.topPick.hoopCat)) return false;
       }
@@ -4014,11 +4012,13 @@
         if (el) el.textContent = tcnts[k];
       });
 
-      // Update top-pick counts
-      const tpSchools = schools.filter(s => !!s.topPick);
+      // Update top-pick counts (red / excluded schools never counted or shown)
+      const tpSchools = schools.filter(isActiveTopPick);
       const tpBadge = document.getElementById('tpCountBadge');
       if (tpBadge) tpBadge.textContent = tpSchools.length;
-      const gcnts = { primary: 0, highlight: 0, two_hour: 0, unfit: 0 };
+      const mobileTpChip = document.querySelector('#mobileQuickChips [data-mtoppick]');
+      if (mobileTpChip) mobileTpChip.textContent = `🏆 최고 고려 (${tpSchools.length})`;
+      const gcnts = { primary: 0, highlight: 0, two_hour: 0 };
       tpSchools.forEach(s => {
         if (gcnts[s.topPick.group] != null) gcnts[s.topPick.group]++;
       });
@@ -5249,7 +5249,7 @@
         syncChipVisuals();
         renderAll();
         fitToFiltered();
-        showToast('🏆 최고 고려 모음 (평일 최우선 29개교) 표시');
+        showToast(`🏆 최고 고려 모음 (평일 최우선 ${schools.filter(isActiveTopPick).length}개교) 표시`);
       } else {
         state.tpGroups.clear();
         state.tpHoops.clear();
@@ -5289,7 +5289,7 @@
     function renderTpTableModal() {
       const tbody = document.getElementById('tpTableBody');
       const tpSchools = schools
-        .filter(s => !!s.topPick)
+        .filter(isActiveTopPick)
         .sort((a, b) => a.topPick.rank - b.topPick.rank);
 
       const q = tpModalState.query.trim().toLowerCase();
@@ -5464,7 +5464,7 @@
     function buildLightboxSlides() {
       const slides = [];
       schools
-        .filter(s => s.topPick && s.topPick.photos && s.topPick.photos.length)
+        .filter(s => isActiveTopPick(s) && s.topPick.photos && s.topPick.photos.length)
         .sort((a, b) => a.topPick.rank - b.topPick.rank)
         .forEach(s => {
           const tp = s.topPick;

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-02 20:20",
+    "updatedAt": "2027-01-02 20:46",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -94,26 +94,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
-      "topPick": {
-        "rank": 1,
-        "docName": "방원중",
-        "baseName": "방원중학교",
-        "rowColor": "#ffffff",
-        "group": "primary",
-        "groupLabel": "3시간 기본",
-        "location": "강서구 방화역",
-        "weekdayHours": "19-22",
-        "lastApply": "1.2.~1.9.",
-        "thisApply": "",
-        "parking": "확인X",
-        "hourlyPrice": "문의",
-        "hoop": "천장식",
-        "hoopCat": "ceiling",
-        "docNote": "땅바닥 부적합",
-        "photos": [
-          "assets/gym_photos/01_bangwon_ms_1.jpg"
-        ]
-      },
+      "topPick": null,
       "nearSubway": [
         {
           "n": "개화산",
@@ -315,26 +296,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
-      "topPick": {
-        "rank": 27,
-        "docName": "삼전초",
-        "baseName": "서울삼전초등학교",
-        "rowColor": "#ea9999",
-        "group": "unfit",
-        "groupLabel": "시설 부적합(빨강)",
-        "location": "송파구 석촌고분역",
-        "weekdayHours": "19-22",
-        "lastApply": "1.5~1.14.",
-        "thisApply": "",
-        "parking": "확인X",
-        "hourlyPrice": "2만",
-        "hoop": "-",
-        "hoopCat": "other",
-        "docNote": "농구라인 X",
-        "photos": [
-          "assets/gym_photos/27_samjeon_es_1.jpg"
-        ]
-      },
+      "topPick": null,
       "nearSubway": [
         {
           "n": "석촌고분",
@@ -473,7 +435,7 @@
       },
       "parkCat": "no",
       "topPick": {
-        "rank": 2,
+        "rank": 1,
         "docName": "공항고",
         "baseName": "공항고등학교",
         "rowColor": "#ffffff",
@@ -1372,7 +1334,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 21,
+        "rank": 20,
         "docName": "중화고",
         "baseName": "중화고등학교",
         "rowColor": "#f9cb9c",
@@ -1670,7 +1632,7 @@
       },
       "parkCat": "no",
       "topPick": {
-        "rank": 3,
+        "rank": 2,
         "docName": "선유고",
         "baseName": "선유고등학교",
         "rowColor": "#ffffff",
@@ -1828,7 +1790,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 4,
+        "rank": 3,
         "docName": "삼성고",
         "baseName": "삼성고등학교",
         "rowColor": "#fdf5d0",
@@ -2179,7 +2141,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 5,
+        "rank": 4,
         "docName": "양서중",
         "baseName": "양서중학교",
         "rowColor": "#ffffff",
@@ -2329,7 +2291,7 @@
       },
       "parkCat": "no",
       "topPick": {
-        "rank": 22,
+        "rank": 21,
         "docName": "신석초",
         "baseName": "서울신석초등학교",
         "rowColor": "#f9cb9c",
@@ -2673,7 +2635,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 7,
+        "rank": 6,
         "docName": "당곡중",
         "baseName": "당곡중학교",
         "rowColor": "#ffffff",
@@ -2760,26 +2722,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
-      "topPick": {
-        "rank": 29,
-        "docName": "목동초",
-        "baseName": "서울목동초등학교",
-        "rowColor": "#ea9999",
-        "group": "unfit",
-        "groupLabel": "시설 부적합(빨강)",
-        "location": "양천구 신정동",
-        "weekdayHours": "17-22",
-        "lastApply": "1.16.~1.20.",
-        "thisApply": "",
-        "parking": "불가",
-        "hourlyPrice": "2만",
-        "hoop": "-",
-        "hoopCat": "other",
-        "docNote": "농구라인X",
-        "photos": [
-          "assets/gym_photos/29_mokdong_es_1.jpg"
-        ]
-      },
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오목교",
@@ -2849,7 +2792,7 @@
       },
       "parkCat": "ok",
       "topPick": {
-        "rank": 6,
+        "rank": 5,
         "docName": "서울공고",
         "baseName": "서울공업고등학교",
         "rowColor": "#fdf5d0",
@@ -2938,7 +2881,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 9,
+        "rank": 8,
         "docName": "강남초",
         "baseName": "서울강남초등학교",
         "rowColor": "#ffffff",
@@ -3026,7 +2969,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 8,
+        "rank": 7,
         "docName": "중경고",
         "baseName": "중경고등학교",
         "rowColor": "#fdf5d0",
@@ -3171,7 +3114,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 23,
+        "rank": 22,
         "docName": "선유중",
         "baseName": "선유중학교",
         "rowColor": "#f9cb9c",
@@ -3726,26 +3669,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
-      "topPick": {
-        "rank": 28,
-        "docName": "목동중",
-        "baseName": "목동중학교",
-        "rowColor": "#ea9999",
-        "group": "unfit",
-        "groupLabel": "시설 부적합(빨강)",
-        "location": "양천구 오목교역",
-        "weekdayHours": "19-22",
-        "lastApply": "~1.4.",
-        "thisApply": "",
-        "parking": "확인X",
-        "hourlyPrice": "2만",
-        "hoop": "벽에 박힘",
-        "hoopCat": "other",
-        "docNote": "골대 부실",
-        "photos": [
-          "assets/gym_photos/28_mokdong_ms_1.jpg"
-        ]
-      },
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오목교",
@@ -4153,7 +4077,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 10,
+        "rank": 9,
         "docName": "면남초",
         "baseName": "서울면남초등학교",
         "rowColor": "#fdf5d0",
@@ -4575,7 +4499,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 11,
+        "rank": 10,
         "docName": "독산고",
         "baseName": "독산고등학교",
         "rowColor": "#ffffff",
@@ -5127,7 +5051,7 @@
       },
       "parkCat": "ok",
       "topPick": {
-        "rank": 24,
+        "rank": 23,
         "docName": "영등포고",
         "baseName": "영등포고등학교",
         "rowColor": "#f9cb9c",
@@ -6276,7 +6200,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 13,
+        "rank": 12,
         "docName": "당곡고",
         "baseName": "당곡고등학교",
         "rowColor": "#ffffff",
@@ -6364,7 +6288,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 12,
+        "rank": 11,
         "docName": "명일초",
         "baseName": "서울명일초등학교",
         "rowColor": "#ffffff",
@@ -7387,7 +7311,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 25,
+        "rank": 24,
         "docName": "강신중",
         "baseName": "강신중학교",
         "rowColor": "#f9cb9c",
@@ -7606,7 +7530,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 15,
+        "rank": 14,
         "docName": "신목중",
         "baseName": "신목중학교",
         "rowColor": "#ffffff",
@@ -8151,7 +8075,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 26,
+        "rank": 25,
         "docName": "당산중",
         "baseName": "당산중학교",
         "rowColor": "#f9cb9c",
@@ -8906,7 +8830,7 @@
       },
       "parkCat": "no",
       "topPick": {
-        "rank": 18,
+        "rank": 17,
         "docName": "수도여고",
         "baseName": "수도여자고등학교",
         "rowColor": "#ffffff",
@@ -10139,7 +10063,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 19,
+        "rank": 18,
         "docName": "신서중",
         "baseName": "신서중학교",
         "rowColor": "#ffffff",
@@ -10692,7 +10616,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 20,
+        "rank": 19,
         "docName": "독산초",
         "baseName": "서울독산초등학교",
         "rowColor": "#ffffff",
@@ -15802,7 +15726,7 @@
       },
       "parkCat": "unknown",
       "topPick": {
-        "rank": 16,
+        "rank": 15,
         "docName": "과천문원중",
         "baseName": "과천문원중학교",
         "rowColor": "#ffffff",
@@ -16662,7 +16586,7 @@
       },
       "parkCat": "no",
       "topPick": {
-        "rank": 14,
+        "rank": 13,
         "docName": "곡란중",
         "baseName": "곡란중학교",
         "rowColor": "#ffffff",
@@ -16806,7 +16730,7 @@
       },
       "parkCat": "no",
       "topPick": {
-        "rank": 17,
+        "rank": 16,
         "docName": "용호중",
         "baseName": "용호중학교",
         "rowColor": "#ffffff",
@@ -43433,14 +43357,8 @@
         "label": "2시간 대관",
         "color": "#f9cb9c",
         "desc": "평일 20~22시 / 19:30~21:30 (2시간)"
-      },
-      {
-        "key": "unfit",
-        "label": "시설 부적합",
-        "color": "#ea9999",
-        "desc": "농구라인 없음·골대 부실 등 부적합"
       }
     ],
-    "total": 29
+    "total": 25
   }
 }
