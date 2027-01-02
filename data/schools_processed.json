@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-02 16:45",
+    "updatedAt": "2027-01-02 20:20",
     "sheetId": "1TsGATgZeNEov_Q8d95f5X-LTRe-7Ux2Sen4MNvhmqAM",
     "tabs": [
       {
@@ -94,6 +94,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 1,
+        "docName": "방원중",
+        "baseName": "방원중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "강서구 방화역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.2.~1.9.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "문의",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "땅바닥 부적합",
+        "photos": [
+          "assets/gym_photos/01_bangwon_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "개화산",
@@ -162,6 +182,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신답",
@@ -230,6 +251,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수서",
@@ -293,6 +315,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 27,
+        "docName": "삼전초",
+        "baseName": "서울삼전초등학교",
+        "rowColor": "#ea9999",
+        "group": "unfit",
+        "groupLabel": "시설 부적합(빨강)",
+        "location": "송파구 석촌고분역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.5~1.14.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2만",
+        "hoop": "-",
+        "hoopCat": "other",
+        "docNote": "농구라인 X",
+        "photos": [
+          "assets/gym_photos/27_samjeon_es_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "석촌고분",
@@ -361,6 +403,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미아사거리",
@@ -429,6 +472,26 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 2,
+        "docName": "공항고",
+        "baseName": "공항고등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "강서구 신방화역",
+        "weekdayHours": "월수금/화목 19-22",
+        "lastApply": "1.5~1.15.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "2.5만",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/02_gonghang_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "신방화",
@@ -497,6 +560,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가양",
@@ -565,6 +629,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "하계",
@@ -633,6 +698,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중계",
@@ -694,6 +760,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "노원",
@@ -763,6 +830,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고덕",
@@ -831,6 +899,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "총신대입구",
@@ -900,6 +969,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "돌곶이",
@@ -969,6 +1039,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구로디지털단지",
@@ -1030,6 +1101,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "응암",
@@ -1091,6 +1163,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방학",
@@ -1159,6 +1232,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "영등포",
@@ -1227,6 +1301,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "석계",
@@ -1296,6 +1371,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 21,
+        "docName": "중화고",
+        "baseName": "중화고등학교",
+        "rowColor": "#f9cb9c",
+        "group": "two_hour",
+        "groupLabel": "2시간 대관(주황)",
+        "location": "중랑구 상봉역",
+        "weekdayHours": "20-22",
+        "lastApply": "1.12~1.21.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "안 보임",
+        "hoopCat": "not_visible",
+        "docNote": "라인O, 농구 문의",
+        "photos": [
+          "assets/gym_photos/21_junghwa_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "중화",
@@ -1364,6 +1459,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "여의나루",
@@ -1433,6 +1529,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구로",
@@ -1502,6 +1599,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가좌",
@@ -1571,6 +1669,26 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 3,
+        "docName": "선유고",
+        "baseName": "선유고등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "영등포구 당산역",
+        "weekdayHours": "19-22 (수X)",
+        "lastApply": "1.13.~1.19.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "2만",
+        "hoop": "이동식",
+        "hoopCat": "portable",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/03_seonyu_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "선유도",
@@ -1640,6 +1758,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방학",
@@ -1708,6 +1827,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 4,
+        "docName": "삼성고",
+        "baseName": "삼성고등학교",
+        "rowColor": "#fdf5d0",
+        "group": "highlight",
+        "groupLabel": "문서 강조(노랑)",
+        "location": "관악구 관악산역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.14.~1.20.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "배드민턴 점유, 어려움",
+        "photos": [
+          "assets/gym_photos/04_samsung_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "관악산",
@@ -1776,6 +1915,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "봉천",
@@ -1844,6 +1984,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "장지",
@@ -1905,6 +2046,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수색",
@@ -1974,6 +2116,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "한성대입구",
@@ -2035,6 +2178,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 5,
+        "docName": "양서중",
+        "baseName": "양서중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "양천구 신월동",
+        "weekdayHours": "19-22",
+        "lastApply": "1.15.~1.21.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/05_yangseo_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "화곡",
@@ -2096,6 +2259,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "화계",
@@ -2164,6 +2328,27 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 22,
+        "docName": "신석초",
+        "baseName": "서울신석초등학교",
+        "rowColor": "#f9cb9c",
+        "group": "two_hour",
+        "groupLabel": "2시간 대관(주황)",
+        "location": "마포구 광흥창,마포역",
+        "weekdayHours": "20-22",
+        "lastApply": "1.15.~1.19.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "?",
+        "hoop": "이동식",
+        "hoopCat": "portable",
+        "docNote": "분기별 대관",
+        "photos": [
+          "assets/gym_photos/22_sinseok_es_1.jpg",
+          "assets/gym_photos/22_sinseok_es_2.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "대흥",
@@ -2232,6 +2417,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신정네거리",
@@ -2293,6 +2479,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어린이대공원",
@@ -2361,6 +2548,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구파발",
@@ -2422,6 +2610,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "우장산",
@@ -2483,6 +2672,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 7,
+        "docName": "당곡중",
+        "baseName": "당곡중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "관악구 봉천동",
+        "weekdayHours": "19-22 (수만)",
+        "lastApply": "1.16.~1.23.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "문의",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "평일은 수요일만",
+        "photos": [
+          "assets/gym_photos/07_danggok_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "당곡",
@@ -2551,6 +2760,26 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 29,
+        "docName": "목동초",
+        "baseName": "서울목동초등학교",
+        "rowColor": "#ea9999",
+        "group": "unfit",
+        "groupLabel": "시설 부적합(빨강)",
+        "location": "양천구 신정동",
+        "weekdayHours": "17-22",
+        "lastApply": "1.16.~1.20.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "2만",
+        "hoop": "-",
+        "hoopCat": "other",
+        "docNote": "농구라인X",
+        "photos": [
+          "assets/gym_photos/29_mokdong_es_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "오목교",
@@ -2619,6 +2848,26 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": {
+        "rank": 6,
+        "docName": "서울공고",
+        "baseName": "서울공업고등학교",
+        "rowColor": "#fdf5d0",
+        "group": "highlight",
+        "groupLabel": "문서 강조(노랑)",
+        "location": "동작구 보라매역",
+        "weekdayHours": "18:30-21:30",
+        "lastApply": "1.15.~1.19.",
+        "thisApply": "",
+        "parking": "1대1시간1천",
+        "hourlyPrice": "2만",
+        "hoop": "이동식",
+        "hoopCat": "portable",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/06_seoultech_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "보라매",
@@ -2688,6 +2937,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 9,
+        "docName": "강남초",
+        "baseName": "서울강남초등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "동작구 상도역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.19.~1.23.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2만",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "농구 가능 문의",
+        "photos": [
+          "assets/gym_photos/09_gangnam_es_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "상도",
@@ -2756,6 +3025,27 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 8,
+        "docName": "중경고",
+        "baseName": "중경고등학교",
+        "rowColor": "#fdf5d0",
+        "group": "highlight",
+        "groupLabel": "문서 강조(노랑)",
+        "location": "용산구 이촌역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.19.~2.2.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2만",
+        "hoop": "이동식",
+        "hoopCat": "portable",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/08_jungkyung_hs_1.jpg",
+          "assets/gym_photos/08_jungkyung_hs_2.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "이촌",
@@ -2818,6 +3108,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "독산",
@@ -2879,6 +3170,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 23,
+        "docName": "선유중",
+        "baseName": "선유중학교",
+        "rowColor": "#f9cb9c",
+        "group": "two_hour",
+        "groupLabel": "2시간 대관(주황)",
+        "location": "영등포구 당산역",
+        "weekdayHours": "19:30-21:30",
+        "lastApply": "1.19.~1.23.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "?",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/23_seonyu_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "선유도",
@@ -2948,6 +3259,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "문래",
@@ -3017,6 +3329,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중랑",
@@ -3079,6 +3392,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미아",
@@ -3147,6 +3461,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "마들",
@@ -3208,6 +3523,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "장승배기",
@@ -3276,6 +3592,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "공덕",
@@ -3347,6 +3664,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신정네거리",
@@ -3408,6 +3726,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 28,
+        "docName": "목동중",
+        "baseName": "목동중학교",
+        "rowColor": "#ea9999",
+        "group": "unfit",
+        "groupLabel": "시설 부적합(빨강)",
+        "location": "양천구 오목교역",
+        "weekdayHours": "19-22",
+        "lastApply": "~1.4.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2만",
+        "hoop": "벽에 박힘",
+        "hoopCat": "other",
+        "docNote": "골대 부실",
+        "photos": [
+          "assets/gym_photos/28_mokdong_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "오목교",
@@ -3476,6 +3814,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수유",
@@ -3537,6 +3876,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "광명사거리",
@@ -3598,6 +3938,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "창신",
@@ -3667,6 +4008,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "회기",
@@ -3740,6 +4082,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동작",
@@ -3809,6 +4152,27 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 10,
+        "docName": "면남초",
+        "baseName": "서울면남초등학교",
+        "rowColor": "#fdf5d0",
+        "group": "highlight",
+        "groupLabel": "문서 강조(노랑)",
+        "location": "중랑구 사가정역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.20.~1.22.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "8천",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "농구 가능 문의",
+        "photos": [
+          "assets/gym_photos/10_myeonnam_es_1.jpg",
+          "assets/gym_photos/10_myeonnam_es_2.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "사가정",
@@ -3877,6 +4241,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "노원",
@@ -3946,6 +4311,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서울숲",
@@ -4014,6 +4380,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "독바위",
@@ -4075,6 +4442,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "천왕",
@@ -4136,6 +4504,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "잠실나루",
@@ -4205,6 +4574,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 11,
+        "docName": "독산고",
+        "baseName": "독산고등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "금천구 독산동",
+        "weekdayHours": "19-22",
+        "lastApply": "1.21.~1.30.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2만",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "1~2월 공사, 공고 확인",
+        "photos": [
+          "assets/gym_photos/11_doksan_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "구로디지털단지",
@@ -4266,6 +4655,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "숭실대입구",
@@ -4327,6 +4717,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상왕십리",
@@ -4395,6 +4786,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신목동",
@@ -4463,6 +4855,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신정네거리",
@@ -4531,6 +4924,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보문",
@@ -4600,6 +4994,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보문",
@@ -4669,6 +5064,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "양천구청",
@@ -4730,6 +5126,26 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": {
+        "rank": 24,
+        "docName": "영등포고",
+        "baseName": "영등포고등학교",
+        "rowColor": "#f9cb9c",
+        "group": "two_hour",
+        "groupLabel": "2시간 대관(주황)",
+        "location": "동작구 대방역",
+        "weekdayHours": "20-22",
+        "lastApply": "1.23.~1.30.",
+        "thisApply": "",
+        "parking": "문의",
+        "hourlyPrice": "2.5만원",
+        "hoop": "벽+이동식",
+        "hoopCat": "portable",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/24_yeongdeungpo_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "장승배기",
@@ -4799,6 +5215,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대림",
@@ -4861,6 +5278,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "연신내",
@@ -4931,6 +5349,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "양재시민의숲",
@@ -4992,6 +5411,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "공릉",
@@ -5060,6 +5480,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "장승배기",
@@ -5128,6 +5549,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "암사역사공원",
@@ -5196,6 +5618,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "우장산",
@@ -5264,6 +5687,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상계",
@@ -5325,6 +5749,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "공릉",
@@ -5393,6 +5818,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "건대입구",
@@ -5462,6 +5888,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "마포구청",
@@ -5530,6 +5957,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "우장산",
@@ -5591,6 +6019,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "송정",
@@ -5659,6 +6088,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "송정",
@@ -5720,6 +6150,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "개봉",
@@ -5781,6 +6212,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대림",
@@ -5843,6 +6275,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 13,
+        "docName": "당곡고",
+        "baseName": "당곡고등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "관악구 보라매역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.28.~2.3.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "라인O, 농구 문의",
+        "photos": [
+          "assets/gym_photos/13_danggok_hs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "당곡",
@@ -5911,6 +6363,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 12,
+        "docName": "명일초",
+        "baseName": "서울명일초등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "강동구 명일역",
+        "weekdayHours": "19-22",
+        "lastApply": "1.28.~1.30.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "배드민턴 점유, 농구 가능 문의",
+        "photos": [
+          "assets/gym_photos/12_myeongil_es_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "명일",
@@ -5979,6 +6451,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "도봉",
@@ -6048,6 +6521,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "개포동",
@@ -6116,6 +6590,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "관악산",
@@ -6184,6 +6659,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구파발",
@@ -6252,6 +6728,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "마들",
@@ -6320,6 +6797,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오류동",
@@ -6381,6 +6859,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방배",
@@ -6449,6 +6928,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방학",
@@ -6510,6 +6990,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "복정",
@@ -6572,6 +7053,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "독산",
@@ -6633,6 +7115,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성수",
@@ -6702,6 +7185,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보문",
@@ -6771,6 +7255,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "아현",
@@ -6839,6 +7324,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "화곡",
@@ -6900,6 +7386,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 25,
+        "docName": "강신중",
+        "baseName": "강신중학교",
+        "rowColor": "#f9cb9c",
+        "group": "two_hour",
+        "groupLabel": "2시간 대관(주황)",
+        "location": "양천구 신월동",
+        "weekdayHours": "20-22",
+        "lastApply": "2.2.~2.5.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/25_gangsin_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "신정네거리",
@@ -6961,6 +7467,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대청",
@@ -7029,6 +7536,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신풍",
@@ -7097,6 +7605,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 15,
+        "docName": "신목중",
+        "baseName": "신목중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "양천구 목동",
+        "weekdayHours": "19-22",
+        "lastApply": "2.2.~2.6.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "",
+        "photos": [
+          "assets/gym_photos/15_sinmok_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "염창",
@@ -7158,6 +7686,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상계",
@@ -7227,6 +7756,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "쌍문",
@@ -7288,6 +7818,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방학",
@@ -7356,6 +7887,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대림",
@@ -7425,6 +7957,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "경복궁",
@@ -7493,6 +8026,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용마산",
@@ -7554,6 +8088,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "숭실대입구",
@@ -7615,6 +8150,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 26,
+        "docName": "당산중",
+        "baseName": "당산중학교",
+        "rowColor": "#f9cb9c",
+        "group": "two_hour",
+        "groupLabel": "2시간 대관(주황)",
+        "location": "영등포구 당산동",
+        "weekdayHours": "20-22",
+        "lastApply": "2.3.~2.5.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "1.5~2.5만",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "농구 가능 문의",
+        "photos": [
+          "assets/gym_photos/26_dangsan_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "당산",
@@ -7677,6 +8232,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강동구청",
@@ -7738,6 +8294,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중계",
@@ -7806,6 +8363,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미아사거리",
@@ -7874,6 +8432,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "월계",
@@ -7942,6 +8501,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "창동",
@@ -8011,6 +8571,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "무악재",
@@ -8072,6 +8633,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성수",
@@ -8141,6 +8703,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청구",
@@ -8211,6 +8774,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정릉",
@@ -8279,6 +8843,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "봉은사",
@@ -8340,6 +8905,26 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 18,
+        "docName": "수도여고",
+        "baseName": "수도여자고등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "동작구 신대방동",
+        "weekdayHours": "19-22",
+        "lastApply": "2.20.~2.24.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "2만",
+        "hoop": "안 보임",
+        "hoopCat": "not_visible",
+        "docNote": "라인O, 농구 문의",
+        "photos": [
+          "assets/gym_photos/18_sudo_ghs_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "보라매공원",
@@ -8408,6 +8993,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "회기",
@@ -8471,6 +9057,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "개포동",
@@ -8539,6 +9126,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신설동",
@@ -8609,6 +9197,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "천왕",
@@ -8670,6 +9259,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신대방",
@@ -8738,6 +9328,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "창동",
@@ -8807,6 +9398,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "양천구청",
@@ -8868,6 +9460,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "염창",
@@ -8936,6 +9529,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "녹사평",
@@ -9004,6 +9598,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상수",
@@ -9072,6 +9667,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "면목",
@@ -9140,6 +9736,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "월계",
@@ -9201,6 +9798,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수락산",
@@ -9269,6 +9867,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "석촌",
@@ -9338,6 +9937,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중계",
@@ -9407,6 +10007,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "문정",
@@ -9475,6 +10076,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "일원",
@@ -9536,6 +10138,27 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 19,
+        "docName": "신서중",
+        "baseName": "신서중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "양천구 신정동",
+        "weekdayHours": "19-22",
+        "lastApply": "3.25.~3.31.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "2.5만원",
+        "hoop": "이동식",
+        "hoopCat": "portable",
+        "docNote": "1개 단체만",
+        "photos": [
+          "assets/gym_photos/19_sinseo_ms_1.jpg",
+          "assets/gym_photos/19_sinseo_ms_2.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "신정네거리",
@@ -9604,6 +10227,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대림",
@@ -9673,6 +10297,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "홍제",
@@ -9734,6 +10359,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서울대벤처타운",
@@ -9795,6 +10421,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "망우",
@@ -9857,6 +10484,7 @@
         "label": "분기·단기"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어린이대공원",
@@ -9925,6 +10553,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "행당",
@@ -9993,6 +10622,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남성",
@@ -10061,6 +10691,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 20,
+        "docName": "독산초",
+        "baseName": "서울독산초등학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "금천구 독산동",
+        "weekdayHours": "19-22",
+        "lastApply": "8.20.~8.26.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "문의",
+        "hoop": "안 보임",
+        "hoopCat": "not_visible",
+        "docNote": "라인O, 농구 문의",
+        "photos": [
+          "assets/gym_photos/20_doksan_es_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "독산",
@@ -10122,6 +10772,7 @@
         "label": "분기·단기"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "화곡",
@@ -10183,6 +10834,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보라매",
@@ -10252,6 +10904,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "목동",
@@ -10320,6 +10973,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보라매",
@@ -10389,6 +11043,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가오리",
@@ -10457,6 +11112,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상계",
@@ -10518,6 +11174,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "등촌",
@@ -10579,6 +11236,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보라매공원",
@@ -10647,6 +11305,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "선유도",
@@ -10716,6 +11375,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "장승배기",
@@ -10785,6 +11445,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신대방",
@@ -10853,6 +11514,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방이",
@@ -10921,6 +11583,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "한성백제",
@@ -10989,6 +11652,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "석촌고분",
@@ -11057,6 +11721,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방이",
@@ -11126,6 +11791,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "잠실나루",
@@ -11194,6 +11860,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "개롱",
@@ -11263,6 +11930,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "송파",
@@ -11332,6 +12000,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "장지",
@@ -11400,6 +12069,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "광나루",
@@ -11461,6 +12131,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "광나루",
@@ -11529,6 +12200,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "아차산",
@@ -11597,6 +12269,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서빙고",
@@ -11658,6 +12331,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금천구청",
@@ -11719,6 +12393,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금천구청",
@@ -11780,6 +12455,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금천구청",
@@ -11841,6 +12517,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금천구청",
@@ -11909,6 +12586,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "옥수",
@@ -11978,6 +12656,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금호",
@@ -12047,6 +12726,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구로디지털단지",
@@ -12115,6 +12795,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강일",
@@ -12176,6 +12857,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "암사",
@@ -12245,6 +12927,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중앙보훈병원",
@@ -12313,6 +12996,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상일동",
@@ -12381,6 +13065,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고덕",
@@ -12442,6 +13127,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명일",
@@ -12510,6 +13196,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "굽은다리",
@@ -12578,6 +13265,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강일",
@@ -12646,6 +13334,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "을지로4가",
@@ -12716,6 +13405,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성신여대입구",
@@ -12785,6 +13475,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "월곡",
@@ -12853,6 +13544,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "북한산보국문",
@@ -12914,6 +13606,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "석계",
@@ -12983,6 +13676,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "염창",
@@ -13044,6 +13738,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "까치산",
@@ -13106,6 +13801,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "양천구청",
@@ -13174,6 +13870,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신정네거리",
@@ -13235,6 +13932,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "까치산",
@@ -13297,6 +13995,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "화곡",
@@ -13358,6 +14057,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "염창",
@@ -13426,6 +14126,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "증산",
@@ -13495,6 +14196,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "불광",
@@ -13564,6 +14266,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "새절",
@@ -13632,6 +14335,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "지축",
@@ -13693,6 +14397,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구파발",
@@ -13754,6 +14459,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "양천향교",
@@ -13815,6 +14521,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "마곡",
@@ -13876,6 +14583,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "발산",
@@ -13944,6 +14652,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "화곡",
@@ -14013,6 +14722,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강남",
@@ -14083,6 +14793,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "솔샘",
@@ -14151,6 +14862,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "솔샘",
@@ -14219,6 +14931,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수유",
@@ -14280,6 +14993,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "화계",
@@ -14348,6 +15062,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가오리",
@@ -14416,6 +15131,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상계",
@@ -14477,6 +15193,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "방학",
@@ -14545,6 +15262,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "월계",
@@ -14606,6 +15324,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "하계",
@@ -14674,6 +15393,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중계",
@@ -14742,6 +15462,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수락산",
@@ -14810,6 +15531,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "마들",
@@ -14878,6 +15600,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "중계",
@@ -14946,6 +15669,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수유",
@@ -15007,6 +15731,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "창동",
@@ -15076,6 +15801,26 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": {
+        "rank": 16,
+        "docName": "과천문원중",
+        "baseName": "과천문원중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "과천 별양동",
+        "weekdayHours": "19-22",
+        "lastApply": "2.6.~2.12.",
+        "thisApply": "",
+        "parking": "확인X",
+        "hourlyPrice": "문의",
+        "hoop": "천장식",
+        "hoopCat": "ceiling",
+        "docNote": "1팀만 개방",
+        "photos": [
+          "assets/gym_photos/16_gwacheon_munwon_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "정부과천청사",
@@ -15137,6 +15882,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "과천",
@@ -15198,6 +15944,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -15259,6 +16006,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "과천",
@@ -15327,6 +16075,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "과천",
@@ -15395,6 +16144,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "과천",
@@ -15463,6 +16213,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "과천",
@@ -15531,6 +16282,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정부과천청사",
@@ -15592,6 +16344,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -15653,6 +16406,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -15714,6 +16468,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정부과천청사",
@@ -15782,6 +16537,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정부과천청사",
@@ -15843,6 +16599,7 @@
         "label": "연 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -15904,6 +16661,26 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 14,
+        "docName": "곡란중",
+        "baseName": "곡란중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "군포 산본동",
+        "weekdayHours": "월수/화목 19-22",
+        "lastApply": "1.30.~2.5.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "2시간 2만",
+        "hoop": "안 보임",
+        "hoopCat": "not_visible",
+        "docNote": "라인O, 농구 문의",
+        "photos": [
+          "assets/gym_photos/14_gongnan_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "금정",
@@ -15966,6 +16743,7 @@
         "label": "반기 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -16027,6 +16805,26 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": {
+        "rank": 17,
+        "docName": "용호중",
+        "baseName": "용호중학교",
+        "rowColor": "#ffffff",
+        "group": "primary",
+        "groupLabel": "3시간 기본",
+        "location": "군포 당동",
+        "weekdayHours": "19-22 (수X)",
+        "lastApply": "2.9.~2.13.",
+        "thisApply": "",
+        "parking": "불가",
+        "hourlyPrice": "2시간 2만",
+        "hoop": "안 보임",
+        "hoopCat": "not_visible",
+        "docNote": "석면공사 확인, 라인O, 농구 문의",
+        "photos": [
+          "assets/gym_photos/17_yongho_ms_1.jpg"
+        ]
+      },
       "nearSubway": [
         {
           "n": "당정",
@@ -16088,6 +16886,7 @@
         "label": "연 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16156,6 +16955,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16224,6 +17024,7 @@
         "label": "반기 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16285,6 +17086,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대야미",
@@ -16346,6 +17148,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -16408,6 +17211,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -16469,6 +17273,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16530,6 +17335,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -16591,6 +17397,7 @@
         "label": "반기 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -16652,6 +17459,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16713,6 +17521,7 @@
         "label": "분기 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16781,6 +17590,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16849,6 +17659,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -16910,6 +17721,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -16972,6 +17784,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -17041,6 +17854,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대야미",
@@ -17102,6 +17916,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -17170,6 +17985,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -17238,6 +18054,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -17299,6 +18116,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -17361,6 +18179,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -17422,6 +18241,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -17490,6 +18310,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "대야미",
@@ -17551,6 +18372,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -17612,6 +18434,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -17673,6 +18496,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -17734,6 +18558,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -17795,6 +18620,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -17856,6 +18682,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -17924,6 +18751,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -17985,6 +18813,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -18046,6 +18875,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -18114,6 +18944,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -18175,6 +19006,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -18237,6 +19069,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -18306,6 +19139,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -18374,6 +19208,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -18442,6 +19277,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -18503,6 +19339,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산본",
@@ -18564,6 +19401,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수리산",
@@ -18625,6 +19463,7 @@
         "label": ""
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -18686,6 +19525,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -18747,6 +19587,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -18808,6 +19649,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -18869,6 +19711,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -18930,6 +19773,7 @@
         "label": "분기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -18991,6 +19835,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "평촌",
@@ -19052,6 +19897,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "평촌",
@@ -19113,6 +19959,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -19174,6 +20021,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -19235,6 +20083,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -19296,6 +20145,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -19357,6 +20207,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -19418,6 +20269,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -19479,6 +20331,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -19540,6 +20393,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -19601,6 +20455,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -19662,6 +20517,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -19723,6 +20579,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -19784,6 +20641,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "평촌",
@@ -19845,6 +20703,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "당정",
@@ -19906,6 +20765,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -19968,6 +20828,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -20029,6 +20890,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "의왕",
@@ -20090,6 +20952,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -20151,6 +21014,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "평촌",
@@ -20212,6 +21076,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "군포",
@@ -20273,6 +21138,7 @@
         "label": ""
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "금정",
@@ -20335,6 +21201,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "인덕원",
@@ -20396,6 +21263,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -20457,6 +21325,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -20518,6 +21387,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신흥",
@@ -20579,6 +21449,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -20647,6 +21518,7 @@
         "label": "분기·단기"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신흥",
@@ -20708,6 +21580,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -20769,6 +21642,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -20838,6 +21712,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -20900,6 +21775,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -20961,6 +21837,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -21029,6 +21906,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산성",
@@ -21097,6 +21975,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "모란",
@@ -21166,6 +22045,7 @@
         "label": "분기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산성",
@@ -21227,6 +22107,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -21288,6 +22169,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -21349,6 +22231,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신흥",
@@ -21410,6 +22293,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "모란",
@@ -21479,6 +22363,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -21541,6 +22426,7 @@
         "label": "반기 대관"
       },
       "parkCat": "ok",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -21602,6 +22488,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -21671,6 +22558,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "모란",
@@ -21733,6 +22621,7 @@
         "label": "분기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "복정",
@@ -21795,6 +22684,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -21856,6 +22746,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -21924,6 +22815,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -21992,6 +22884,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -22053,6 +22946,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -22115,6 +23009,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -22177,6 +23072,7 @@
         "label": "분기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신흥",
@@ -22245,6 +23141,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -22307,6 +23204,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -22376,6 +23274,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -22446,6 +23345,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -22516,6 +23416,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -22584,6 +23485,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -22645,6 +23547,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -22713,6 +23616,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산성",
@@ -22774,6 +23678,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "단대오거리",
@@ -22842,6 +23747,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산성",
@@ -22903,6 +23809,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "태평",
@@ -22972,6 +23879,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -23041,6 +23949,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -23102,6 +24011,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -23163,6 +24073,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "복정",
@@ -23225,6 +24136,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -23286,6 +24198,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -23347,6 +24260,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "이매",
@@ -23417,6 +24331,7 @@
         "label": "분기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -23478,6 +24393,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -23540,6 +24456,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산성",
@@ -23608,6 +24525,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가천대",
@@ -23676,6 +24594,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -23737,6 +24656,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -23805,6 +24725,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -23866,6 +24787,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -23927,6 +24849,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "단대오거리",
@@ -23988,6 +24911,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -24050,6 +24974,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -24111,6 +25036,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -24173,6 +25099,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -24234,6 +25161,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "단대오거리",
@@ -24295,6 +25223,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -24356,6 +25285,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -24425,6 +25355,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성남",
@@ -24495,6 +25426,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -24556,6 +25488,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -24617,6 +25550,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -24679,6 +25613,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -24740,6 +25675,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -24801,6 +25737,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -24862,6 +25799,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -24923,6 +25861,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성남",
@@ -24993,6 +25932,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -25055,6 +25995,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가천대",
@@ -25123,6 +26064,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -25185,6 +26127,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -25247,6 +26190,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -25308,6 +26252,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -25369,6 +26314,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -25438,6 +26384,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신흥",
@@ -25506,6 +26453,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -25574,6 +26522,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -25644,6 +26593,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -25706,6 +26656,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -25767,6 +26718,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -25829,6 +26781,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -25890,6 +26843,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -25951,6 +26905,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "이매",
@@ -26021,6 +26976,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -26083,6 +27039,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -26144,6 +27101,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가천대",
@@ -26212,6 +27170,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -26274,6 +27233,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -26336,6 +27296,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -26397,6 +27358,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -26458,6 +27420,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -26519,6 +27482,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -26580,6 +27544,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성남",
@@ -26650,6 +27615,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -26712,6 +27678,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -26774,6 +27741,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -26836,6 +27804,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -26897,6 +27866,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -26958,6 +27928,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -27019,6 +27990,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -27080,6 +28052,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -27142,6 +28115,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -27204,6 +28178,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -27266,6 +28241,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -27335,6 +28311,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "이매",
@@ -27405,6 +28382,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성남",
@@ -27475,6 +28453,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -27536,6 +28515,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -27598,6 +28578,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -27659,6 +28640,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -27721,6 +28703,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -27783,6 +28766,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -27851,6 +28835,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -27919,6 +28904,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -27987,6 +28973,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -28048,6 +29035,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -28109,6 +29097,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -28171,6 +29160,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남위례",
@@ -28232,6 +29222,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -28294,6 +29285,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -28356,6 +29348,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -28418,6 +29411,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -28480,6 +29474,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "서현",
@@ -28541,6 +29536,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -28602,6 +29598,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "산성",
@@ -28663,6 +29660,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수진",
@@ -28731,6 +29729,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "이매",
@@ -28801,6 +29800,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -28862,6 +29862,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -28923,6 +29924,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "미금",
@@ -28985,6 +29987,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "야탑",
@@ -29054,6 +30057,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "모란",
@@ -29123,6 +30127,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "가천대",
@@ -29184,6 +30189,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "태평",
@@ -29252,6 +30258,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성남",
@@ -29322,6 +30329,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "단대오거리",
@@ -29383,6 +30391,7 @@
         "label": "분기·단기"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "남한산성입구",
@@ -29444,6 +30453,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "판교",
@@ -29506,6 +30516,7 @@
         "label": "분기·단기"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수내",
@@ -29567,6 +30578,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "이매",
@@ -29637,6 +30649,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "단대오거리",
@@ -29698,6 +30711,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -29760,6 +30774,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "지석",
@@ -29828,6 +30843,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -29889,6 +30905,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -29951,6 +30968,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -30012,6 +31030,7 @@
         "label": "분기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -30073,6 +31092,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "시청·용인대",
@@ -30134,6 +31154,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -30195,6 +31216,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -30256,6 +31278,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -30317,6 +31340,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "둔전",
@@ -30378,6 +31402,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -30439,6 +31464,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -30500,6 +31526,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보정",
@@ -30561,6 +31588,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -30622,6 +31650,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -30683,6 +31712,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청명",
@@ -30744,6 +31774,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "영통",
@@ -30805,6 +31836,7 @@
         "label": "분기·단기"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -30866,6 +31898,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "영통",
@@ -30927,6 +31960,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -30988,6 +32022,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -31049,6 +32084,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -31110,6 +32146,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -31171,6 +32208,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -31240,6 +32278,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -31301,6 +32340,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -31362,6 +32402,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -31430,6 +32471,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -31498,6 +32540,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동백",
@@ -31559,6 +32602,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -31627,6 +32671,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -31695,6 +32740,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -31756,6 +32802,7 @@
         "label": "분기·단기"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -31817,6 +32864,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -31885,6 +32933,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -31946,6 +32995,7 @@
         "label": "연 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -32007,6 +33057,7 @@
         "label": "반기 대관"
       },
       "parkCat": "no",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "초당",
@@ -32068,6 +33119,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -32129,6 +33181,7 @@
         "label": "분기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -32190,6 +33243,7 @@
         "label": "반기 대관"
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -32258,6 +33312,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "정자",
@@ -32320,6 +33375,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -32381,6 +33437,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -32449,6 +33506,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -32510,6 +33568,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -32571,6 +33630,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -32632,6 +33692,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -32701,6 +33762,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -32763,6 +33825,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -32824,6 +33887,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "기흥",
@@ -32893,6 +33957,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -32955,6 +34020,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -33017,6 +34083,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -33078,6 +34145,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -33139,6 +34207,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -33200,6 +34269,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -33261,6 +34331,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -33322,6 +34393,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "시청·용인대",
@@ -33383,6 +34455,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "시청·용인대",
@@ -33444,6 +34517,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -33505,6 +34579,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -33566,6 +34641,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -33627,6 +34703,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -33695,6 +34772,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -33763,6 +34841,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -33824,6 +34903,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -33885,6 +34965,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보정",
@@ -33946,6 +35027,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -34007,6 +35089,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -34068,6 +35151,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -34129,6 +35213,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -34190,6 +35275,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -34251,6 +35337,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -34313,6 +35400,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -34375,6 +35463,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -34436,6 +35525,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -34497,6 +35587,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -34558,6 +35649,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -34626,6 +35718,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -34687,6 +35780,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -34748,6 +35842,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -34809,6 +35904,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -34870,6 +35966,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -34931,6 +36028,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -34992,6 +36090,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보정",
@@ -35053,6 +36152,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "삼가",
@@ -35121,6 +36221,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -35182,6 +36283,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상갈",
@@ -35243,6 +36345,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "지석",
@@ -35304,6 +36407,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "지석",
@@ -35365,6 +36469,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -35426,6 +36531,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -35487,6 +36593,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -35548,6 +36655,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -35616,6 +36724,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -35677,6 +36786,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -35738,6 +36848,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "망포",
@@ -35799,6 +36910,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "영통",
@@ -35860,6 +36972,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동백",
@@ -35921,6 +37034,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청명",
@@ -35982,6 +37096,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -36043,6 +37158,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -36104,6 +37220,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강남대",
@@ -36172,6 +37289,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강남대",
@@ -36240,6 +37358,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강남대",
@@ -36308,6 +37427,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -36370,6 +37490,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "구성",
@@ -36432,6 +37553,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -36493,6 +37615,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -36554,6 +37677,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -36615,6 +37739,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -36676,6 +37801,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -36737,6 +37863,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -36798,6 +37925,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -36859,6 +37987,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "기흥",
@@ -36928,6 +38057,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "기흥",
@@ -36990,6 +38120,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -37051,6 +38182,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -37112,6 +38244,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -37173,6 +38306,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -37234,6 +38368,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -37295,6 +38430,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -37363,6 +38499,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -37424,6 +38561,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -37485,6 +38623,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -37546,6 +38685,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -37614,6 +38754,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "둔전",
@@ -37675,6 +38816,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -37736,6 +38878,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -37797,6 +38940,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -37865,6 +39009,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -37933,6 +39078,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -37994,6 +39140,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -38055,6 +39202,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -38116,6 +39264,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -38177,6 +39326,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "둔전",
@@ -38238,6 +39388,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -38299,6 +39450,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동백",
@@ -38360,6 +39512,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동백",
@@ -38421,6 +39574,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -38482,6 +39636,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보평",
@@ -38550,6 +39705,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -38618,6 +39774,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -38686,6 +39843,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -38747,6 +39905,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "신갈",
@@ -38808,6 +39967,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -38869,6 +40029,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보정",
@@ -38930,6 +40091,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -38991,6 +40153,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -39052,6 +40215,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -39113,6 +40277,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "초당",
@@ -39181,6 +40346,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -39242,6 +40408,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -39303,6 +40470,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -39364,6 +40532,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "강남대",
@@ -39433,6 +40602,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -39494,6 +40664,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "김량장",
@@ -39555,6 +40726,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -39616,6 +40788,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -39677,6 +40850,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -39738,6 +40912,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -39799,6 +40974,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -39860,6 +41036,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -39921,6 +41098,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -39982,6 +41160,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보평",
@@ -40043,6 +41222,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -40104,6 +41284,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -40172,6 +41353,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "동천",
@@ -40240,6 +41422,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "오리",
@@ -40308,6 +41491,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "상현",
@@ -40369,6 +41553,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "지석",
@@ -40430,6 +41615,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "지석",
@@ -40498,6 +41684,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "고진",
@@ -40559,6 +41746,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -40620,6 +41808,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "명지대",
@@ -40681,6 +41870,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "시청·용인대",
@@ -40742,6 +41932,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청명",
@@ -40803,6 +41994,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -40864,6 +42056,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "어정",
@@ -40925,6 +42118,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "초당",
@@ -40993,6 +42187,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -41054,6 +42249,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -41115,6 +42311,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -41176,6 +42373,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "둔전",
@@ -41237,6 +42435,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "전대·에버랜드",
@@ -41298,6 +42497,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -41366,6 +42566,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -41427,6 +42628,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -41488,6 +42690,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "보평",
@@ -41549,6 +42752,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "용인중앙시장",
@@ -41610,6 +42814,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -41671,6 +42876,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -41732,6 +42938,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "죽전",
@@ -41793,6 +43000,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -41854,6 +43062,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "수지구청",
@@ -41915,6 +43124,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "성복",
@@ -41976,6 +43186,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청명",
@@ -42037,6 +43248,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청명",
@@ -42098,6 +43310,7 @@
         "label": ""
       },
       "parkCat": "unknown",
+      "topPick": null,
       "nearSubway": [
         {
           "n": "청명",
@@ -42192,5 +43405,42 @@
     "창동중학교",
     "천왕중학교",
     "학교명"
-  ]
+  ],
+  "topPicksMeta": {
+    "docId": "1_Gwgg4GqaqTw23xszNm0j30RZCAq6wVU-JNeNkiTggc",
+    "docUrl": "https://docs.google.com/document/d/1_Gwgg4GqaqTw23xszNm0j30RZCAq6wVU-JNeNkiTggc/edit?tab=t.0",
+    "title": "평일 대관 최우선순위",
+    "heading": "평일 대관 가능한 학교(1월 접수)",
+    "criteria": [
+      "22시까지",
+      "서울 외곽은 제외"
+    ],
+    "groups": [
+      {
+        "key": "primary",
+        "label": "3시간 기본",
+        "color": "#ffffff",
+        "desc": "평일 19~22시 3시간 대관 후보"
+      },
+      {
+        "key": "highlight",
+        "label": "노랑 강조",
+        "color": "#fdf5d0",
+        "desc": "문서 노란색 하이라이트 학교"
+      },
+      {
+        "key": "two_hour",
+        "label": "2시간 대관",
+        "color": "#f9cb9c",
+        "desc": "평일 20~22시 / 19:30~21:30 (2시간)"
+      },
+      {
+        "key": "unfit",
+        "label": "시설 부적합",
+        "color": "#ea9999",
+        "desc": "농구라인 없음·골대 부실 등 부적합"
+      }
+    ],
+    "total": 29
+  }
 }

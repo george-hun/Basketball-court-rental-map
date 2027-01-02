@@ -30,6 +30,7 @@ SHEET_TABS = [
 ]
 GID_SUN_AM = "1013604381"    # 일요일 오전 정리
 GID_OPEN = "407884221"       # 개방시설현황 (서울 도로명 주소/면적 보조용)
+TOP_PICKS_PATH = "data/top_picks.json"  # 평일 대관 최우선순위 (최고 고려 모음) 문서 데이터
 
 GU_CENTERS = {
     # 서울 25개 자치구
@@ -753,6 +754,29 @@ def parse_school_row(idx, region, r, coords_cache, open_info, sun_am_names, shee
     }
 
 
+def load_top_picks(path=TOP_PICKS_PATH):
+    """Load curated top-consideration schools ('최고 고려 모음') extracted from the Google Doc."""
+    if not os.path.exists(path):
+        return None, {}
+    with open(path, encoding="utf-8") as f:
+        doc = json.load(f)
+    by_name = {}
+    for item in doc.get("items", []):
+        key = norm_name(item.get("baseName", ""))
+        if key:
+            by_name[key] = item
+    meta = {
+        "docId": doc.get("docId", ""),
+        "docUrl": doc.get("docUrl", ""),
+        "title": doc.get("title", "최고 고려 모음"),
+        "heading": doc.get("heading", ""),
+        "criteria": doc.get("criteria", []),
+        "groups": doc.get("groups", []),
+        "total": len(doc.get("items", [])),
+    }
+    return meta, by_name
+
+
 def main():
     offline = "--offline" in sys.argv
     os.makedirs("data", exist_ok=True)
@@ -826,6 +850,20 @@ def main():
         for i, (region, r, hdrs) in enumerate(all_entries)
     ]
 
+    top_picks_meta, top_picks_by_name = load_top_picks()
+    matched_tp = set()
+    for s in schools:
+        cn = norm_name(s["baseName"])
+        tp = top_picks_by_name.get(cn)
+        s["topPick"] = tp
+        if tp:
+            matched_tp.add(cn)
+    if top_picks_meta:
+        unmatched_tp = [v["baseName"] for k, v in top_picks_by_name.items() if k not in matched_tp]
+        print(f"Top picks matched: {len(matched_tp)} / {top_picks_meta['total']}")
+        if unmatched_tp:
+            print("[WARN] Unmatched top picks:", unmatched_tp)
+
     missing_coords = [s["baseName"] for s in schools if s["lat"] is None]
     region_counts = {}
     status_counts = {}
@@ -844,7 +882,12 @@ def main():
         "tabs": SHEET_TABS,
         "total": len(schools),
     }
-    payload = {"meta": meta, "schools": schools, "sunAmList": sorted(sun_am_names)}
+    payload = {
+        "meta": meta,
+        "schools": schools,
+        "sunAmList": sorted(sun_am_names),
+        "topPicksMeta": top_picks_meta,
+    }
 
     subway_data = {"stations": [], "tracks": []}
     if os.path.exists("data/subway_seoul.json"):

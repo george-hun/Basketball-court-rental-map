@@ -288,8 +288,235 @@
       background: var(--surface);
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 8px;
       flex-shrink: 0;
+      max-height: 58dvh;
+      overflow-y: auto;
+    }
+
+    .filters::-webkit-scrollbar {
+      width: 5px;
+    }
+    .filters::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 99px;
+    }
+
+    /* Curated Top Consideration Collection ('최고 고려 모음') */
+    .top-pick-box {
+      border: 1.5px solid #fde68a;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef9c3 100%);
+      border-radius: 11px;
+      padding: 6px 7px;
+      transition: border-color 0.16s, box-shadow 0.16s, background 0.16s;
+    }
+
+    .top-pick-box.active {
+      border-color: #d97706;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      box-shadow: 0 2px 10px rgba(217, 119, 6, 0.16);
+    }
+
+    .top-pick-head {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .top-pick-main-btn {
+      flex: 1;
+      min-width: 0;
+      height: 31px;
+      padding: 0 9px;
+      border-radius: 8px;
+      border: 1px solid rgba(180, 83, 9, 0.22);
+      background: rgba(255, 255, 255, 0.88);
+      color: #92400e;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      transition: all 0.14s;
+    }
+
+    .top-pick-main-btn:hover {
+      background: #ffffff;
+      border-color: #d97706;
+    }
+
+    .top-pick-box.active .top-pick-main-btn {
+      background: #b45309;
+      border-color: #b45309;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(180, 83, 9, 0.28);
+    }
+
+    .tp-main-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+      white-space: nowrap;
+    }
+
+    .tp-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .top-pick-box.active .tp-badge {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    .tp-switch-pill {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1.5px 5.5px;
+      border-radius: 5px;
+      background: rgba(146, 64, 14, 0.1);
+      color: #92400e;
+      letter-spacing: 0.02em;
+    }
+
+    .top-pick-box.active .tp-switch-pill {
+      background: #fef08a;
+      color: #78350f;
+    }
+
+    .tp-table-btn, .tp-doc-btn {
+      height: 31px;
+      padding: 0 8px;
+      border-radius: 8px;
+      border: 1px solid rgba(180, 83, 9, 0.22);
+      background: rgba(255, 255, 255, 0.9);
+      color: #92400e;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 750;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      white-space: nowrap;
+      transition: all 0.13s;
+      flex-shrink: 0;
+    }
+
+    .tp-table-btn:hover, .tp-doc-btn:hover {
+      background: #ffffff;
+      border-color: #d97706;
+      color: #78350f;
+    }
+
+    .top-pick-sub {
+      display: none;
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed rgba(180, 83, 9, 0.24);
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .top-pick-box.active .top-pick-sub {
+      display: flex;
+    }
+
+    .tp-criteria-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #92400e;
+      padding: 0 2px;
+    }
+
+    .tp-photo-hint {
+      color: #b45309;
+      opacity: 0.9;
+    }
+
+    .tp-sub-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+
+    .tp-hoop-row {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: nowrap;
+    }
+
+    .tp-sub-lbl {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #92400e;
+      flex-shrink: 0;
+      padding-left: 2px;
+    }
+
+    .tp-chip {
+      height: 25px;
+      padding: 0 4px;
+      border-radius: 7px;
+      border: 1px solid rgba(180, 83, 9, 0.22);
+      background: rgba(255, 255, 255, 0.88);
+      color: #78350f;
+      font-family: inherit;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      white-space: nowrap;
+      transition: all 0.12s;
+    }
+
+    .tp-chip:hover {
+      background: #ffffff;
+      border-color: #d97706;
+    }
+
+    .tp-chip.active {
+      background: #92400e;
+      border-color: #92400e;
+      color: #ffffff;
+    }
+
+    .tp-hoop-chip {
+      flex: 1;
+      font-size: 10.5px;
+    }
+
+    .tp-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .tp-chip .tpc {
+      font-size: 10px;
+      opacity: 0.78;
     }
 
     .filter-section-head {
@@ -938,6 +1165,96 @@
     .badge-term-half { background: #f0fdfa; color: #0f766e; border: 1px solid #99f6e4; font-weight: 750; }
     .badge-term-quarter { background: #faf5ff; color: #7e22ce; border: 1px solid #e9d5ff; font-weight: 750; }
 
+    /* Top-Pick Badges & Card Summary */
+    .badge-tp { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; font-weight: 800; }
+    .badge-tp-highlight { background: #fdf5d0; color: #854d0e; border: 1px solid #eab308; font-weight: 800; }
+    .badge-tp-two_hour { background: #ffedd5; color: #9a3412; border: 1px solid #fb923c; font-weight: 800; }
+    .badge-tp-unfit { background: #fee2e2; color: #991b1b; border: 1px solid #f87171; font-weight: 800; }
+    .badge-hoop { background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; font-weight: 750; }
+    .badge-price { background: #f8fafc; color: #334155; border: 1px solid #cbd5e1; font-weight: 700; }
+
+    .card-tp-strip {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1px solid #fde68a;
+      background: #fffdf5;
+    }
+
+    .card-tp-strip.tp-g-highlight { background: #fefce8; border-color: #facc15; }
+    .card-tp-strip.tp-g-two_hour { background: #fff7ed; border-color: #fdba74; }
+    .card-tp-strip.tp-g-unfit { background: #fef2f2; border-color: #fca5a5; }
+
+    .card-tp-info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+      font-size: 11.5px;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .card-tp-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 6px;
+      font-weight: 650;
+    }
+
+    .card-tp-note {
+      font-size: 11px;
+      color: #b45309;
+      font-weight: 700;
+    }
+
+    .card-tp-strip.tp-g-unfit .card-tp-note {
+      color: #b91c1c;
+    }
+
+    .card-tp-thumb-btn {
+      position: relative;
+      width: 62px;
+      height: 46px;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 1.5px solid rgba(15, 23, 42, 0.14);
+      padding: 0;
+      background: #0f172a;
+      cursor: zoom-in;
+      flex-shrink: 0;
+    }
+
+    .card-tp-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.18s ease;
+    }
+
+    .card-tp-thumb-btn:hover img {
+      transform: scale(1.08);
+    }
+
+    .card-tp-thumb-cnt {
+      position: absolute;
+      right: 3px;
+      bottom: 3px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      font-size: 9px;
+      font-weight: 800;
+      padding: 1px 4px;
+      border-radius: 4px;
+      line-height: 1.2;
+    }
+
     .card-schedule {
       margin-top: 6px;
       display: flex;
@@ -1406,6 +1723,74 @@
       box-shadow: 0 0 0 2.5px #f59e0b, 0 3px 8px rgba(15, 23, 42, 0.34);
     }
 
+    /* Numbered Priority Pins when '최고 고려 모음' filter is active */
+    .pin-tp {
+      width: 28px;
+      height: 28px;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      color: #ffffff;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 9px rgba(15, 23, 42, 0.38);
+    }
+    .pin-tp.tp-primary { background: #2563eb; }
+    .pin-tp.tp-primary.tp-st-bball { background: #059669; }
+    .pin-tp.tp-primary.tp-st-excl { background: #64748b; }
+    .pin-tp.tp-highlight { background: #d97706; box-shadow: 0 0 0 2.5px rgba(250, 204, 21, 0.85), 0 3px 10px rgba(180, 83, 9, 0.42); }
+    .pin-tp.tp-two_hour { background: #ea580c; }
+    .pin-tp.tp-unfit { background: #dc2626; }
+
+    .tip-tp {
+      display: inline-block;
+      background: #f59e0b;
+      color: #0f172a;
+      font-size: 10px;
+      font-weight: 900;
+      padding: 0.5px 4.5px;
+      border-radius: 4px;
+      margin-right: 5px;
+    }
+
+    .mini-popup-photo {
+      margin-top: 6px;
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: zoom-in;
+      border: 1px solid var(--border);
+      height: 110px;
+      background: #0f172a;
+    }
+    .mini-popup-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .mini-popup-photo-cap {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .mini-popup-tp {
+      margin-top: 5px;
+      font-size: 11.5px;
+      line-height: 1.4;
+      padding: 5px 8px;
+      border-radius: 7px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #78350f;
+      font-weight: 650;
+    }
+
     /* User location dot */
     .user-loc-dot {
       width: 16px;
@@ -1775,6 +2160,463 @@
       border-color: #fed7aa;
     }
 
+    /* Top Pick Detail Card & Gym Photo Gallery */
+    .info-card.tp-detail-card {
+      background: linear-gradient(135deg, #fffdf4 0%, #fffbeb 100%);
+      border: 1.5px solid #fcd34d;
+    }
+    .info-card.tp-detail-card.tp-g-highlight {
+      background: linear-gradient(135deg, #fefce8 0%, #fef9c3 100%);
+      border-color: #eab308;
+    }
+    .info-card.tp-detail-card.tp-g-two_hour {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+      border-color: #fb923c;
+    }
+    .info-card.tp-detail-card.tp-g-unfit {
+      background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+      border-color: #f87171;
+    }
+
+    .tp-gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      margin: 8px 0 10px;
+    }
+    .tp-gallery.two-photos {
+      grid-template-columns: 1fr 1fr;
+    }
+    .tp-photo-card {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      background: #0f172a;
+      aspect-ratio: 16 / 10;
+      cursor: zoom-in;
+      padding: 0;
+      display: block;
+      width: 100%;
+    }
+    .tp-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.22s ease;
+    }
+    .tp-photo-card:hover img {
+      transform: scale(1.04);
+    }
+    .tp-photo-overlay {
+      position: absolute;
+      left: 7px;
+      bottom: 7px;
+      background: rgba(15, 23, 42, 0.76);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2.5px 7px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .tp-spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .tp-spec-cell {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      border-radius: 8px;
+      padding: 6px 8.5px;
+    }
+    .tp-spec-lbl {
+      font-size: 10px;
+      font-weight: 750;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+    .tp-spec-val {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+      word-break: keep-all;
+    }
+    .tp-this-apply-input {
+      width: 100%;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 3px 6px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: #b45309;
+      outline: none;
+      margin-top: 1px;
+    }
+    .tp-this-apply-input:focus {
+      border-style: solid;
+      border-color: #d97706;
+    }
+    .tp-doc-note-box {
+      margin-top: 7px;
+      padding: 7px 9px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(180, 83, 9, 0.22);
+      font-size: 12px;
+      font-weight: 700;
+      color: #92400e;
+      line-height: 1.45;
+    }
+    .tp-detail-card.tp-g-unfit .tp-doc-note-box {
+      border-color: rgba(220, 38, 38, 0.3);
+      color: #991b1b;
+    }
+    .tp-criteria-foot {
+      margin-top: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .tp-criteria-foot a {
+      color: #b45309;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .tp-criteria-foot a:hover {
+      text-decoration: underline;
+    }
+
+    /* Full Comparison Table Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2100;
+      background: rgba(15, 23, 42, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .tp-modal {
+      width: 100%;
+      max-width: 1160px;
+      max-height: 90dvh;
+      background: var(--surface);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .tp-modal-head {
+      padding: 14px 18px 12px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .tp-modal-title-wrap h2 {
+      font-size: 17px;
+      font-weight: 850;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tp-modal-sub {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+    .tp-modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .tp-modal-toolbar {
+      padding: 9px 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      flex-shrink: 0;
+    }
+    .tp-modal-filter-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+    .tp-modal-search {
+      margin-left: auto;
+      height: 28px;
+      width: 190px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 12px;
+      color: var(--text);
+      outline: none;
+    }
+    .tp-modal-search:focus {
+      border-color: #d97706;
+    }
+    .tp-table-wrap {
+      flex: 1;
+      overflow: auto;
+      overscroll-behavior: contain;
+    }
+    .tp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 880px;
+    }
+    .tp-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: #dfe5f6;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 11.5px;
+      text-align: center;
+      padding: 9px 8px;
+      border-bottom: 1.5px solid #cbd5e1;
+      white-space: nowrap;
+    }
+    .tp-table tbody td {
+      padding: 8px 8px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+      vertical-align: middle;
+      text-align: center;
+      color: var(--text);
+      line-height: 1.38;
+    }
+    .tp-table tbody tr {
+      background: #ffffff;
+      transition: filter 0.12s;
+    }
+    .tp-table tbody tr.row-highlight { background: #fdf5d0; }
+    .tp-table tbody tr.row-two_hour { background: #f9cb9c; }
+    .tp-table tbody tr.row-unfit { background: #ea9999; }
+    .tp-table tbody tr:hover {
+      filter: brightness(0.96);
+    }
+    .tp-tbl-school-btn {
+      border: none;
+      background: transparent;
+      color: #1d4ed8;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      padding: 2px 3px;
+      white-space: nowrap;
+    }
+    .tp-tbl-school-btn:hover {
+      color: #1e40af;
+    }
+    .tp-tbl-note {
+      text-align: left !important;
+      max-width: 210px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .tp-tbl-apply-in {
+      width: 82px;
+      border: 1px dashed rgba(15, 23, 42, 0.25);
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.72);
+      padding: 3px 5px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #92400e;
+      text-align: center;
+      outline: none;
+    }
+    .tp-tbl-apply-in:focus {
+      background: #ffffff;
+      border-style: solid;
+      border-color: #d97706;
+    }
+    .tp-tbl-photos {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .tp-tbl-thumb {
+      width: 48px;
+      height: 36px;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid rgba(15, 23, 42, 0.22);
+      padding: 0;
+      cursor: zoom-in;
+      background: #0f172a;
+      display: block;
+    }
+    .tp-tbl-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Fullscreen Gym Photo Lightbox */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2600;
+      background: rgba(9, 13, 24, 0.93);
+      backdrop-filter: blur(6px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px;
+      color: #ffffff;
+    }
+    .lightbox-backdrop.open {
+      display: flex;
+    }
+    .lb-top {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .lb-title {
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lb-meta {
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-top: 3px;
+    }
+    .lb-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-size: 22px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .lb-close:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .lb-stage {
+      flex: 1;
+      width: 100%;
+      max-width: 1140px;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 10px 48px;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 10px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.6);
+      object-fit: contain;
+      user-select: none;
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.14s;
+    }
+    .lb-nav:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+    .lb-prev { left: 2px; }
+    .lb-next { right: 2px; }
+    .lb-bottom {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: #e2e8f0;
+    }
+    .lb-jump-btn {
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lb-jump-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
     .schedule-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -2074,6 +2916,40 @@
         background: var(--c-bball);
         color: #fff;
       }
+      .mobile-chips .chip.chip-tp {
+        border-color: #fcd34d;
+        background: #fffbeb;
+        color: #92400e;
+        font-weight: 800;
+      }
+      .mobile-chips .chip.active-tp {
+        background: #b45309;
+        border-color: #b45309;
+        color: #ffffff;
+      }
+
+      .modal-backdrop {
+        padding: 8px;
+      }
+      .tp-modal {
+        max-height: 94dvh;
+      }
+      .tp-modal-head {
+        flex-direction: column;
+        padding: 12px 14px 10px;
+      }
+      .tp-modal-search {
+        width: 100%;
+        margin-left: 0;
+      }
+      .lb-stage {
+        padding: 8px 6px;
+      }
+      .lb-nav {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+      }
 
       .mobile-list-fab {
         display: inline-flex;
@@ -2185,6 +3061,49 @@
       </div>
 
       <div class="filters">
+        <!-- 0. Curated Top Consideration Collection ('최고 고려 모음') -->
+        <div class="top-pick-box" id="topPickBox">
+          <div class="top-pick-head">
+            <button class="top-pick-main-btn" id="topPickToggleBtn" title="구글 문서 '평일 대관 최우선순위' 29개교 모아보기">
+              <span class="tp-main-left">
+                <span>🏆</span>
+                <span>최고 고려 모음</span>
+                <span class="tp-badge" id="tpCountBadge">29</span>
+              </span>
+              <span class="tp-switch-pill" id="tpSwitchPill">OFF</span>
+            </button>
+            <button class="tp-table-btn" id="tpTableOpenBtn" title="문서 전체 표 · 체육관 사진 한눈에 비교하기">📊 표</button>
+            <a class="tp-doc-btn" id="tpDocLink" target="_blank" rel="noopener" title="구글 문서 원본(평일 대관 최우선순위) 열기">문서↗</a>
+          </div>
+          <div class="top-pick-sub" id="topPickSub">
+            <div class="tp-criteria-bar" id="tpCriteriaBar">
+              <span>📌 기준: 22시까지 · 서울 외곽 제외</span>
+              <span class="tp-photo-hint">📸 체육관 사진 포함</span>
+            </div>
+            <div class="tp-sub-row" id="tpGroupGrid">
+              <button class="tp-chip" data-tpgroup="primary" title="평일 19~22시 3시간 기본 후보">
+                <span class="tp-dot" style="background:#ffffff;border:1.5px solid #94a3b8;"></span>3시간 <span class="tpc" id="tpc-primary">16</span>
+              </button>
+              <button class="tp-chip" data-tpgroup="highlight" title="문서 노랑(#fdf5d0) 강조 학교">
+                <span class="tp-dot" style="background:#fdf5d0;border:1.5px solid #d97706;"></span>노랑 <span class="tpc" id="tpc-highlight">4</span>
+              </button>
+              <button class="tp-chip" data-tpgroup="two_hour" title="문서 주황(#f9cb9c) 2시간 대관 학교">
+                <span class="tp-dot" style="background:#f9cb9c;border:1.5px solid #ea580c;"></span>2시간 <span class="tpc" id="tpc-two_hour">6</span>
+              </button>
+              <button class="tp-chip" data-tpgroup="unfit" title="문서 빨강(#ea9999) 시설 부적합 학교">
+                <span class="tp-dot" style="background:#ea9999;border:1.5px solid #dc2626;"></span>부적합 <span class="tpc" id="tpc-unfit">3</span>
+              </button>
+            </div>
+            <div class="tp-hoop-row" id="tpHoopGrid">
+              <span class="tp-sub-lbl">🏀 골대</span>
+              <button class="tp-chip tp-hoop-chip" data-tphoop="ceiling">천장식</button>
+              <button class="tp-chip tp-hoop-chip" data-tphoop="portable">이동식</button>
+              <button class="tp-chip tp-hoop-chip" data-tphoop="not_visible">안 보임</button>
+              <button class="tp-chip tp-hoop-chip" data-tphoop="other">기타/-</button>
+            </div>
+          </div>
+        </div>
+
         <!-- 1. Clear 4-tier Pin Status Toggles -->
         <div>
           <div class="filter-section-head">
@@ -2296,6 +3215,7 @@
           <button class="reset-link" id="resetFiltersBtn">필터 초기화</button>
           <select class="sort-select" id="sortSelect" aria-label="정렬 기준">
             <option value="default">시트순</option>
+            <option value="topPick">최고 고려 문서순</option>
             <option value="apply">접수 빠른 순</option>
             <option value="bball">농구명시 우선</option>
             <option value="name">가나다순</option>
@@ -2321,6 +3241,8 @@
           </div>
         </div>
         <div class="mobile-chips" id="mobileQuickChips">
+          <button class="chip chip-tp" data-mtoppick="1">🏆 최고 고려 (29)</button>
+          <button class="chip chip-tp" data-mtptable="1">📊 표·사진</button>
           <button class="chip" data-mpreset="cand">후보만 (🟢+🔵)</button>
           <button class="chip" data-mregion="서울">서울</button>
           <button class="chip" data-mregion="용인시">용인</button>
@@ -2403,6 +3325,88 @@
 
   <div class="toast" id="toast"></div>
 
+  <!-- Full Comparison Table Modal for '최고 고려 모음' -->
+  <div class="modal-backdrop" id="tpTableModal" role="dialog" aria-modal="true" aria-label="최고 고려 모음 전체 표">
+    <div class="tp-modal">
+      <div class="tp-modal-head">
+        <div class="tp-modal-title-wrap">
+          <h2>🏆 최고 고려 모음 — 평일 대관 최우선순위 <span class="badge badge-tp" id="tpModalCount">29개교</span></h2>
+          <div class="tp-modal-sub" id="tpModalSub">
+            <span>■ 평일 대관 가능한 학교(1월 접수)</span>
+            <span>📌 선정 기준: ① 22시까지 · ② 서울 외곽은 제외</span>
+            <span>💡 학교명 클릭 시 지도로 이동 · 올해 접수 입력 시 자동 저장</span>
+          </div>
+        </div>
+        <div class="tp-modal-actions">
+          <button class="icon-pill-btn" id="tpModalApplyToMapBtn" title="현재 표의 필터 조건으로 지도에 표시">🗺️ 지도에 적용</button>
+          <a class="icon-pill-btn" id="tpModalDocLink" target="_blank" rel="noopener">구글 문서 ↗</a>
+          <button class="detail-icon-btn" id="tpModalCloseBtn" title="닫기 (Esc)">×</button>
+        </div>
+      </div>
+      <div class="tp-modal-toolbar">
+        <div class="tp-modal-filter-group" id="tpModalGroupBar">
+          <button class="tp-chip active" data-mgroup="">전체 (29)</button>
+          <button class="tp-chip" data-mgroup="primary"><span class="tp-dot" style="background:#ffffff;border:1.5px solid #94a3b8;"></span>3시간 기본 (16)</button>
+          <button class="tp-chip" data-mgroup="highlight"><span class="tp-dot" style="background:#fdf5d0;border:1.5px solid #d97706;"></span>노랑 강조 (4)</button>
+          <button class="tp-chip" data-mgroup="two_hour"><span class="tp-dot" style="background:#f9cb9c;border:1.5px solid #ea580c;"></span>2시간 대관 (6)</button>
+          <button class="tp-chip" data-mgroup="unfit"><span class="tp-dot" style="background:#ea9999;border:1.5px solid #dc2626;"></span>시설 부적합 (3)</button>
+        </div>
+        <div class="tp-modal-filter-group" id="tpModalHoopBar">
+          <span class="tp-sub-lbl">🏀</span>
+          <button class="tp-chip active" data-mhoop="">골대 전체</button>
+          <button class="tp-chip" data-mhoop="ceiling">천장식</button>
+          <button class="tp-chip" data-mhoop="portable">이동식</button>
+          <button class="tp-chip" data-mhoop="not_visible">안 보임</button>
+          <button class="tp-chip" data-mhoop="other">기타/-</button>
+        </div>
+        <input type="text" class="tp-modal-search" id="tpModalSearch" placeholder="학교, 위치, 비고 검색..." autocomplete="off" />
+      </div>
+      <div class="tp-table-wrap">
+        <table class="tp-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>학교</th>
+              <th>위치</th>
+              <th>평일</th>
+              <th>작년 접수</th>
+              <th>올해 접수</th>
+              <th>주차</th>
+              <th>시간당 가격</th>
+              <th>골대</th>
+              <th>비고</th>
+              <th>체육관 사진</th>
+            </tr>
+          </thead>
+          <tbody id="tpTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Gym Photo Lightbox -->
+  <div class="lightbox-backdrop" id="photoLightbox" role="dialog" aria-modal="true" aria-label="체육관 사진 크게 보기">
+    <div class="lb-top">
+      <div>
+        <div class="lb-title" id="lbTitle"></div>
+        <div class="lb-meta" id="lbMeta"></div>
+      </div>
+      <button class="lb-close" id="lbCloseBtn" title="닫기 (Esc)">×</button>
+    </div>
+    <div class="lb-stage">
+      <button class="lb-nav lb-prev" id="lbPrevBtn" title="이전 사진 (←)">‹</button>
+      <img id="lbImg" src="" alt="체육관 사진" />
+      <button class="lb-nav lb-next" id="lbNextBtn" title="다음 사진 (→)">›</button>
+    </div>
+    <div class="lb-bottom">
+      <span id="lbCaption"></span>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <span id="lbCounter" style="opacity:0.8;font-weight:700;"></span>
+        <button class="lb-jump-btn" id="lbJumpSchoolBtn">📍 지도에서 보기</button>
+      </div>
+    </div>
+  </div>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
     // Embedded verified dataset from Google Sheet '공고정리'
@@ -2440,6 +3444,19 @@
     };
 
     const SUBWAY_DATA = EMBEDDED_DATA.subway || { stations: [], tracks: [] };
+    const TOP_PICKS_META = EMBEDDED_DATA.topPicksMeta || {
+      docUrl: 'https://docs.google.com/document/d/1_Gwgg4GqaqTw23xszNm0j30RZCAq6wVU-JNeNkiTggc/edit?tab=t.0',
+      title: '평일 대관 최우선순위',
+      heading: '평일 대관 가능한 학교(1월 접수)',
+      criteria: ['22시까지', '서울 외곽은 제외'],
+      total: 0
+    };
+    const TP_GROUP_META = {
+      primary:   { label: '3시간 기본',   short: '3시간',   badgeClass: 'badge-tp' },
+      highlight: { label: '노랑 강조',    short: '노랑강조', badgeClass: 'badge-tp-highlight' },
+      two_hour:  { label: '2시간 대관',   short: '2시간',   badgeClass: 'badge-tp-two_hour' },
+      unfit:     { label: '시설 부적합',  short: '부적합',  badgeClass: 'badge-tp-unfit' }
+    };
 
     const SEOUL_CENTER = [37.435, 127.055];
     const SEOUL_ZOOM = 10;
@@ -2456,7 +3473,13 @@
         coordsLookup.set(rk, { lat: s.lat, lng: s.lng });
         coordsLookup.set(k, { lat: s.lat, lng: s.lng });
       }
-      const metaObj = { address: s.address, gymArea: s.gymArea, nearSubway: s.nearSubway || [], sheetColor: s.sheetColor || '#ffffff' };
+      const metaObj = {
+        address: s.address,
+        gymArea: s.gymArea,
+        nearSubway: s.nearSubway || [],
+        sheetColor: s.sheetColor || '#ffffff',
+        topPick: s.topPick || null
+      };
       openMetaLookup.set(rk, metaObj);
       openMetaLookup.set(k, metaObj);
     });
@@ -2464,6 +3487,10 @@
     const state = {
       query: '',
       statuses: new Set(ALL_STATUSES),  // independent 4-tier pin toggles
+      topPickOnly: false,               // curated '최고 고려 모음' (29 schools from Google Doc)
+      tpGroups: new Set(),              // primary | highlight | two_hour | unfit
+      tpHoops: new Set(),               // ceiling | portable | not_visible | other
+      prevSortBeforeTp: null,
       slots: new Set(),                 // weekday | satAm | satPm | sunAm | sunPm
       slotMode: 'or',                   // 'or' | 'and'
       months: new Set(),                // 12 | 1_early | 1_late | 2 | other
@@ -2479,11 +3506,13 @@
       showSubway: true
     };
 
-    // LocalStorage persistence (stars + personal memos)
+    // LocalStorage persistence (stars + personal memos + '올해 접수' inputs)
     const LS_STARS = 'seoul_bball_map_stars_v1';
     const LS_MEMOS = 'seoul_bball_map_memos_v1';
+    const LS_THIS_APPLY = 'seoul_bball_map_this_apply_v1';
     let starredSet = new Set(loadJson(LS_STARS, []));
     let memoMap = loadJson(LS_MEMOS, {});
+    let thisApplyMap = loadJson(LS_THIS_APPLY, {});
 
     function loadJson(key, fallback) {
       try {
@@ -2496,6 +3525,21 @@
     }
     function saveMemos() {
       try { localStorage.setItem(LS_MEMOS, JSON.stringify(memoMap)); } catch {}
+    }
+    function saveThisApply() {
+      try { localStorage.setItem(LS_THIS_APPLY, JSON.stringify(thisApplyMap)); } catch {}
+    }
+    function getThisApply(s) {
+      if (Object.prototype.hasOwnProperty.call(thisApplyMap, s.baseName)) {
+        return thisApplyMap[s.baseName] || '';
+      }
+      return (s.topPick && s.topPick.thisApply) ? s.topPick.thisApply : '';
+    }
+    function setThisApply(baseName, val) {
+      const cleaned = (val || '').trim();
+      if (cleaned) thisApplyMap[baseName] = cleaned;
+      else delete thisApplyMap[baseName];
+      saveThisApply();
     }
 
     function normName(s) {
@@ -2690,6 +3734,24 @@
     function buildPinIcon(school, isSelected) {
       const m = STATUS_META[school.status] || STATUS_META.has_notice;
       const isStarred = starredSet.has(school.baseName);
+
+      // In '최고 고려 모음' filter mode, show crisp numbered priority pins colored by Google Doc row group
+      if (state.topPickOnly && school.topPick) {
+        const tp = school.topPick;
+        const stExtra = tp.group === 'primary'
+          ? (school.status === 'bball_ok' ? ' tp-st-bball' : (school.status === 'excluded' ? ' tp-st-excl' : ''))
+          : '';
+        const cls = `pin-dot pin-tp tp-${tp.group}${stExtra}${isSelected ? ' selected' : ''}${isStarred ? ' pin-star-ring' : ''}`;
+        const size = 28;
+        return L.divIcon({
+          className: 'pin-wrapper',
+          html: `<div class="${cls}">${tp.rank}</div>`,
+          iconSize: [size, size],
+          iconAnchor: [size / 2, size / 2],
+          popupAnchor: [0, -(size / 2 + 4)]
+        });
+      }
+
       const size = school.status === 'bball_ok' ? 26
         : school.status === 'has_notice' ? 19
         : school.status === 'no_notice' ? 17
@@ -2712,6 +3774,13 @@
         iconAnchor: [size / 2, size / 2],
         popupAnchor: [0, -(size / 2 + 4)]
       });
+    }
+
+    function tpBadgeHtml(tp) {
+      if (!tp) return '';
+      const gm = TP_GROUP_META[tp.group] || TP_GROUP_META.primary;
+      const suffix = tp.group === 'primary' ? '' : ` · ${gm.short}`;
+      return `<span class="badge ${gm.badgeClass}">🏆 #${tp.rank}${suffix}</span>`;
     }
 
     function formatShortPostDate(pd) {
@@ -2737,18 +3806,44 @@
       const dateHtml = dateParts.length
         ? `<div class="mini-popup-dates">📅 ${esc(dateParts.join(' · '))}</div>`
         : '';
+
+      const tp = s.topPick;
+      let tpMiniHtml = '';
+      if (tp) {
+        const thisApply = getThisApply(s);
+        const tpParts = [
+          `평일 ${tp.weekdayHours}`,
+          `골대 ${tp.hoop}`,
+          `가격 ${tp.hourlyPrice}`,
+          `주차 ${tp.parking}`
+        ];
+        if (thisApply) tpParts.push(`올해 ${thisApply}`);
+        const photoHtml = (tp.photos && tp.photos.length)
+          ? `<div class="mini-popup-photo" onclick="window.__openLightbox(${s.id}, 0)">
+               <img src="${esc(tp.photos[0])}" alt="${esc(s.baseName)} 체육관" loading="lazy" />
+               <span class="mini-popup-photo-cap">📸 체육관 사진 크게 보기${tp.photos.length > 1 ? ' (' + tp.photos.length + '장)' : ''}</span>
+             </div>`
+          : '';
+        tpMiniHtml = `
+          ${photoHtml}
+          <div class="mini-popup-tp">
+            <div>${esc(tpParts.join(' · '))}</div>
+            ${tp.docNote ? `<div style="margin-top:2px;color:#b45309;">📝 ${esc(tp.docNote)}</div>` : ''}
+          </div>`;
+      }
+
       return `
         <div class="mini-popup">
-          <div class="mini-popup-head">
+          <div class="mini-popup-head" style="flex-wrap:wrap;">
+            ${tpBadgeHtml(tp)}
             <span class="badge ${m.badgeClass}">${m.label}</span>
             ${termBadgeHtml(s.term)}
             ${s.slots.sunAm ? '<span class="badge badge-sunam">일 오전</span>' : ''}
             ${s.excludeReason ? `<span class="badge badge-tag">${esc(s.excludeReason)}</span>` : ''}
           </div>
           <div class="mini-popup-title">${esc(s.baseName)}</div>
-          <div class="mini-popup-gu">${esc(s.gu)} ${esc(s.dong)}</div>
-          <div class="mini-popup-hours">${esc(preview)}</div>
-          ${dateHtml}
+          <div class="mini-popup-gu">${esc(tp ? tp.location : (s.gu + ' ' + s.dong))}</div>
+          ${tp ? tpMiniHtml : `<div class="mini-popup-hours">${esc(preview)}</div>${dateHtml}`}
           <div class="mini-popup-foot">
             <span style="color:#64748b;">${esc(s.phone || '전화 문의')}</span>
             <button class="mini-popup-open" onclick="window.__openDetail(${s.id})">상세 정보 보기 →</button>
@@ -2759,6 +3854,11 @@
 
     // ==================== FILTERING & SORTING ====================
     function matchesNonStatusFilters(s) {
+      if (state.topPickOnly) {
+        if (!s.topPick) return false;
+        if (state.tpGroups.size > 0 && !state.tpGroups.has(s.topPick.group)) return false;
+        if (state.tpHoops.size > 0 && !state.tpHoops.has(s.topPick.hoopCat)) return false;
+      }
       if (state.starOnly && !starredSet.has(s.baseName)) return false;
       if (state.parkingOnly && s.parkCat !== 'ok') return false;
 
@@ -2789,9 +3889,14 @@
       if (q) {
         const memo = memoMap[s.baseName] || '';
         const subwayStr = (s.nearSubway || []).map(st => st.n + '역 ' + st.l.map(l => /^\d+$/.test(l) ? l + '호선' : l).join(' ')).join(' ');
+        const tp = s.topPick;
+        const tpStr = tp ? [
+          '최고고려', '최우선', tp.docName, tp.groupLabel, tp.location, tp.weekdayHours,
+          tp.lastApply, getThisApply(s), tp.parking, tp.hourlyPrice, tp.hoop, tp.docNote
+        ].join(' ') : '';
         const hay = [
           s.region, s.name, s.excludeReason, s.term?.label, s.gu, s.dong, s.address, s.hours, s.period,
-          s.fee, s.elig, s.prio, s.apply, s.contact, s.parking, s.note, memo, subwayStr
+          s.fee, s.elig, s.prio, s.apply, s.contact, s.parking, s.note, memo, subwayStr, tpStr
         ].join(' ').toLowerCase();
         const tokens = q.split(/\s+/).filter(Boolean);
         if (!tokens.every(t => hay.includes(t))) return false;
@@ -2805,7 +3910,13 @@
 
     function sortSchools(list) {
       const arr = [...list];
-      if (state.sort === 'apply') {
+      if (state.sort === 'topPick') {
+        arr.sort((a, b) => {
+          const ra = a.topPick ? a.topPick.rank : 9999;
+          const rb = b.topPick ? b.topPick.rank : 9999;
+          return (ra - rb) || (a.id - b.id);
+        });
+      } else if (state.sort === 'apply') {
         arr.sort((a, b) => ((a.schedule?.sortKey ?? 9999) - (b.schedule?.sortKey ?? 9999)) || (a.id - b.id));
       } else if (state.sort === 'name') {
         arr.sort((a, b) => a.baseName.localeCompare(b.baseName, 'ko'));
@@ -2902,11 +4013,27 @@
         const el = document.getElementById(`tcnt-${k}`);
         if (el) el.textContent = tcnts[k];
       });
+
+      // Update top-pick counts
+      const tpSchools = schools.filter(s => !!s.topPick);
+      const tpBadge = document.getElementById('tpCountBadge');
+      if (tpBadge) tpBadge.textContent = tpSchools.length;
+      const gcnts = { primary: 0, highlight: 0, two_hour: 0, unfit: 0 };
+      tpSchools.forEach(s => {
+        if (gcnts[s.topPick.group] != null) gcnts[s.topPick.group]++;
+      });
+      Object.keys(gcnts).forEach(k => {
+        const el = document.getElementById(`tpc-${k}`);
+        if (el) el.textContent = gcnts[k];
+      });
     }
 
     function hasActiveFilters() {
       return !!(
         state.query.trim() ||
+        state.topPickOnly ||
+        state.tpGroups.size > 0 ||
+        state.tpHoops.size > 0 ||
         state.statuses.size !== ALL_STATUSES.length ||
         state.slots.size > 0 ||
         state.months.size > 0 ||
@@ -2935,19 +4062,27 @@
       markerById.clear();
 
       const drawOrder = { excluded: 0, no_notice: 1, has_notice: 2, bball_ok: 3 };
-      const toDraw = [...filtered].sort((a, b) => (drawOrder[a.status] - drawOrder[b.status]));
+      const tpDrawOrder = { unfit: 0, two_hour: 1, primary: 2, highlight: 3 };
+      const toDraw = [...filtered].sort((a, b) => {
+        if (state.topPickOnly && a.topPick && b.topPick) {
+          return (tpDrawOrder[a.topPick.group] - tpDrawOrder[b.topPick.group]) || (b.topPick.rank - a.topPick.rank);
+        }
+        return (drawOrder[a.status] - drawOrder[b.status]);
+      });
 
       toDraw.forEach(s => {
         if (s.lat == null || s.lng == null) return;
         const isSel = s.id === state.selectedId;
-        const zOff = isSel ? 1200 : (drawOrder[s.status] || 0) * 100;
+        const zOff = isSel ? 1200 : (state.topPickOnly && s.topPick ? (tpDrawOrder[s.topPick.group] || 0) * 100 + (30 - s.topPick.rank) : (drawOrder[s.status] || 0) * 100);
         const marker = L.marker([s.lat, s.lng], {
           icon: buildPinIcon(s, isSel),
           zIndexOffset: zOff
         });
 
+        const tpTipPrefix = s.topPick ? `<span class="tip-tp">#${s.topPick.rank}</span>` : '';
+        const tpTipExtra = s.topPick ? ` · ${esc(s.topPick.hoop)} · ${esc(s.topPick.hourlyPrice)}` : '';
         marker.bindTooltip(
-          `${esc(s.baseName)}<span class="tip-sub">${esc(s.gu)} ${esc(s.dong)}</span>`,
+          `${tpTipPrefix}${esc(s.baseName)}<span class="tip-sub">${esc(s.gu)} ${esc(s.dong)}${tpTipExtra}</span>`,
           { direction: 'top', offset: [0, -10], className: 'school-tip', opacity: 0.96 }
         );
         marker.bindPopup(buildMiniPopupHtml(s), { closeButton: false, autoPan: false, offset: [0, -2] });
@@ -3004,19 +4139,52 @@
             </div>`;
         }
 
+        const tp = s.topPick;
+        let tpCardStripHtml = '';
+        if (tp && state.topPickOnly) {
+          const thisApply = getThisApply(s);
+          const photoBtn = (tp.photos && tp.photos.length)
+            ? `<button class="card-tp-thumb-btn" data-lb-school="${s.id}" title="체육관 사진 크게 보기">
+                 <img src="${esc(tp.photos[0])}" alt="${esc(s.baseName)} 체육관" loading="lazy" />
+                 ${tp.photos.length > 1 ? `<span class="card-tp-thumb-cnt">${tp.photos.length}장</span>` : ''}
+               </button>`
+            : '';
+          tpCardStripHtml = `
+            <div class="card-tp-strip tp-g-${tp.group}">
+              <div class="card-tp-info">
+                <div class="card-tp-line">
+                  <span>🕒 ${esc(tp.weekdayHours)}</span>
+                  <span>· 🏀 ${esc(tp.hoop)}</span>
+                  <span>· 💰 ${esc(tp.hourlyPrice)}</span>
+                </div>
+                <div class="card-tp-line" style="color:var(--text-secondary);font-size:11px;">
+                  <span>작년 ${esc(tp.lastApply)}</span>
+                  ${thisApply ? `<span style="color:#b45309;font-weight:800;">· 올해 ${esc(thisApply)}</span>` : ''}
+                  <span>· 주차 ${esc(tp.parking)}</span>
+                </div>
+                ${tp.docNote ? `<div class="card-tp-note">📝 ${esc(tp.docNote)}</div>` : ''}
+              </div>
+              ${photoBtn}
+            </div>`;
+        }
+
+        const tpAccentColors = { primary: m.color, highlight: '#d97706', two_hour: '#ea580c', unfit: '#dc2626' };
+        const cardAccent = (state.topPickOnly && tp) ? (tpAccentColors[tp.group] || m.color) : m.color;
+
         const card = document.createElement('div');
         card.className = `school-card status-${s.status}${s.id === state.selectedId ? ' active' : ''}`;
         card.dataset.id = s.id;
-        card.style.setProperty('--card-accent', m.color);
+        card.style.setProperty('--card-accent', cardAccent);
         card.innerHTML = `
           <div class="card-top">
             <div class="card-title-wrap">
               <div class="card-name">
+                ${tpBadgeHtml(tp)}
                 <span>${esc(s.baseName)}</span>
                 ${s.excludeReason ? `<span class="badge badge-tag">${esc(s.excludeReason)}</span>` : (s.tag ? `<span class="badge badge-day">${esc(s.tag)}</span>` : '')}
               </div>
               <div class="card-loc">
-                <span>${esc(s.gu)} ${esc(s.dong)}</span>
+                <span>${esc(tp ? tp.location : (s.gu + ' ' + s.dong))}</span>
                 <span>· ${esc(s.level)}</span>
                 ${s.gymArea ? `<span>· ${esc(s.gymArea)}</span>` : ''}
                 ${s.nearSubway && s.nearSubway[0] ? `<span>· 🚇${esc(s.nearSubway[0].n)} ${s.nearSubway[0].d >= 1000 ? (s.nearSubway[0].d/1000).toFixed(1)+'km' : s.nearSubway[0].d+'m'}</span>` : ''}
@@ -3028,21 +4196,31 @@
           <div class="badge-row">
             <span class="badge ${m.badgeClass}">${m.label}</span>
             ${termBadgeHtml(s.term)}
+            ${tp && !state.topPickOnly ? `<span class="badge badge-hoop">🏀 ${esc(tp.hoop)}</span><span class="badge badge-price">${esc(tp.hourlyPrice)}</span>` : ''}
             ${slotChipsHtml}
             ${s.parkCat === 'ok' ? '<span class="badge badge-day">주차</span>' : ''}
             ${hasMemo ? '<span class="badge badge-memo">메모</span>' : ''}
           </div>
-          ${scheduleStripHtml}
-          <div class="card-preview">${esc(previewLine)}</div>
+          ${tpCardStripHtml}
+          ${state.topPickOnly && tp ? '' : scheduleStripHtml}
+          ${state.topPickOnly && tp ? '' : `<div class="card-preview">${esc(previewLine)}</div>`}
         `;
 
         card.addEventListener('click', (e) => {
-          if (e.target.closest('.star-btn')) return;
+          if (e.target.closest('.star-btn') || e.target.closest('.card-tp-thumb-btn')) return;
           selectSchool(s.id, { pan: true, openPopup: true, fromList: true });
           if (window.innerWidth <= 900) {
             document.getElementById('sidebar').classList.remove('mobile-open');
           }
         });
+
+        const thumbBtn = card.querySelector('.card-tp-thumb-btn');
+        if (thumbBtn) {
+          thumbBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            openLightbox(s.id, 0);
+          });
+        }
 
         card.querySelector('.star-btn').addEventListener('click', (e) => {
           e.stopPropagation();
@@ -3180,6 +4358,7 @@
       document.getElementById('detailHeader').innerHTML = `
         <div class="detail-top-bar">
           <div class="detail-badges">
+            ${tpBadgeHtml(s.topPick)}
             <span class="badge ${m.badgeClass}">${m.label}</span>
             ${termBadgeHtml(s.term)}
             ${s.is2027 ? '<span class="badge badge-nonotice">2027학년도</span>' : ''}
@@ -3252,8 +4431,74 @@
       const sch = s.schedule || {};
       const scheduleTitle = s.is2027 ? '📅 2027학년도 공고 · 신청 일정' : '📅 작년 공고 · 신청 일정 (참고)';
 
+      // Build rich '최고 고려 모음' detail card with ALL Google Doc columns + gym photo gallery
+      let tpDetailHtml = '';
+      if (s.topPick) {
+        const tp = s.topPick;
+        const gm = TP_GROUP_META[tp.group] || TP_GROUP_META.primary;
+        const thisApplyVal = getThisApply(s);
+        const photos = tp.photos || [];
+        const galleryHtml = photos.length
+          ? `<div class="tp-gallery${photos.length >= 2 ? ' two-photos' : ''}">
+               ${photos.map((p, idx) => `
+                 <button class="tp-photo-card" data-tp-photo-idx="${idx}" title="클릭하여 체육관 사진 크게 보기">
+                   <img src="${esc(p)}" alt="${esc(s.baseName)} 체육관 사진 ${idx + 1}" loading="lazy" />
+                   <span class="tp-photo-overlay">🔍 크게 보기${photos.length > 1 ? ` (${idx + 1}/${photos.length})` : ''}</span>
+                 </button>
+               `).join('')}
+             </div>`
+          : '';
+        tpDetailHtml = `
+          <div class="info-card tp-detail-card tp-g-${tp.group}">
+            <div class="info-label">
+              <span class="info-label-left" style="color:#92400e;">🏆 최고 고려 모음 #${tp.rank} (${esc(tp.docName)})</span>
+              <span class="badge ${gm.badgeClass}">${esc(gm.label)}</span>
+            </div>
+            ${galleryHtml}
+            <div class="tp-spec-grid">
+              <div class="tp-spec-cell">
+                <div class="tp-spec-lbl">📍 위치 (문서)</div>
+                <div class="tp-spec-val">${esc(tp.location || '-')}</div>
+              </div>
+              <div class="tp-spec-cell">
+                <div class="tp-spec-lbl">🕒 평일 시간</div>
+                <div class="tp-spec-val">${esc(tp.weekdayHours || '-')}</div>
+              </div>
+              <div class="tp-spec-cell">
+                <div class="tp-spec-lbl">🏀 골대</div>
+                <div class="tp-spec-val">${esc(tp.hoop || '-')}</div>
+              </div>
+              <div class="tp-spec-cell">
+                <div class="tp-spec-lbl">💰 시간당 가격</div>
+                <div class="tp-spec-val">${esc(tp.hourlyPrice || '-')}</div>
+              </div>
+              <div class="tp-spec-cell">
+                <div class="tp-spec-lbl">✍️ 작년 접수</div>
+                <div class="tp-spec-val">${esc(tp.lastApply || '-')}</div>
+              </div>
+              <div class="tp-spec-cell">
+                <div class="tp-spec-lbl" style="display:flex;justify-content:space-between;">
+                  <span>📆 올해 접수</span>
+                  <span id="tpThisApplyHint" style="color:#16a34a;font-weight:700;"></span>
+                </div>
+                <input type="text" class="tp-this-apply-input" id="tpThisApplyInput" value="${esc(thisApplyVal)}" placeholder="예: 1.15.~1.20." autocomplete="off" />
+              </div>
+              <div class="tp-spec-cell" style="grid-column: span 2;">
+                <div class="tp-spec-lbl">🚗 주차 (문서)</div>
+                <div class="tp-spec-val">${esc(tp.parking || '-')}</div>
+              </div>
+            </div>
+            ${tp.docNote ? `<div class="tp-doc-note-box">📝 문서 비고: ${esc(tp.docNote)}</div>` : ''}
+            <div class="tp-criteria-foot">
+              <span>선정 기준: ${(TOP_PICKS_META.criteria || []).map(esc).join(' · ')}</span>
+              <a href="${esc(TOP_PICKS_META.docUrl)}" target="_blank" rel="noopener">문서 원본 ↗</a>
+            </div>
+          </div>`;
+      }
+
       document.getElementById('detailBody').innerHTML = `
         ${alertHtml}
+        ${tpDetailHtml}
 
         <div class="info-card schedule-card">
           <div class="info-label">
@@ -3353,6 +4598,29 @@
           if (card) renderAll();
         }, 350);
       });
+
+      // Wire gym photo gallery lightbox clicks & '올해 접수' auto-save
+      document.querySelectorAll('#detailBody .tp-photo-card').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openLightbox(s.id, parseInt(btn.dataset.tpPhotoIdx || '0', 10));
+        });
+      });
+      const tpApplyInput = document.getElementById('tpThisApplyInput');
+      const tpApplyHint = document.getElementById('tpThisApplyHint');
+      if (tpApplyInput) {
+        let applyDeb = null;
+        tpApplyInput.addEventListener('input', () => {
+          clearTimeout(applyDeb);
+          applyDeb = setTimeout(() => {
+            setThisApply(s.baseName, tpApplyInput.value);
+            if (tpApplyHint) {
+              tpApplyHint.textContent = '저장됨 ✓';
+              setTimeout(() => { if (tpApplyHint) tpApplyHint.textContent = ''; }, 1300);
+            }
+            if (state.topPickOnly) renderAll();
+          }, 300);
+        });
+      }
 
       document.getElementById('detailBody').scrollTop = 0;
     }
@@ -3694,7 +4962,8 @@
         lat: coord ? coord.lat : null, lng: coord ? coord.lng : null,
         address: openMeta.address, gymArea: openMeta.gymArea, nearSubway: openMeta.nearSubway || [],
         hours, period, url: cleanUrl, fee, elig, prio, apply: applyInfo, contact, phone, parking, note: finalNote,
-        status, bballExplicit, bballBanned, is2027, slots, schedule, term, parkCat
+        status, bballExplicit, bballBanned, is2027, slots, schedule, term, parkCat,
+        topPick: openMeta.topPick || null
       };
     }
 
@@ -3779,6 +5048,20 @@
     }
 
     function syncChipVisuals() {
+      // Top-Pick collection box & sub-filters
+      const tpBox = document.getElementById('topPickBox');
+      if (tpBox) tpBox.classList.toggle('active', state.topPickOnly);
+      const tpPill = document.getElementById('tpSwitchPill');
+      if (tpPill) tpPill.textContent = state.topPickOnly ? 'ON' : 'OFF';
+      document.querySelectorAll('#tpGroupGrid .tp-chip').forEach(btn => {
+        btn.classList.toggle('active', state.tpGroups.has(btn.dataset.tpgroup));
+      });
+      document.querySelectorAll('#tpHoopGrid .tp-chip').forEach(btn => {
+        btn.classList.toggle('active', state.tpHoops.has(btn.dataset.tphoop));
+      });
+      const sortSel = document.getElementById('sortSelect');
+      if (sortSel && sortSel.value !== state.sort) sortSel.value = state.sort;
+
       // Status preset buttons
       document.getElementById('presetAllBtn').classList.toggle('active', isAllStatusesOn() && !state.starOnly);
       document.getElementById('presetCandBtn').classList.toggle('active', isCandOnlyOn() && !state.starOnly);
@@ -3813,7 +5096,8 @@
 
       // Mobile quick chips
       document.querySelectorAll('#mobileQuickChips .chip').forEach(btn => {
-        btn.classList.remove('active', 'active-green', 'active-blue', 'active-star');
+        btn.classList.remove('active', 'active-green', 'active-blue', 'active-star', 'active-tp');
+        if (btn.dataset.mtoppick && state.topPickOnly) btn.classList.add('active-tp');
         if (btn.dataset.mpreset === 'cand' && isCandOnlyOn()) btn.classList.add('active');
         if (btn.dataset.mregion && state.region === btn.dataset.mregion) btn.classList.add('active');
         if (btn.dataset.mslot && state.slots.has(btn.dataset.mslot)) btn.classList.add('active-blue');
@@ -3942,11 +5226,340 @@
       else map.setView(SEOUL_CENTER, SEOUL_ZOOM, { animate: true });
     });
 
+    // ==================== TOP PICK COLLECTION, TABLE MODAL & PHOTO LIGHTBOX ====================
+    function toggleTopPickMode(forceOn = null) {
+      const next = forceOn !== null ? !!forceOn : !state.topPickOnly;
+      state.topPickOnly = next;
+      if (next) {
+        if (state.sort !== 'topPick') {
+          state.prevSortBeforeTp = state.sort;
+          state.sort = 'topPick';
+        }
+        // Ensure all 4 pin statuses are enabled so none of the 29 doc schools are accidentally hidden
+        state.statuses = new Set(ALL_STATUSES);
+        state.region = '';
+        state.gu = '';
+        state.level = '';
+        state.slots.clear();
+        state.months.clear();
+        state.terms.clear();
+        state.parkingOnly = false;
+        state.starOnly = false;
+        populateDistrictSelect();
+        syncChipVisuals();
+        renderAll();
+        fitToFiltered();
+        showToast('🏆 최고 고려 모음 (평일 최우선 29개교) 표시');
+      } else {
+        state.tpGroups.clear();
+        state.tpHoops.clear();
+        if (state.sort === 'topPick') {
+          state.sort = state.prevSortBeforeTp || 'default';
+        }
+        syncChipVisuals();
+        renderAll();
+      }
+    }
+
+    document.getElementById('topPickToggleBtn').addEventListener('click', () => toggleTopPickMode());
+
+    document.getElementById('tpGroupGrid').addEventListener('click', e => {
+      const btn = e.target.closest('.tp-chip');
+      if (!btn) return;
+      const g = btn.dataset.tpgroup;
+      if (state.tpGroups.has(g)) state.tpGroups.delete(g);
+      else state.tpGroups.add(g);
+      syncChipVisuals();
+      renderAll();
+    });
+
+    document.getElementById('tpHoopGrid').addEventListener('click', e => {
+      const btn = e.target.closest('.tp-chip');
+      if (!btn) return;
+      const h = btn.dataset.tphoop;
+      if (state.tpHoops.has(h)) state.tpHoops.delete(h);
+      else state.tpHoops.add(h);
+      syncChipVisuals();
+      renderAll();
+    });
+
+    // Comparison Table Modal State
+    const tpModalState = { group: '', hoop: '', query: '' };
+
+    function renderTpTableModal() {
+      const tbody = document.getElementById('tpTableBody');
+      const tpSchools = schools
+        .filter(s => !!s.topPick)
+        .sort((a, b) => a.topPick.rank - b.topPick.rank);
+
+      const q = tpModalState.query.trim().toLowerCase();
+      const visible = tpSchools.filter(s => {
+        const tp = s.topPick;
+        if (tpModalState.group && tp.group !== tpModalState.group) return false;
+        if (tpModalState.hoop && tp.hoopCat !== tpModalState.hoop) return false;
+        if (q) {
+          const hay = [
+            tp.docName, s.baseName, tp.location, tp.weekdayHours, tp.lastApply,
+            getThisApply(s), tp.parking, tp.hourlyPrice, tp.hoop, tp.docNote, tp.groupLabel
+          ].join(' ').toLowerCase();
+          if (!q.split(/\s+/).every(tok => hay.includes(tok))) return false;
+        }
+        return true;
+      });
+
+      document.getElementById('tpModalCount').textContent = `${visible.length} / ${tpSchools.length}개교`;
+      if (visible.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="11" style="padding:36px;color:#64748b;font-weight:600;">조건에 맞는 학교가 없습니다.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = visible.map(s => {
+        const tp = s.topPick;
+        const thisApplyVal = getThisApply(s);
+        const rowCls = tp.group !== 'primary' ? `row-${tp.group}` : '';
+        const photosHtml = (tp.photos || []).map((p, pi) => `
+          <button class="tp-tbl-thumb" data-lb-school="${s.id}" data-lb-idx="${pi}" title="${esc(tp.docName)} 체육관 사진 ${pi + 1}">
+            <img src="${esc(p)}" alt="${esc(tp.docName)} 체육관" loading="lazy" />
+          </button>`).join('');
+        return `
+          <tr class="${rowCls}">
+            <td style="font-weight:800;color:#475569;">${tp.rank}</td>
+            <td>
+              <button class="tp-tbl-school-btn" data-jump-school="${s.id}" title="${esc(s.baseName)} 지도에서 보기">${esc(tp.docName)}</button>
+            </td>
+            <td style="white-space:nowrap;">${esc(tp.location)}</td>
+            <td style="white-space:nowrap;font-weight:700;">${esc(tp.weekdayHours)}</td>
+            <td style="white-space:nowrap;">${esc(tp.lastApply)}</td>
+            <td>
+              <input type="text" class="tp-tbl-apply-in" data-apply-school="${esc(s.baseName)}" value="${esc(thisApplyVal)}" placeholder="입력" autocomplete="off" />
+            </td>
+            <td style="white-space:nowrap;">${esc(tp.parking)}</td>
+            <td style="white-space:nowrap;font-weight:700;">${esc(tp.hourlyPrice)}</td>
+            <td style="white-space:nowrap;"><span class="badge badge-hoop">${esc(tp.hoop)}</span></td>
+            <td class="tp-tbl-note">${esc(tp.docNote || '')}</td>
+            <td><div class="tp-tbl-photos">${photosHtml}</div></td>
+          </tr>`;
+      }).join('');
+
+      tbody.querySelectorAll('.tp-tbl-school-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const sid = parseInt(btn.dataset.jumpSchool, 10);
+          closeTpTableModal();
+          const target = schools.find(x => x.id === sid);
+          if (target) {
+            if (!state.statuses.has(target.status)) state.statuses.add(target.status);
+            if (!state.topPickOnly) {
+              toggleTopPickMode(true);
+            } else {
+              state.tpGroups.clear();
+              state.tpHoops.clear();
+              syncChipVisuals();
+              renderAll();
+            }
+            setTimeout(() => selectSchool(sid, { pan: true, openPopup: true, fromList: true }), 60);
+          }
+        });
+      });
+
+      tbody.querySelectorAll('.tp-tbl-thumb').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openLightbox(parseInt(btn.dataset.lbSchool, 10), parseInt(btn.dataset.lbIdx || '0', 10));
+        });
+      });
+
+      tbody.querySelectorAll('.tp-tbl-apply-in').forEach(inp => {
+        let deb = null;
+        inp.addEventListener('input', () => {
+          clearTimeout(deb);
+          deb = setTimeout(() => {
+            const bn = inp.dataset.applySchool;
+            setThisApply(bn, inp.value);
+            if (state.selectedId != null) {
+              const cur = schools.find(x => x.id === state.selectedId);
+              if (cur && cur.baseName === bn) renderDetailPanel(cur);
+            }
+            if (state.topPickOnly) renderAll();
+          }, 260);
+        });
+      });
+    }
+
+    function openTpTableModal() {
+      // Sync current group/hoop selection if a single one is active
+      tpModalState.group = state.tpGroups.size === 1 ? [...state.tpGroups][0] : '';
+      tpModalState.hoop = state.tpHoops.size === 1 ? [...state.tpHoops][0] : '';
+      tpModalState.query = '';
+      document.getElementById('tpModalSearch').value = '';
+      syncTpModalFilterButtons();
+      renderTpTableModal();
+      document.getElementById('tpTableModal').classList.add('open');
+    }
+
+    function closeTpTableModal() {
+      document.getElementById('tpTableModal').classList.remove('open');
+    }
+
+    function syncTpModalFilterButtons() {
+      document.querySelectorAll('#tpModalGroupBar .tp-chip').forEach(b => {
+        b.classList.toggle('active', b.dataset.mgroup === tpModalState.group);
+      });
+      document.querySelectorAll('#tpModalHoopBar .tp-chip').forEach(b => {
+        b.classList.toggle('active', b.dataset.mhoop === tpModalState.hoop);
+      });
+    }
+
+    document.getElementById('tpTableOpenBtn').addEventListener('click', openTpTableModal);
+    document.getElementById('tpModalCloseBtn').addEventListener('click', closeTpTableModal);
+    document.getElementById('tpTableModal').addEventListener('click', e => {
+      if (e.target === document.getElementById('tpTableModal')) closeTpTableModal();
+    });
+    document.getElementById('tpModalGroupBar').addEventListener('click', e => {
+      const btn = e.target.closest('.tp-chip');
+      if (!btn) return;
+      tpModalState.group = btn.dataset.mgroup;
+      syncTpModalFilterButtons();
+      renderTpTableModal();
+    });
+    document.getElementById('tpModalHoopBar').addEventListener('click', e => {
+      const btn = e.target.closest('.tp-chip');
+      if (!btn) return;
+      tpModalState.hoop = btn.dataset.mhoop;
+      syncTpModalFilterButtons();
+      renderTpTableModal();
+    });
+    document.getElementById('tpModalSearch').addEventListener('input', e => {
+      tpModalState.query = e.target.value;
+      renderTpTableModal();
+    });
+    document.getElementById('tpModalApplyToMapBtn').addEventListener('click', () => {
+      closeTpTableModal();
+      state.topPickOnly = true;
+      state.statuses = new Set(ALL_STATUSES);
+      state.tpGroups = new Set(tpModalState.group ? [tpModalState.group] : []);
+      state.tpHoops = new Set(tpModalState.hoop ? [tpModalState.hoop] : []);
+      if (tpModalState.query.trim()) {
+        state.query = tpModalState.query.trim();
+        searchInput.value = state.query;
+        mobileSearchInput.value = state.query;
+      }
+      state.region = '';
+      state.gu = '';
+      state.level = '';
+      state.slots.clear();
+      state.months.clear();
+      state.terms.clear();
+      state.parkingOnly = false;
+      state.starOnly = false;
+      state.sort = 'topPick';
+      populateDistrictSelect();
+      syncChipVisuals();
+      renderAll();
+      fitToFiltered();
+    });
+
+    // Fullscreen Gym Photo Lightbox (browse all 33 top-pick photos smoothly!)
+    let lbSlides = [];
+    let lbIndex = 0;
+
+    function buildLightboxSlides() {
+      const slides = [];
+      schools
+        .filter(s => s.topPick && s.topPick.photos && s.topPick.photos.length)
+        .sort((a, b) => a.topPick.rank - b.topPick.rank)
+        .forEach(s => {
+          const tp = s.topPick;
+          tp.photos.forEach((src, pi) => {
+            slides.push({
+              schoolId: s.id,
+              baseName: s.baseName,
+              docName: tp.docName,
+              rank: tp.rank,
+              group: tp.group,
+              groupLabel: tp.groupLabel,
+              location: tp.location,
+              weekdayHours: tp.weekdayHours,
+              hoop: tp.hoop,
+              hourlyPrice: tp.hourlyPrice,
+              lastApply: tp.lastApply,
+              docNote: tp.docNote,
+              src,
+              photoNum: pi + 1,
+              photoTotal: tp.photos.length
+            });
+          });
+        });
+      return slides;
+    }
+
+    function renderLightbox() {
+      const cur = lbSlides[lbIndex];
+      if (!cur) return;
+      const gm = TP_GROUP_META[cur.group] || TP_GROUP_META.primary;
+      document.getElementById('lbTitle').innerHTML = `
+        <span class="badge ${gm.badgeClass}">#${cur.rank} ${esc(gm.short)}</span>
+        <span>${esc(cur.baseName)}</span>
+        ${cur.photoTotal > 1 ? `<span style="font-size:12px;color:#94a3b8;font-weight:700;">(사진 ${cur.photoNum}/${cur.photoTotal})</span>` : ''}
+      `;
+      document.getElementById('lbMeta').textContent = `${cur.location} · 평일 ${cur.weekdayHours} · 골대: ${cur.hoop} · ${cur.hourlyPrice} · 작년 접수 ${cur.lastApply}`;
+      document.getElementById('lbImg').src = cur.src;
+      document.getElementById('lbImg').alt = `${cur.baseName} 체육관 사진`;
+      document.getElementById('lbCaption').textContent = cur.docNote ? `📝 비고: ${cur.docNote}` : '← / → 키로 다른 학교 체육관 사진도 바로 넘겨볼 수 있습니다';
+      document.getElementById('lbCounter').textContent = `전체 사진 ${lbIndex + 1} / ${lbSlides.length}`;
+    }
+
+    function openLightbox(schoolId, photoIdx = 0) {
+      lbSlides = buildLightboxSlides();
+      if (!lbSlides.length) return;
+      const found = lbSlides.findIndex(sl => sl.schoolId === schoolId && sl.photoNum === photoIdx + 1);
+      lbIndex = found >= 0 ? found : Math.max(0, lbSlides.findIndex(sl => sl.schoolId === schoolId));
+      renderLightbox();
+      document.getElementById('photoLightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('photoLightbox').classList.remove('open');
+    }
+
+    function stepLightbox(delta) {
+      if (!lbSlides.length) return;
+      lbIndex = (lbIndex + delta + lbSlides.length) % lbSlides.length;
+      renderLightbox();
+    }
+
+    window.__openLightbox = (schoolId, photoIdx = 0) => openLightbox(schoolId, photoIdx);
+
+    document.getElementById('lbCloseBtn').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrevBtn').addEventListener('click', () => stepLightbox(-1));
+    document.getElementById('lbNextBtn').addEventListener('click', () => stepLightbox(1));
+    document.getElementById('photoLightbox').addEventListener('click', e => {
+      if (e.target === document.getElementById('photoLightbox') || e.target.classList.contains('lb-stage')) closeLightbox();
+    });
+    document.getElementById('lbJumpSchoolBtn').addEventListener('click', () => {
+      const cur = lbSlides[lbIndex];
+      closeLightbox();
+      closeTpTableModal();
+      if (cur) {
+        const target = schools.find(x => x.id === cur.schoolId);
+        if (target && !state.statuses.has(target.status)) {
+          state.statuses.add(target.status);
+          syncChipVisuals();
+          renderAll();
+        }
+        selectSchool(cur.schoolId, { pan: true, openPopup: true, fromList: true });
+      }
+    });
+
     // Mobile quick chips
     document.getElementById('mobileQuickChips').addEventListener('click', e => {
       const btn = e.target.closest('.chip');
       if (!btn) return;
-      if (btn.dataset.mpreset === 'cand') {
+      if (btn.dataset.mtoppick) {
+        toggleTopPickMode();
+        return;
+      } else if (btn.dataset.mtptable) {
+        openTpTableModal();
+        return;
+      } else if (btn.dataset.mpreset === 'cand') {
         state.statuses = isCandOnlyOn() ? new Set(ALL_STATUSES) : new Set(['bball_ok', 'has_notice']);
       } else if (btn.dataset.mregion) {
         state.region = (state.region === btn.dataset.mregion) ? '' : btn.dataset.mregion;
@@ -3989,6 +5602,10 @@
     // Reset filters
     document.getElementById('resetFiltersBtn').addEventListener('click', () => {
       state.query = '';
+      state.topPickOnly = false;
+      state.tpGroups.clear();
+      state.tpHoops.clear();
+      if (state.sort === 'topPick') state.sort = 'default';
       state.statuses = new Set(ALL_STATUSES);
       state.slots.clear();
       state.slotMode = 'or';
@@ -4094,14 +5711,28 @@
     // Sync button & sheet link
     document.getElementById('syncBtn').addEventListener('click', syncFromGoogleSheet);
     document.getElementById('sheetLink').href = `https://docs.google.com/spreadsheets/d/${EMBEDDED_DATA.meta.sheetId}/edit?gid=685776717#gid=685776717`;
+    document.getElementById('tpDocLink').href = TOP_PICKS_META.docUrl;
+    document.getElementById('tpModalDocLink').href = TOP_PICKS_META.docUrl;
     document.getElementById('metaSummary').textContent = `수도권 6개 지역 · ${schools.length}개교`;
 
     // Keyboard shortcuts
     document.addEventListener('keydown', e => {
+      const lbOpen = document.getElementById('photoLightbox').classList.contains('open');
+      const modalOpen = document.getElementById('tpTableModal').classList.contains('open');
       if (e.key === 'Escape') {
-        closeDetailPanel();
-        map.closePopup();
-      } else if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        if (lbOpen) closeLightbox();
+        else if (modalOpen) closeTpTableModal();
+        else {
+          closeDetailPanel();
+          map.closePopup();
+        }
+      } else if (lbOpen && e.key === 'ArrowLeft') {
+        e.preventDefault();
+        stepLightbox(-1);
+      } else if (lbOpen && e.key === 'ArrowRight') {
+        e.preventDefault();
+        stepLightbox(1);
+      } else if (e.key === '/' && !modalOpen && !lbOpen && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
         e.preventDefault();
         searchInput.focus();
       }
